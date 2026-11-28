@@ -37,38 +37,38 @@
     {
       "datei": "technik.json",
       "titel": "Technik",
-      "version": 21,
-      "fragen": 125
+      "version": 22,
+      "fragen": 129
     },
     {
       "datei": "geschichte.json",
       "titel": "Geschichte",
-      "version": 22,
-      "fragen": 125
+      "version": 23,
+      "fragen": 128
     },
     {
       "datei": "erdkunde.json",
       "titel": "Erdkunde",
-      "version": 22,
-      "fragen": 125
+      "version": 23,
+      "fragen": 129
     },
     {
       "datei": "film.json",
       "titel": "Film & Fernsehen",
-      "version": 21,
-      "fragen": 125
+      "version": 22,
+      "fragen": 129
     },
     {
       "datei": "sehenswuerdigkeiten.json",
       "titel": "Sehenswürdigkeiten",
-      "version": 21,
-      "fragen": 124
+      "version": 22,
+      "fragen": 128
     },
     {
       "datei": "kueche.json",
       "titel": "Küche & Genuss",
-      "version": 21,
-      "fragen": 124
+      "version": 22,
+      "fragen": 127
     },
     {
       "datei": "aktuell-2026.json",
@@ -79,38 +79,38 @@
     {
       "datei": "einzelhandel.json",
       "titel": "Einzelhandel",
-      "version": 21,
-      "fragen": 124
+      "version": 22,
+      "fragen": 127
     },
     {
       "datei": "bueroalltag.json",
       "titel": "Büroalltag",
-      "version": 21,
-      "fragen": 124
+      "version": 22,
+      "fragen": 127
     },
     {
       "datei": "besserwisser.json",
       "titel": "Besserwisser",
-      "version": 22,
-      "fragen": 124
+      "version": 23,
+      "fragen": 127
     },
     {
       "datei": "jahre.json",
       "titel": "Die 80er, 90er und 00er Jahre",
-      "version": 14,
-      "fragen": 124
+      "version": 15,
+      "fragen": 127
     },
     {
       "datei": "natur.json",
       "titel": "Bienchen & Blümchen",
-      "version": 12,
-      "fragen": 123
+      "version": 13,
+      "fragen": 126
     },
     {
       "datei": "bauernfaenger.json",
       "titel": "Nepper, Schlepper, Bauernfänger",
-      "version": 12,
-      "fragen": 123
+      "version": 13,
+      "fragen": 126
     }
   ]
 }
