@@ -37,8 +37,8 @@
     {
       "datei": "technik.json",
       "titel": "Technik",
-      "version": 23,
-      "fragen": 132
+      "version": 24,
+      "fragen": 133
     },
     {
       "datei": "geschichte.json",
@@ -49,8 +49,8 @@
     {
       "datei": "erdkunde.json",
       "titel": "Erdkunde",
-      "version": 24,
-      "fragen": 130
+      "version": 25,
+      "fragen": 134
     },
     {
       "datei": "film.json",
@@ -79,8 +79,8 @@
     {
       "datei": "einzelhandel.json",
       "titel": "Einzelhandel",
-      "version": 22,
-      "fragen": 127
+      "version": 23,
+      "fragen": 130
     },
     {
       "datei": "bueroalltag.json",
@@ -97,20 +97,20 @@
     {
       "datei": "jahre.json",
       "titel": "Die 80er, 90er und 00er Jahre",
-      "version": 15,
-      "fragen": 127
+      "version": 16,
+      "fragen": 129
     },
     {
       "datei": "natur.json",
       "titel": "Bienchen & Blümchen",
-      "version": 14,
-      "fragen": 127
+      "version": 15,
+      "fragen": 131
     },
     {
       "datei": "bauernfaenger.json",
       "titel": "Nepper, Schlepper, Bauernfänger",
-      "version": 14,
-      "fragen": 127
+      "version": 15,
+      "fragen": 130
     }
   ]
 }
