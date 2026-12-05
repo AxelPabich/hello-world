@@ -37,38 +37,38 @@
     {
       "datei": "technik.json",
       "titel": "Technik",
-      "version": 22,
-      "fragen": 129
+      "version": 23,
+      "fragen": 132
     },
     {
       "datei": "geschichte.json",
       "titel": "Geschichte",
-      "version": 23,
-      "fragen": 128
+      "version": 24,
+      "fragen": 131
     },
     {
       "datei": "erdkunde.json",
       "titel": "Erdkunde",
-      "version": 23,
-      "fragen": 129
+      "version": 24,
+      "fragen": 130
     },
     {
       "datei": "film.json",
       "titel": "Film & Fernsehen",
-      "version": 22,
-      "fragen": 129
+      "version": 23,
+      "fragen": 132
     },
     {
       "datei": "sehenswuerdigkeiten.json",
       "titel": "Sehenswürdigkeiten",
-      "version": 22,
-      "fragen": 128
+      "version": 23,
+      "fragen": 130
     },
     {
       "datei": "kueche.json",
       "titel": "Küche & Genuss",
-      "version": 22,
-      "fragen": 127
+      "version": 23,
+      "fragen": 130
     },
     {
       "datei": "aktuell-2026.json",
@@ -85,14 +85,14 @@
     {
       "datei": "bueroalltag.json",
       "titel": "Büroalltag",
-      "version": 22,
-      "fragen": 127
+      "version": 23,
+      "fragen": 129
     },
     {
       "datei": "besserwisser.json",
       "titel": "Besserwisser",
-      "version": 23,
-      "fragen": 127
+      "version": 24,
+      "fragen": 131
     },
     {
       "datei": "jahre.json",
@@ -103,14 +103,14 @@
     {
       "datei": "natur.json",
       "titel": "Bienchen & Blümchen",
-      "version": 13,
-      "fragen": 126
+      "version": 14,
+      "fragen": 127
     },
     {
       "datei": "bauernfaenger.json",
       "titel": "Nepper, Schlepper, Bauernfänger",
-      "version": 13,
-      "fragen": 126
+      "version": 14,
+      "fragen": 127
     }
   ]
 }
