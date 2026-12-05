@@ -601,6 +601,9 @@ Kategorien recherchieren.
     Stufen 15/49/37/19 (leicht/mittel/schwer/ingomania).
     Auffüllen 2026-11-28: 40 von 40 (je 3–4 in allen 12 festen Kategorien: 22 mittel, 18 schwer; nur nicht-doppelte Fragen, Antworten
     per Websuche geprüft, `gueltigBis` null; Stand Phase 2: noch rund 1020 mittel und 621 schwer fehlend).
+    Rotation 2026-12-05: 12 von 12 ersetzt (12 älteste Fragen vom 13./16.10. raus: Nobelpreise, Oscars, ESC, Deutschlandticket u. a.;
+    Spotify Wrapped, ATP Finals, Davis Cup, COP31-Ergebnis, Oxford-Wort, Grammy-Nominierungen, Bambi-Aus, Cygnus NG-25, Euclid-Komet rein),
+    Sportanteil ca. 25 % → ca. 25 % (Schätzung), Stufen 14/48/39/19 (leicht/mittel/schwer/ingomania).
     **Ab 17.11.2026 (Anweisung Axel):** Die Samstags-Rotation schreibt zusätzlich 40 neue mittlere/schwere Fragen für die
     festen Kategorien (Phase 2 auffüllen, nichts löschen); die Sonntags-Fortsetzung ergänzt, was fehlt. Fortschritt je
     Woche als Zeile „Auffüllen <Datum>: X von 40 (Kategorien …)“ hier unten.
