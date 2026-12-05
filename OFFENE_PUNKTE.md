@@ -606,7 +606,7 @@ Kategorien recherchieren.
     Sportanteil ca. 25 % → ca. 25 % (Schätzung), Stufen 14/48/39/19 (leicht/mittel/schwer/ingomania).
     Auffüllen 2026-12-05: 40 von 40 (Samstag 23: Technik 3, Geschichte 3, Erdkunde 1, Film 3, Sehenswürdigkeiten 2, Küche 3, Büroalltag 2,
     Besserwisser 4, Bienchen 1, Bauernfänger 1; Sonntag-Fortsetzung 17: Erdkunde 4, Einzelhandel 3, Jahre 2, Bienchen 4, Bauernfänger 3,
-    Technik 1; 20 mittel, 20 schwer; alle Antworten per Websuche geprüft, `gueltigBis` null; Stand Phase 2: noch rund 980 mittel und 580 schwer fehlend).
+    Technik 1; 20 mittel, 20 schwer; alle Antworten per Websuche geprüft, `gueltigBis` null; Stand Phase 2: noch rund 996 mittel und 605 schwer fehlend).
     **Ab 17.11.2026 (Anweisung Axel):** Die Samstags-Rotation schreibt zusätzlich 40 neue mittlere/schwere Fragen für die
     festen Kategorien (Phase 2 auffüllen, nichts löschen); die Sonntags-Fortsetzung ergänzt, was fehlt. Fortschritt je
     Woche als Zeile „Auffüllen <Datum>: X von 40 (Kategorien …)“ hier unten.
