@@ -1,9 +1,111 @@
 {
   "paket": "aktuell-2026",
   "titel": "Aktuelles 2026",
-  "version": 26,
+  "version": 27,
   "hinweis": "Fragen zu Ereignissen des Jahres 2026 (Stand 13.10.2026), recherchiert per Websuche; laufen Ende 2027 ab.",
   "fragen": [
+    {
+      "id": "akt26-0179",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welches Land gewann am 29. November 2026 in Bologna den Davis Cup – bereits zum vierten Mal in Folge?",
+      "antworten": [
+        "Italien",
+        "Spanien",
+        "Deutschland",
+        "Großbritannien"
+      ],
+      "erklaerung": "Italien schlug Spanien im Finale 2:1 und siegte erneut ohne den verletzten Jannik Sinner.",
+      "quelle": "https://www.dhnet.be/dernieres-depeches/2026/11/29/coupe-davis-litalie-souleve-son-quatrieme-saladier-dargent-de-suite-en-battant-lespagne-en-finale-F3ZYOTNSRVHJ3AB6V2CMHRAKZ4/",
+      "erstellt": "2026-12-05",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0186",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Wer ist Titelverteidiger bei der Darts-WM 2026/27, die erstmals in der Great Hall des Alexandra Palace stattfindet?",
+      "antworten": [
+        "Luke Littler",
+        "Luke Humphries",
+        "Michael van Gerwen",
+        "Gerwyn Price"
+      ],
+      "erklaerung": "Littler gewann den Titel 2026 und geht als haushoher Favorit ins Turnier, das am 11. Dezember 2026 begann.",
+      "quelle": "https://www.skysports.com/darts/news/12040/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time",
+      "erstellt": "2026-12-12",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0148",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welcher Film wurde 2026 beim 16. Österreichischen Filmpreis als bester Spielfilm ausgezeichnet?",
+      "antworten": [
+        "Perla",
+        "Vier minus drei",
+        "Everytime",
+        "Rose"
+      ],
+      "erklaerung": "Produziert wurde „Perla“ von Arash T. Riahi und Sabine Gruber; die Akademie des Österreichischen Films hat rund 700 Mitglieder.",
+      "quelle": "https://orf.at/stories/3433750/",
+      "erstellt": "2026-11-21",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0133",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Wer gewann am 9. November 2026 in London den Booker Prize für den Roman „The End of Everything“?",
+      "antworten": [
+        "M. John Harrison",
+        "Douglas Stuart",
+        "Marlon James",
+        "Elizabeth Strout"
+      ],
+      "erklaerung": "Die Jury entschied einstimmig für den britischen Autor; der Preis ist mit 50.000 Pfund dotiert.",
+      "quelle": "https://www.adn.com/arts/books/2026/11/10/the-end-of-everything-by-m-john-harrison-wins-the-2026-booker-prize-for-fiction/",
+      "erstellt": "2026-11-14",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0121",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welches Land war 2026 Ehrengast der Frankfurter Buchmesse?",
+      "antworten": [
+        "Tschechien",
+        "Polen",
+        "Norwegen",
+        "Ungarn"
+      ],
+      "erklaerung": "Tschechien prägte die 78. Frankfurter Buchmesse (7. bis 11. Oktober 2026) unter dem Motto „Ein Land an der Küste“.",
+      "quelle": "https://ms-aktuell.de/welt/frankfurter-buchmesse-07-10-2026/",
+      "erstellt": "2026-11-06",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0136",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welche zwei Länder teilen sich bei der COP31 erstmals die Präsidentschaft der UN-Klimakonferenz?",
+      "antworten": [
+        "Türkei und Australien",
+        "Türkei und Brasilien",
+        "Aserbaidschan und Australien",
+        "Ägypten und Kanada"
+      ],
+      "erklaerung": "Die Türkei ist Gastgeber und für die Aktionsagenda zuständig, Australien leitet die Verhandlungen (Klimaminister Chris Bowen).",
+      "quelle": "https://aa.com.tr/en/turkiye/cop31-climate-summit-opens-in-turkiye-amid-calls-for-stronger-action/4116474",
+      "erstellt": "2026-11-14",
+      "gueltigBis": "2027-12-31"
+    },
     {
       "id": "akt26-0102",
       "version": 1,
@@ -22,139 +124,37 @@
       "gueltigBis": "2027-12-31"
     },
     {
-      "id": "akt26-0055",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Welche Partei scheiterte bei der Landtagswahl in Mecklenburg-Vorpommern 2026 erstmals in einem Bundesland an der Fünf-Prozent-Hürde?",
-      "antworten": [
-        "CDU",
-        "FDP",
-        "BSW",
-        "Die Grünen"
-      ],
-      "erklaerung": "Die CDU kam am 20. September 2026 vorläufig nur auf 4,9 Prozent; die AfD wurde mit 38,2 Prozent stärkste Kraft vor der SPD.",
-      "quelle": "https://www.stuttgarter-zeitung.de/politik/wahl-in-mecklenburg-vorpommern-cdu-scheitert-an-5-prozent-huerde-79487184.html",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0087",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "leicht",
-      "frage": "Welches Land führte den Medaillenspiegel der Commonwealth Games 2026 in Glasgow an?",
-      "antworten": [
-        "Australien",
-        "Kanada",
-        "Indien",
-        "Neuseeland"
-      ],
-      "erklaerung": "Australien lag am Ende der Spiele (bis 2. August 2026) klar vor England, das mit 29 Goldmedaillen Zweiter wurde.",
-      "quelle": "https://www.outlookindia.com/sports/commonwealth-games-2026",
-      "erstellt": "2026-10-25",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0079",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Welcher Song gewann bei den Grammys 2026 die Auszeichnung „Record of the Year“?",
-      "antworten": [
-        "„Luther“ von Kendrick Lamar und SZA",
-        "„Wildflower“ von Billie Eilish",
-        "„Manchild“ von Sabrina Carpenter",
-        "„DtMF“ von Bad Bunny"
-      ],
-      "erklaerung": "Die 68. Grammys fanden am 1. Februar 2026 statt; „Wildflower“ wurde Song des Jahres, Olivia Dean bester neuer Künstler.",
-      "quelle": "https://www.thestatesman.com/entertainment/grammy-awards-2026-full-list-of-winners-album-record-song-of-the-year-and-more-1503550473.html",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0172",
+      "id": "akt26-0154",
       "version": 1,
       "kategorie": "Aktuelles 2026",
       "stufe": "mittel",
-      "frage": "Was geschah 2026 mit der Bambi-Verleihung des Burda-Verlags?",
+      "frage": "Welches Weltraumteleskop der ESA entdeckte im Herbst 2026 zufällig seinen ersten bisher unbekannten Kometen, C/2026 S1?",
       "antworten": [
-        "Sie wurde aus Spargründen ausgesetzt",
-        "Sie fand erstmals in Berlin statt",
-        "Sie wurde ins Fernsehen von ProSieben verlegt",
-        "Sie wurde zum 75. Jubiläum doppelt vergeben"
+        "Euclid",
+        "Gaia",
+        "Hubble",
+        "Plato"
       ],
-      "erklaerung": "Burda setzte die Bambi-Verleihung 2026 wegen der hohen Kosten aus; 2027 soll sie mit neuem Konzept zurückkehren.",
-      "quelle": "https://www.joyn.de/bts/themen/programmaenderung/paukenschlag-bambi-verleihung2026-faellt-aus-151108",
-      "erstellt": "2026-12-05",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0126",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welches Buch gewann im Mai 2026 den International Booker Prize – als erstes Werk einer taiwanischen Autorin?",
-      "antworten": [
-        "Taiwan Travelogue",
-        "Heart Lamp",
-        "The Book of Disappearance",
-        "Perfection"
-      ],
-      "erklaerung": "Der Roman von Yang Shuang-zi, übersetzt von Lin King, wurde aus 128 eingereichten Büchern ausgewählt.",
-      "quelle": "https://www.nhpr.org/2026-05-19/taiwan-travelogue-wins-the-2026-international-booker-prize",
-      "erstellt": "2026-11-06",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0176",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Wie heißt der Beschlussentwurf der COP31 in Antalya, der nach Einspruch der EU und weiterer Länder nicht angenommen wurde?",
-      "antworten": [
-        "Antalya-Pakt",
-        "Bosporus-Abkommen",
-        "Istanbul-Erklärung",
-        "Ankara-Konsens"
-      ],
-      "erklaerung": "Die COP31 (9.–22. November 2026) endete nach der bisher längsten Verlängerung ohne den „Antalya-Pakt“ als Abschlussbeschluss.",
-      "quelle": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-",
-      "erstellt": "2026-12-05",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0153",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Wie lange braucht ein Funkbefehl von der Erde zu Voyager 1, seit die Sonde einen Lichttag entfernt ist – nur Hinweg?",
-      "antworten": [
-        "Etwa 24 Stunden",
-        "Etwa 12 Stunden",
-        "Etwa 48 Stunden",
-        "Etwa 6 Stunden"
-      ],
-      "erklaerung": "Für Befehl und Antwort zusammen vergehen damit rund 48 Stunden.",
-      "quelle": "https://www.news.at/news/voyager-1-lichttag-entfernung-erde-18-november",
+      "erklaerung": "Der Komet fiel auf Aufnahmen vom September 2026 auf und wurde am 8. Oktober vom Minor Planet Center bestätigt.",
+      "quelle": "https://www.esa.int/Science_Exploration/Space_Science/Euclid_discovers_new_comet",
       "erstellt": "2026-11-21",
       "gueltigBis": "2027-12-31"
     },
     {
-      "id": "akt26-0131",
+      "id": "akt26-0143",
       "version": 1,
       "kategorie": "Aktuelles 2026",
       "stufe": "mittel",
-      "frage": "Wer erhielt im Mai 2026 in Aachen den Internationalen Karlspreis?",
+      "frage": "Welcher US-Schauspieler, bekannt als TV-Privatdetektiv Mike Hammer, starb am 10. November 2026 im Alter von 85 Jahren?",
       "antworten": [
-        "Mario Draghi",
-        "Emmanuel Macron",
-        "Ursula von der Leyen",
-        "Christine Lagarde"
+        "Stacy Keach",
+        "Tom Selleck",
+        "Burt Reynolds",
+        "Don Johnson"
       ],
-      "erklaerung": "Der frühere EZB-Präsident und italienische Ministerpräsident wurde am 14. Mai 2026 im Krönungssaal des Aachener Rathauses geehrt; von der Leyen erhielt den Preis 2025.",
-      "quelle": "https://www.land.nrw/startseite/herausragender-europaeer-mario-draghi-im-aachener-rathaus-mit-dem-karlspreis",
-      "erstellt": "2026-11-07",
+      "erklaerung": "Stacy Keach spielte Mike Hammer in den 1980er-Jahren und war auch in „American History X“ zu sehen.",
+      "quelle": "https://www.filmstarts.de/nachrichten/1000231778.html",
+      "erstellt": "2026-11-14",
       "gueltigBis": "2027-12-31"
     },
     {
@@ -192,190 +192,54 @@
       "gueltigBis": "2027-12-31"
     },
     {
-      "id": "akt26-0088",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Wer erhielt am 5. Oktober 2026 den Deutschen Buchpreis für den Roman „Die Lücken“?",
-      "antworten": [
-        "Shida Bazyar",
-        "Franziska Gänsler",
-        "Valeria Gordeev",
-        "Elias Hirschl"
-      ],
-      "erklaerung": "Shida Bazyar wurde am 5. Oktober 2026 in Frankfurt für „Die Lücken“ (Kiepenheuer & Witsch) ausgezeichnet; der Preis ist mit 25.000 Euro dotiert.",
-      "quelle": "https://www.hessenschau.de/kultur/buchmesse/shortlist-deutscher-buchpreis-2026-diese-romane-konkurrieren-um-den-titel-v3,2026-deutscher-buchpreis-shortlist-100.html",
-      "erstellt": "2026-10-25",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0138",
+      "id": "akt26-0163",
       "version": 1,
       "kategorie": "Aktuelles 2026",
       "stufe": "schwer",
-      "frage": "Welchen Film von Sandra Wollner schickt Deutschland ins Rennen um den Auslands-Oscar der 99. Academy Awards?",
+      "frage": "Welcher Schauspieler gewann bei den Emmys 2026 gleich zwei Hauptdarsteller-Preise – für „Widow’s Bay“ und „The Beast in Me“?",
       "antworten": [
-        "Everytime",
-        "In die Sonne schauen",
-        "Gelbe Briefe",
-        "Sound of Falling"
+        "Matthew Rhys",
+        "Noah Wyle",
+        "Jeremy Allen White",
+        "Adam Scott"
       ],
-      "erklaerung": "Eine unabhängige Jury wählte die deutsch-österreichische Koproduktion; die Oscar-Nominierungen folgen am 21. Januar 2027.",
-      "quelle": "https://www.zdfheute.de/panorama/oscars-everytime-deutscher-film-nominiert-sandra-wollner-100.html",
-      "erstellt": "2026-11-14",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0165",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Wer erhielt beim Deutschen Filmpreis 2026 den Ehrenpreis für sein Lebenswerk?",
-      "antworten": [
-        "Wim Wenders",
-        "Volker Schlöndorff",
-        "Tom Tykwer",
-        "Werner Herzog"
-      ],
-      "erklaerung": "Die 76. Verleihung fand am 29. Mai 2026 in Berlin statt.",
-      "quelle": "https://www.bundesregierung.de/breg-de/aktuelles/kulturstaatsminister-verleiht-76-deutschen-filmpreis-weimer-deutscher-film-von-seiner-besten-seite--2434464",
+      "erklaerung": "Rhys siegte damit sowohl in der Comedy- als auch in der Miniserien-Kategorie.",
+      "quelle": "https://thenightly.com.au/culture/emmy-awards-2026-full-list-of-winners-as-the-pitt-and-widows-bay-dominate-tvs-night-of-nights-c-22873080",
       "erstellt": "2026-11-28",
       "gueltigBis": "2027-12-31"
     },
     {
-      "id": "akt26-0033",
+      "id": "akt26-0172",
       "version": 1,
       "kategorie": "Aktuelles 2026",
-      "stufe": "leicht",
-      "frage": "Welcher Künstler gewann bei den Grammys 2026 den Preis für das „Album des Jahres“?",
+      "stufe": "mittel",
+      "frage": "Was geschah 2026 mit der Bambi-Verleihung des Burda-Verlags?",
       "antworten": [
-        "Bad Bunny",
-        "Sabrina Carpenter",
-        "Lady Gaga",
-        "Tyler, The Creator"
+        "Sie wurde aus Spargründen ausgesetzt",
+        "Sie fand erstmals in Berlin statt",
+        "Sie wurde ins Fernsehen von ProSieben verlegt",
+        "Sie wurde zum 75. Jubiläum doppelt vergeben"
       ],
-      "erklaerung": "Bad Bunny siegte am 1. Februar 2026 in Los Angeles mit „DeBÍ TiRAR MáS FOToS“ – als erstes spanischsprachiges Album in dieser Kategorie.",
-      "quelle": "https://www.grammy.com/awards/categories/album-of-the-year/2026/",
-      "erstellt": "2026-10-24",
+      "erklaerung": "Burda setzte die Bambi-Verleihung 2026 wegen der hohen Kosten aus; 2027 soll sie mit neuem Konzept zurückkehren.",
+      "quelle": "https://www.joyn.de/bts/themen/programmaenderung/paukenschlag-bambi-verleihung2026-faellt-aus-151108",
+      "erstellt": "2026-12-05",
       "gueltigBis": "2027-12-31"
     },
     {
-      "id": "akt26-0099",
+      "id": "akt26-0095",
       "version": 1,
       "kategorie": "Aktuelles 2026",
       "stufe": "leicht",
-      "frage": "Wer erhielt am 26. Oktober 2026 in London den Ballon d’Or als bester Fußballer der Welt?",
+      "frage": "Wer gewann am 25. Oktober 2026 die Stichwahl um das Präsidentenamt in Brasilien?",
       "antworten": [
-        "Harry Kane",
-        "Kylian Mbappé",
-        "Lamine Yamal",
-        "Ousmane Dembélé"
+        "Luiz Inácio Lula da Silva",
+        "Flávio Bolsonaro",
+        "Jair Bolsonaro",
+        "Tarcísio de Freitas"
       ],
-      "erklaerung": "Der Stürmer des FC Bayern gewann den Ballon d’Or am 26. Oktober 2026 im London Palladium vor Kylian Mbappé und Lamine Yamal. Er ist der erste Engländer seit Michael Owen (2001) mit dieser Auszeichnung.",
-      "quelle": "https://www.bundesliga.com/de/bundesliga/news/harry-kane-gewinnt-den-ballon-dor-2026-39739",
+      "erklaerung": "Amtsinhaber Lula setzte sich am 25. Oktober 2026 laut Wahlgericht TSE mit 51,79 Prozent gegen Flávio Bolsonaro durch, der im ersten Wahlgang am 4. Oktober noch vorn gelegen hatte.",
+      "quelle": "https://www.evangelisch.de/inhalte/260359/26-10-2026/amtsinhaber-lula-gewinnt-praesidentschaftswahl-brasilien",
       "erstellt": "2026-10-31",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0062",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Welche Marke übersprang der DAX am 3. August 2026 erstmals im Schlusskurs?",
-      "antworten": [
-        "26.000 Punkte",
-        "25.000 Punkte",
-        "24.000 Punkte",
-        "30.000 Punkte"
-      ],
-      "erklaerung": "Der Schlusskurs lag bei 26.001,31 Punkten; einen Tag später folgte ein neues Rekordhoch.",
-      "quelle": "https://ms-aktuell.de/welt/04082026-dax-rekordhoch-26266/",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0145",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Wer gewann 2026 in Klagenfurt den Ingeborg-Bachmann-Preis, der in diesem Jahr sein 50. Jubiläum feierte?",
-      "antworten": [
-        "Lena Schätte",
-        "Kinga Tóth",
-        "Magdalena Schrefel",
-        "Natascha Gangl"
-      ],
-      "erklaerung": "Die 1993 geborene Autorin setzte sich gegen 13 Mitbewerber durch und erhielt zusätzlich den Publikumspreis.",
-      "quelle": "https://www.zdfheute.de/panorama/literatur-ingeborg-bachmann-preis-lena-schaette-100.html",
-      "erstellt": "2026-11-21",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0132",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Aus welchem Land stammt der Architekt Smiljan Radić, der 2026 den Pritzker-Preis erhielt?",
-      "antworten": [
-        "Chile",
-        "Kroatien",
-        "Argentinien",
-        "Slowenien"
-      ],
-      "erklaerung": "Radić lebt und arbeitet in Santiago de Chile; der Pritzker-Preis gilt als „Nobelpreis der Architektur“.",
-      "quelle": "https://de.euronews.com/culture/2026/03/12/chile-smiljan-radic-clarke-erhalt-pritzker-architekturpreis-2026",
-      "erstellt": "2026-11-07",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0074",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Wer gewann bei den Oscars 2026 den Preis als bester Nebendarsteller?",
-      "antworten": [
-        "Sean Penn",
-        "Benicio del Toro",
-        "Stellan Skarsgård",
-        "Delroy Lindo"
-      ],
-      "erklaerung": "Penn siegte für „One Battle After Another“ (Verleihung am 15. März 2026); Amy Madigan wurde beste Nebendarstellerin.",
-      "quelle": "https://www.promiflash.de/news/2026/03/16/oscarverleihung-2026-alle-gewinner-auf-einen-blick.html",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0134",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Wie alt war M. John Harrison, als er 2026 den Booker Prize gewann – und damit ältester Preisträger aller Zeiten wurde?",
-      "antworten": [
-        "81 Jahre",
-        "74 Jahre",
-        "68 Jahre",
-        "77 Jahre"
-      ],
-      "erklaerung": "Mit 81 Jahren löste Harrison den bisherigen Altersrekord ab und ist zugleich der erste Science-Fiction-Autor mit dem Preis.",
-      "quelle": "https://www.ibtimes.co.uk/m-john-harrison-wins-2026-booker-prize-1831268",
-      "erstellt": "2026-11-14",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0118",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Wer gewann bei den MTV Video Music Awards im September 2026 in Los Angeles den Hauptpreis „Video of the Year“?",
-      "antworten": [
-        "Taylor Swift",
-        "Madonna",
-        "Sabrina Carpenter",
-        "BTS"
-      ],
-      "erklaerung": "Taylor Swift siegte mit „The Fate of Ophelia“ und baute ihren Rekord als meistausgezeichnete Künstlerin der VMA-Geschichte aus.",
-      "quelle": "https://www.tvinsider.com/1293389/2026-mtv-vmas-winners-kacey-musgraves-dolly-parton-tribute/",
-      "erstellt": "2026-11-06",
       "gueltigBis": "2027-12-31"
     },
     {
@@ -396,35 +260,460 @@
       "gueltigBis": "2027-12-31"
     },
     {
-      "id": "akt26-0036",
+      "id": "akt26-0079",
       "version": 1,
       "kategorie": "Aktuelles 2026",
-      "stufe": "leicht",
-      "frage": "In welchem Land war die totale Sonnenfinsternis am 12. August 2026 zu sehen (in Deutschland nur teilweise)?",
+      "stufe": "ingomania",
+      "frage": "Welcher Song gewann bei den Grammys 2026 die Auszeichnung „Record of the Year“?",
       "antworten": [
-        "Spanien",
-        "Italien",
-        "Griechenland",
-        "Frankreich"
+        "„Luther“ von Kendrick Lamar und SZA",
+        "„Wildflower“ von Billie Eilish",
+        "„Manchild“ von Sabrina Carpenter",
+        "„DtMF“ von Bad Bunny"
       ],
-      "erklaerung": "Der Schatten zog von Grönland über Island nach Spanien und ins westliche Mittelmeer. In Deutschland war nur eine partielle Finsternis kurz vor Sonnenuntergang zu sehen.",
-      "quelle": "https://starwalk.space/de/news/total-solar-eclipse-august-12-2026",
+      "erklaerung": "Die 68. Grammys fanden am 1. Februar 2026 statt; „Wildflower“ wurde Song des Jahres, Olivia Dean bester neuer Künstler.",
+      "quelle": "https://www.thestatesman.com/entertainment/grammy-awards-2026-full-list-of-winners-album-record-song-of-the-year-and-more-1503550473.html",
       "erstellt": "2026-10-24",
       "gueltigBis": "2027-12-31"
     },
     {
-      "id": "akt26-0084",
+      "id": "akt26-0106",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Wer gewann am 27. September 2026 den Berlin-Marathon der Männer?",
+      "antworten": [
+        "Guye Adola",
+        "Gemechu Dida",
+        "Gabriel Geay",
+        "Eliud Kipchoge"
+      ],
+      "erklaerung": "Der Äthiopier Guye Adola siegte in 2:02:50 Stunden (persönliche Bestzeit) vor Gemechu Dida und Gabriel Geay; es war sein zweiter Berlin-Sieg nach 2021.",
+      "quelle": "https://www.letsrun.com/news/2026/09/2026-berlin-marathon-results-guye-adola-20250-and-tigst-assefa-21104-win/",
+      "erstellt": "2026-11-01",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0187",
       "version": 1,
       "kategorie": "Aktuelles 2026",
       "stufe": "mittel",
-      "frage": "Wer erhielt bei den Oscars 2026 den Preis für die beste Regie?",
+      "frage": "In welcher Stadt wird der Friedensnobelpreis überreicht, während die übrigen Nobelpreise in Stockholm verliehen werden?",
       "antworten": [
-        "Paul Thomas Anderson",
-        "Ryan Coogler",
-        "Chloé Zhao",
-        "Joachim Trier"
+        "Oslo",
+        "Kopenhagen",
+        "Helsinki",
+        "Genf"
       ],
-      "erklaerung": "Er gewann für „One Battle After Another“, der auch als bester Film ausgezeichnet wurde.",
+      "erklaerung": "Die Verleihungen 2026 fanden am 10. Dezember statt; in Stockholm überreichte König Carl XVI. Gustaf die Preise.",
+      "quelle": "https://tass.com/science/2233265",
+      "erstellt": "2026-12-12",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0169",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "leicht",
+      "frage": "Wer wurde 2026 zum fünften Mal der weltweit meistgestreamte Künstler auf Spotify (Wrapped, 2. Dezember 2026)?",
+      "antworten": [
+        "Bad Bunny",
+        "Taylor Swift",
+        "Drake",
+        "The Weeknd"
+      ],
+      "erklaerung": "Spotify Wrapped 2026: Bad Bunny führt mit mehr als 19,5 Milliarden Streams zum fünften Mal die weltweite Liste an.",
+      "quelle": "https://de.euronews.com/2026/12/02/spotify-wrapped-2026-bad-bunny-ist-zum-funften-mal-meistgestreamter-kunstler-weltweit",
+      "erstellt": "2026-12-05",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0138",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welchen Film von Sandra Wollner schickt Deutschland ins Rennen um den Auslands-Oscar der 99. Academy Awards?",
+      "antworten": [
+        "Everytime",
+        "In die Sonne schauen",
+        "Gelbe Briefe",
+        "Sound of Falling"
+      ],
+      "erklaerung": "Eine unabhängige Jury wählte die deutsch-österreichische Koproduktion; die Oscar-Nominierungen folgen am 21. Januar 2027.",
+      "quelle": "https://www.zdfheute.de/panorama/oscars-everytime-deutscher-film-nominiert-sandra-wollner-100.html",
+      "erstellt": "2026-11-14",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0145",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Wer gewann 2026 in Klagenfurt den Ingeborg-Bachmann-Preis, der in diesem Jahr sein 50. Jubiläum feierte?",
+      "antworten": [
+        "Lena Schätte",
+        "Kinga Tóth",
+        "Magdalena Schrefel",
+        "Natascha Gangl"
+      ],
+      "erklaerung": "Die 1993 geborene Autorin setzte sich gegen 13 Mitbewerber durch und erhielt zusätzlich den Publikumspreis.",
+      "quelle": "https://www.zdfheute.de/panorama/literatur-ingeborg-bachmann-preis-lena-schaette-100.html",
+      "erstellt": "2026-11-21",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0156",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Wonach soll die chinesische Mondmission Chang’e-7 am Südpol des Mondes erstmals direkt suchen?",
+      "antworten": [
+        "Wassereis",
+        "Helium-3",
+        "Seltene Erden",
+        "Spuren von Leben"
+      ],
+      "erklaerung": "Die Mission besteht aus Orbiter, Lander, Hüpfer und Rover; ihr Start wurde 2026 wegen eines Tropensturms verschoben.",
+      "quelle": "https://www.planetary.org/space-missions/change-7",
+      "erstellt": "2026-11-21",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0131",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Wer erhielt im Mai 2026 in Aachen den Internationalen Karlspreis?",
+      "antworten": [
+        "Mario Draghi",
+        "Emmanuel Macron",
+        "Ursula von der Leyen",
+        "Christine Lagarde"
+      ],
+      "erklaerung": "Der frühere EZB-Präsident und italienische Ministerpräsident wurde am 14. Mai 2026 im Krönungssaal des Aachener Rathauses geehrt; von der Leyen erhielt den Preis 2025.",
+      "quelle": "https://www.land.nrw/startseite/herausragender-europaeer-mario-draghi-im-aachener-rathaus-mit-dem-karlspreis",
+      "erstellt": "2026-11-07",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0125",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Was wurde 2026 erstmals nach 74 Ausgaben ausgesetzt – angeblich aus Spargründen?",
+      "antworten": [
+        "Die Bambi-Verleihung",
+        "Die Goldene Kamera",
+        "Der Deutsche Fernsehpreis",
+        "Der Echo Pop"
+      ],
+      "erklaerung": "Der Medienkonzern Burda setzte den Bambi 2026 aus; für 2027 ist ein Neustart mit neuem Konzept geplant.",
+      "quelle": "https://www.joyn.de/bts/themen/programmaenderung/paukenschlag-bambi-verleihung2026-faellt-aus-151108",
+      "erstellt": "2026-11-06",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0056",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welche Partei wurde bei der Berlin-Wahl im September 2026 hinter der Linken Zweite?",
+      "antworten": [
+        "CDU",
+        "AfD",
+        "Die Grünen",
+        "SPD"
+      ],
+      "erklaerung": "Die CDU erreichte vorläufig 18,8 Prozent (Linke 25,7, AfD 16,3); die SPD fiel mit 12,1 Prozent auf ihr schlechtestes Berliner Ergebnis.",
+      "quelle": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/581533/wahl-zum-abgeordnetenhaus-berlin-2026-die-linke-wird-erstmals-staerkste-kraft/",
+      "erstellt": "2026-10-24",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0167",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Auf wie viel Milliarden Euro steigt laut dem Bundeshaushalt 2027 die Neuverschuldung?",
+      "antworten": [
+        "Auf rund 210 Milliarden Euro",
+        "Auf rund 90 Milliarden Euro",
+        "Auf rund 150 Milliarden Euro",
+        "Auf rund 300 Milliarden Euro"
+      ],
+      "erklaerung": "Der Haushaltsausschuss beschloss den Etat am 13. November 2026; das Parlament stimmt in der Sitzungswoche Ende November ab.",
+      "quelle": "https://www.boersen-zeitung.de/konjunktur-politik/neuverschuldung-steigt-auf-210-mrd-euro",
+      "erstellt": "2026-11-28",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0191",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Auf welchen Satz soll laut Haushaltsbegleitgesetz 2027 die Stromsteuer für 2027 sinken?",
+      "antworten": [
+        "Auf 1 Euro je Megawattstunde",
+        "Auf 10 Euro je Megawattstunde",
+        "Auf 15 Euro je Megawattstunde",
+        "Auf 0 Euro (Abschaffung)"
+      ],
+      "erklaerung": "Der Satz sinkt von 20,50 Euro auf den EU-Mindestsatz von einem Euro je Megawattstunde – befristet für 2027.",
+      "quelle": "https://www.topagrar.com/management-und-politik/news/bundestag-beschliesst-stromsteuersenkung-fur-alle-und-zuckersteuer-20031666.html",
+      "erstellt": "2026-12-12",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0165",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Wer erhielt beim Deutschen Filmpreis 2026 den Ehrenpreis für sein Lebenswerk?",
+      "antworten": [
+        "Wim Wenders",
+        "Volker Schlöndorff",
+        "Tom Tykwer",
+        "Werner Herzog"
+      ],
+      "erklaerung": "Die 76. Verleihung fand am 29. Mai 2026 in Berlin statt.",
+      "quelle": "https://www.bundesregierung.de/breg-de/aktuelles/kulturstaatsminister-verleiht-76-deutschen-filmpreis-weimer-deutscher-film-von-seiner-besten-seite--2434464",
+      "erstellt": "2026-11-28",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0166",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welcher Film von Michael Herbig erhielt beim Deutschen Filmpreis 2026 die Lola für den besucherstärksten Film?",
+      "antworten": [
+        "Das Kanu des Manitu",
+        "Der Schuh des Manitu",
+        "Traumschiff Surprise",
+        "Buddy"
+      ],
+      "erklaerung": "Der Film zog über fünf Millionen Zuschauer in die Kinos.",
+      "quelle": "https://www.tvmovie.de/news/deutscher-filmpreis-2026-heute-live-alle-gewinner-der-goldenen-lola-im-ueberblick-158797",
+      "erstellt": "2026-11-28",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0091",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "leicht",
+      "frage": "Welche US-Amerikanerin gewann bei den Olympischen Winterspielen 2026 in Mailand und Cortina Gold im Eiskunstlauf-Einzel der Frauen?",
+      "antworten": [
+        "Alysa Liu",
+        "Amber Glenn",
+        "Isabeau Levito",
+        "Bradie Tennell"
+      ],
+      "erklaerung": "Alysa Liu gewann am 19. Februar 2026 mit 226,79 Punkten vor den Japanerinnen Kaori Sakamoto und Ami Nakai. Es war das erste US-Gold im Frauen-Einzel seit Sarah Hughes 2002.",
+      "quelle": "https://www.opb.org/article/2026/02/19/alysa-liu-gives-us-its-first-women-s-figure-skating-olympic-gold-in-24-years-bests-japanese-rivals",
+      "erstellt": "2026-10-30",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0104",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Mit welchem Ergebnis gewann der FC Bayern am 14. Mai 2026 in Köln das DFB-Pokalfinale der Frauen gegen den VfL Wolfsburg?",
+      "antworten": [
+        "4:0",
+        "2:1",
+        "3:1",
+        "1:0 nach Verlängerung"
+      ],
+      "erklaerung": "Die Bayern-Frauen siegten am 14. Mai 2026 vor 46.064 Zuschauern in Köln mit 4:0 (1:0) gegen Wolfsburg und holten ihren dritten Pokalsieg nach 2012 und 2025.",
+      "quelle": "https://www.zdfheute.de/sport/frauen-dfb-pokal-vfl-wolfsburg-bayern-muenchen-100.html",
+      "erstellt": "2026-11-01",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0110",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Wer wurde zum wertvollsten Spieler (MVP) der World Series 2026 gewählt?",
+      "antworten": [
+        "William Contreras",
+        "Christian Yelich",
+        "Jackson Chourio",
+        "Freddy Peralta"
+      ],
+      "erklaerung": "Der Catcher der Milwaukee Brewers war erst der achte Fänger, der diese Auszeichnung erhielt.",
+      "quelle": "https://www.wisn.com/article/world-series-milwaukee-brewers-win-history-rays/74278356",
+      "erstellt": "2026-11-01",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0147",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welcher Autor gewann 2026 den Pulitzer-Preis für Belletristik mit einem Roman über einen Soldaten im Ersten Weltkrieg, der in einem einzigen Satz erzählt ist?",
+      "antworten": [
+        "Daniel Kraus",
+        "Talene Monahon",
+        "Percival Everett",
+        "Richard Powers"
+      ],
+      "erklaerung": "„Angel Down“ erschien bei Atria Books; die Pulitzer-Preise wurden am 4. Mai 2026 bekanntgegeben.",
+      "quelle": "https://www.kirkusreviews.com/news-and-features/articles/winners-of-the-2026-pulitzer-prizes-announced/",
+      "erstellt": "2026-11-21",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0087",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "leicht",
+      "frage": "Welches Land führte den Medaillenspiegel der Commonwealth Games 2026 in Glasgow an?",
+      "antworten": [
+        "Australien",
+        "Kanada",
+        "Indien",
+        "Neuseeland"
+      ],
+      "erklaerung": "Australien lag am Ende der Spiele (bis 2. August 2026) klar vor England, das mit 29 Goldmedaillen Zweiter wurde.",
+      "quelle": "https://www.outlookindia.com/sports/commonwealth-games-2026",
+      "erstellt": "2026-10-25",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0162",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Wer wurde bei den Emmys 2026 als bester Hauptdarsteller in einer Dramaserie für „The Pitt“ ausgezeichnet?",
+      "antworten": [
+        "Noah Wyle",
+        "Pedro Pascal",
+        "Adam Scott",
+        "Jeff Bridges"
+      ],
+      "erklaerung": "Die Serie gewann zugleich den Emmy als beste Dramaserie.",
+      "quelle": "https://www.npr.org/2026/09/14/nx-s1-5957565/emmys-2026-winners",
+      "erstellt": "2026-11-28",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0152",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welche Entfernung zur Erde erreichte die Raumsonde Voyager 1 am 18. November 2026 – gemessen in der Laufzeit des Lichts?",
+      "antworten": [
+        "Einen Lichttag",
+        "Eine Lichtstunde",
+        "Eine Lichtwoche",
+        "Ein Lichtjahr"
+      ],
+      "erklaerung": "Das entspricht rund 25,9 Milliarden Kilometern; so weit war noch kein von Menschen gebautes Objekt entfernt.",
+      "quelle": "https://www.dlr.de/de/blog/archiv/2026/sonde-voyager-1-ist-jetzt-einen-lichttag-entfernt",
+      "erstellt": "2026-11-21",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0183",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "leicht",
+      "frage": "Welche Schauspielerin und Sängerin, als Kinderstar berühmt geworden, starb am 8. Dezember 2026 im Alter von 83 Jahren?",
+      "antworten": [
+        "Cornelia Froboess",
+        "Caterina Valente",
+        "Hildegard Knef",
+        "Mireille Mathieu"
+      ],
+      "erklaerung": "Die Nachricht ging über die Deutsche Presse-Agentur; ihre Kinder teilten den Tod mit.",
+      "quelle": "https://www.salzburg24.at/news/welt/vom-kinderstar-zur-grande-dame-cornelia-froboess-im-alter-von-83-jahren-verstorben-art-347202",
+      "erstellt": "2026-12-12",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0149",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Wer wurde beim Österreichischen Filmpreis 2026 für „Vier minus drei“ als bester Regisseur ausgezeichnet?",
+      "antworten": [
+        "Adrian Goiginger",
+        "Arash T. Riahi",
+        "Ulrich Seidl",
+        "Jessica Hausner"
+      ],
+      "erklaerung": "Goiginger räumte mit seinem Film fünf Auszeichnungen ab; die Gala fand am 18. Juni 2026 statt.",
+      "quelle": "https://www.salzburg24.at/news/salzburg/adrian-goiginger-raeumt-mit-vier-minus-drei-beim-oesterreichischen-filmpreis-ab-art-329166",
+      "erstellt": "2026-11-21",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0158",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welches Wort wählte das Cambridge Dictionary für 2026 zum Wort des Jahres – mit Blick auf künstliche Intelligenz?",
+      "antworten": [
+        "Human",
+        "Agent",
+        "Analogue",
+        "Wholesome"
+      ],
+      "erklaerung": "Die Wahl wurde am 18. November 2026 bekanntgegeben; 2025 hatte „parasocial“ gewonnen.",
+      "quelle": "https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/",
+      "erstellt": "2026-11-28",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0122",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welcher Film des Südkoreaners Lee Chang-dong erhielt bei den Filmfestspielen von Venedig 2026 den Großen Preis der Jury (Silberner Löwe)?",
+      "antworten": [
+        "Possible Love",
+        "Burning",
+        "Poetry",
+        "Oasis"
+      ],
+      "erklaerung": "Lee Chang-dong, der 2018 mit „Burning“ in Cannes bekannt wurde, gewann in Venedig den Silbernen Löwen für „Possible Love“.",
+      "quelle": "https://www.avclub.com/venice-film-festival-winners-2026",
+      "erstellt": "2026-11-06",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0128",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welcher Demokrat bewarb sich nach den Zwischenwahlen 2026 um das Amt des Sprechers des Repräsentantenhauses?",
+      "antworten": [
+        "Hakeem Jeffries",
+        "Chuck Schumer",
+        "Mike Johnson",
+        "Nancy Pelosi"
+      ],
+      "erklaerung": "Der bisherige Sprecher Mike Johnson (Republikaner) verzichtete sogar auf den Posten des Minderheitsführers.",
+      "quelle": "https://abc7news.com/live-updates/midterm-elections-2026-live-updates-election-results-key-races-us/20001292/entry/20015664/",
+      "erstellt": "2026-11-07",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0074",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Wer gewann bei den Oscars 2026 den Preis als bester Nebendarsteller?",
+      "antworten": [
+        "Sean Penn",
+        "Benicio del Toro",
+        "Stellan Skarsgård",
+        "Delroy Lindo"
+      ],
+      "erklaerung": "Penn siegte für „One Battle After Another“ (Verleihung am 15. März 2026); Amy Madigan wurde beste Nebendarstellerin.",
       "quelle": "https://www.promiflash.de/news/2026/03/16/oscarverleihung-2026-alle-gewinner-auf-einen-blick.html",
       "erstellt": "2026-10-24",
       "gueltigBis": "2027-12-31"
@@ -447,873 +736,6 @@
       "gueltigBis": "2027-12-31"
     },
     {
-      "id": "akt26-0071",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Wer gewann den Großen Preis der Niederlande 2026 in Zandvoort, nachdem er Mercedes-Pilot Antonelli in der Schlussphase überholt hatte?",
-      "antworten": [
-        "Lando Norris",
-        "George Russell",
-        "Charles Leclerc",
-        "Lewis Hamilton"
-      ],
-      "erklaerung": "Norris gewann vor Antonelli und Russell; Russell hatte am Samstag den Sprint gewonnen, Verstappen schied nach einer Runde aus.",
-      "quelle": "https://www.silverstone.co.uk/news/f1-2026-dutch-grand-prix-results-norris-overcomes-antonelli-win-zandvoort-russell-takes-sprint",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0112",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welche Schriftstellerin erhielt im Oktober 2026 in Darmstadt den Georg-Büchner-Preis?",
-      "antworten": [
-        "Christine Wunnicke",
-        "Judith Schalansky",
-        "Juli Zeh",
-        "Ursula Krechel"
-      ],
-      "erklaerung": "Der mit 50 000 Euro dotierte Preis wurde am 24. Oktober 2026 verliehen; Ursula Krechel war die Preisträgerin 2025.",
-      "quelle": "https://www.hessenschau.de/kultur/georg-buechner-preis-2026-fuer-christine-wunnicke-v2,buechner-preis-104.html",
-      "erstellt": "2026-11-01",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0137",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "In welcher bulgarischen Stadt findet der Eurovision Song Contest 2027 statt?",
-      "antworten": [
-        "Burgas",
-        "Sofia",
-        "Warna",
-        "Plowdiw"
-      ],
-      "erklaerung": "EBU und der Sender BNT wählten am 13. August 2026 die Küstenstadt Burgas; der Wettbewerb läuft vom 11. bis 15. Mai 2027.",
-      "quelle": "https://www.zdfheute.de/panorama/esc-eurovision-song-contest-bulgarien-burgas-2027-rumaenien-bangaranga-host-city-100.html",
-      "erstellt": "2026-11-14",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0171",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welches Wort kürte Oxford University Press am 1. Dezember 2026 zum englischen Wort des Jahres?",
-      "antworten": [
-        "„Slopaganda“",
-        "„Rage bait“",
-        "„Brain rot“",
-        "„Vibe coding“"
-      ],
-      "erklaerung": "„Slopaganda“ verbindet „Slop“ (KI-Massenware) mit „Propaganda“; die Häufigkeit stieg laut Oxford um 1.300 %.",
-      "quelle": "https://newsweek.com/oxford-word-of-the-year-2026-12771061",
-      "erstellt": "2026-12-05",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0161",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "An welchem Datum findet die 99. Oscar-Verleihung statt?",
-      "antworten": [
-        "Am 14. März 2027",
-        "Am 7. März 2027",
-        "Am 28. Februar 2027",
-        "Am 21. März 2027"
-      ],
-      "erklaerung": "Die 100. Verleihung ist für den 5. März 2028 angesetzt.",
-      "quelle": "https://au.variety.com/2026/film/oscars-2027-2028-ceremony-dates-march-35012/",
-      "erstellt": "2026-11-28",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0077",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Welchen seit Apollo 13 (1970) bestehenden Rekord brach die Artemis-II-Crew im April 2026?",
-      "antworten": [
-        "Größte Entfernung von der Erde",
-        "Längste Mission im Mondorbit",
-        "Höchste Geschwindigkeit eines Raumschiffs",
-        "Nächste Annäherung an den Mond"
-      ],
-      "erklaerung": "Orion entfernte sich rund 406.000 Kilometer von der Erde und übertraf damit Apollo 13 (etwa 400.000 Kilometer).",
-      "quelle": "https://www.globalsecurity.org/space/library/news/2026/space-260406-nasa01.htm",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0105",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "leicht",
-      "frage": "Welches Land stand bei den Asienspielen 2026 in Aichi und Nagoya an der Spitze des Medaillenspiegels?",
-      "antworten": [
-        "China",
-        "Japan",
-        "Südkorea",
-        "Indien"
-      ],
-      "erklaerung": "Bei den Asienspielen in Aichi und Nagoya (19. September bis 4. Oktober 2026) holte China mit großem Abstand die meisten Goldmedaillen vor Gastgeber Japan.",
-      "quelle": "https://en.wikipedia.org/wiki/2026_Asian_Games",
-      "erstellt": "2026-11-01",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0159",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Welche Wortendung kürte Dictionary.com 2026 zum Wort des Jahres?",
-      "antworten": [
-        "„maxxing“",
-        "„core“",
-        "„gate“",
-        "„pilled“"
-      ],
-      "erklaerung": "Das Wort steht für das Maximieren oder Optimieren von etwas und lässt sich an fast jedes Wort hängen.",
-      "quelle": "https://katv.com/news/nation-world/maxxing-named-dictionarycom-2026-word-of-the-year-why-internet-slang-maximize-looksmaxxing-tanmaxxing-nonnamaxxing-cozymaxxing-social-media-affordability-data-center-odyssey-unc-definition-viral",
-      "erstellt": "2026-11-28",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0056",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Welche Partei wurde bei der Berlin-Wahl im September 2026 hinter der Linken Zweite?",
-      "antworten": [
-        "CDU",
-        "AfD",
-        "Die Grünen",
-        "SPD"
-      ],
-      "erklaerung": "Die CDU erreichte vorläufig 18,8 Prozent (Linke 25,7, AfD 16,3); die SPD fiel mit 12,1 Prozent auf ihr schlechtestes Berliner Ergebnis.",
-      "quelle": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/581533/wahl-zum-abgeordnetenhaus-berlin-2026-die-linke-wird-erstmals-staerkste-kraft/",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0052",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welcher Weltstar trat in Bad Bunnys Halbzeitshow beim Super Bowl LX als Gast auf und sang „Die With a Smile“?",
-      "antworten": [
-        "Lady Gaga",
-        "Taylor Swift",
-        "Beyoncé",
-        "Dua Lipa"
-      ],
-      "erklaerung": "Gaga sang eine lateinamerikanisch angehauchte Version, auch Ricky Martin war dabei (8. Februar 2026, Santa Clara).",
-      "quelle": "https://thewrap.com/media-platforms/tv/bad-bunny-super-bowl-halftime-show-guests-lady-gaga-ricky-martin",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0169",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "leicht",
-      "frage": "Wer wurde 2026 zum fünften Mal der weltweit meistgestreamte Künstler auf Spotify (Wrapped, 2. Dezember 2026)?",
-      "antworten": [
-        "Bad Bunny",
-        "Taylor Swift",
-        "Drake",
-        "The Weeknd"
-      ],
-      "erklaerung": "Spotify Wrapped 2026: Bad Bunny führt mit mehr als 19,5 Milliarden Streams zum fünften Mal die weltweite Liste an.",
-      "quelle": "https://de.euronews.com/2026/12/02/spotify-wrapped-2026-bad-bunny-ist-zum-funften-mal-meistgestreamter-kunstler-weltweit",
-      "erstellt": "2026-12-05",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0160",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Wer moderiert die 99. Oscar-Verleihung im März 2027?",
-      "antworten": [
-        "Conan O’Brien",
-        "Jimmy Kimmel",
-        "Ellen DeGeneres",
-        "Billy Crystal"
-      ],
-      "erklaerung": "Die Academy gab im Mai 2026 bekannt, dass O’Brien erneut als Gastgeber zurückkehrt.",
-      "quelle": "https://www.pbs.org/newshour/arts/conan-obrien-will-return-to-host-the-99th-academy-awards-next-year",
-      "erstellt": "2026-11-28",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0170",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "leicht",
-      "frage": "Wer gewann am 22. November 2026 in Turin erstmals die ATP Finals?",
-      "antworten": [
-        "Carlos Alcaraz",
-        "Jannik Sinner",
-        "Novak Djokovic",
-        "Daniil Medwedew"
-      ],
-      "erklaerung": "Alcaraz schlug im Finale Alexander Zverev 6:2, 7:6 und holte erstmals den Titel beim Saisonabschluss.",
-      "quelle": "https://www.ewn.co.za/2026/11/23/alcaraz-downs-zverev-to-win-atp-finals-for-first-time",
-      "erstellt": "2026-12-05",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0174",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welche Rockband war 2026 laut Spotify Wrapped der meistgestreamte Künstler in Deutschland?",
-      "antworten": [
-        "Linkin Park",
-        "Rammstein",
-        "Die Toten Hosen",
-        "Coldplay"
-      ],
-      "erklaerung": "Linkin Park führt die deutschen Spotify-Jahrescharts 2026 an, vor Taylor Swift und Pashanim.",
-      "quelle": "https://www.zdfheute.de/panorama/linkin-park-spotify-jahrescharts-100.html",
-      "erstellt": "2026-12-05",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0069",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Welche Weltrekordzeit lief die Amerikanerin Masai Russell am selben Abend in Zürich über 100 m Hürden?",
-      "antworten": [
-        "12,09 Sekunden",
-        "12,12 Sekunden",
-        "12,16 Sekunden",
-        "12,04 Sekunden"
-      ],
-      "erklaerung": "Neben dos Santos gelang ihr beim Weltklasse Zürich ebenfalls ein Weltrekord (27. August 2026).",
-      "quelle": "https://www.zdfheute.de/sport/diamond-league-dos-santos-400-meter-huerden-weltrekord-100.html",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0092",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Zum wievielten Mal in Folge gewann der Schweizer Marco Odermatt im März 2026 den Ski-Gesamtweltcup?",
-      "antworten": [
-        "Zum fünften Mal",
-        "Zum vierten Mal",
-        "Zum dritten Mal",
-        "Zum sechsten Mal"
-      ],
-      "erklaerung": "Odermatt sicherte sich am 13. März 2026 mit Rang 3 in der Abfahrt von Courchevel vorzeitig seine fünfte große Kristallkugel in Folge. Nur Marcel Hirscher hat mit acht Titeln in Serie mehr gewonnen.",
-      "quelle": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/abfahrt-maenner-courchevel-mit-rang-3-odermatt-gewinnt-gesamt-und-abfahrtsweltcup",
-      "erstellt": "2026-10-30",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0133",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Wer gewann am 9. November 2026 in London den Booker Prize für den Roman „The End of Everything“?",
-      "antworten": [
-        "M. John Harrison",
-        "Douglas Stuart",
-        "Marlon James",
-        "Elizabeth Strout"
-      ],
-      "erklaerung": "Die Jury entschied einstimmig für den britischen Autor; der Preis ist mit 50.000 Pfund dotiert.",
-      "quelle": "https://www.adn.com/arts/books/2026/11/10/the-end-of-everything-by-m-john-harrison-wins-the-2026-booker-prize-for-fiction/",
-      "erstellt": "2026-11-14",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0163",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Welcher Schauspieler gewann bei den Emmys 2026 gleich zwei Hauptdarsteller-Preise – für „Widow’s Bay“ und „The Beast in Me“?",
-      "antworten": [
-        "Matthew Rhys",
-        "Noah Wyle",
-        "Jeremy Allen White",
-        "Adam Scott"
-      ],
-      "erklaerung": "Rhys siegte damit sowohl in der Comedy- als auch in der Miniserien-Kategorie.",
-      "quelle": "https://thenightly.com.au/culture/emmy-awards-2026-full-list-of-winners-as-the-pitt-and-widows-bay-dominate-tvs-night-of-nights-c-22873080",
-      "erstellt": "2026-11-28",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0166",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welcher Film von Michael Herbig erhielt beim Deutschen Filmpreis 2026 die Lola für den besucherstärksten Film?",
-      "antworten": [
-        "Das Kanu des Manitu",
-        "Der Schuh des Manitu",
-        "Traumschiff Surprise",
-        "Buddy"
-      ],
-      "erklaerung": "Der Film zog über fünf Millionen Zuschauer in die Kinos.",
-      "quelle": "https://www.tvmovie.de/news/deutscher-filmpreis-2026-heute-live-alle-gewinner-der-goldenen-lola-im-ueberblick-158797",
-      "erstellt": "2026-11-28",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0127",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welche Partei gewann bei den US-Zwischenwahlen am 3. November 2026 die Mehrheit im Repräsentantenhaus?",
-      "antworten": [
-        "Die Demokraten",
-        "Die Republikaner",
-        "Die Libertären",
-        "Die Grünen"
-      ],
-      "erklaerung": "Die Demokraten holten mehr als die nötigen 218 Sitze; die Republikaner hatten vorher knapp regiert.",
-      "quelle": "https://www.aljazeera.com/news/2026/11/4/democratic-party-gains-us-house-majority-in-2026-midterm-elections",
-      "erstellt": "2026-11-07",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0049",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Wer wurde im Februar 2026 Dschungelkönig bei „Ich bin ein Star – Holt mich hier raus!“?",
-      "antworten": [
-        "Gil Ofarim",
-        "Samira Yavuz",
-        "Hubert Fella",
-        "Ross Antony"
-      ],
-      "erklaerung": "Ofarim gewann das Finale der 19. Staffel am 8. Februar 2026 vor Samira Yavuz.",
-      "quelle": "https://www.tvmovie.de/news/dschungelcamp-gil-ofarim-ist-dschungelkoenig-und-die-fans-laufen-sturm-155892",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0072",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Wie viele der 199 Parlamentssitze gewann die Tisza-Partei von Péter Magyar bei der Ungarn-Wahl am 12. April 2026?",
-      "antworten": [
-        "141 Sitze",
-        "133 Sitze",
-        "120 Sitze",
-        "155 Sitze"
-      ],
-      "erklaerung": "Damit hatte Tisza eine Zweidrittelmehrheit; Fidesz kam auf 52 Sitze, Mi Hazánk auf sechs. Orbáns 16 Jahre an der Macht endeten.",
-      "quelle": "https://www.bluewin.ch/de/news/international/zweidrittelmehrheit-fuer-tisza-gesichert-betrugsvorwurf-von-magyar-li.3195432",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0129",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Wer erhielt am 3. November 2026 in Paris den Prix Goncourt?",
-      "antworten": [
-        "Philippe Jaenada",
-        "Sylvain Prudhomme",
-        "Laurent Mauvignier",
-        "Nathacha Appanah"
-      ],
-      "erklaerung": "Ausgezeichnet wurde „L’Inconnue du quai de Javel“ mit sechs zu drei Stimmen vor Sylvain Prudhomme; Mauvignier gewann 2025.",
-      "quelle": "https://fr.euronews.com/2026/11/03/prix-goncourt-2026-philippe-jaenada-recompense-pour-son-roman-linconnue-du-quai-de-javel",
-      "erstellt": "2026-11-07",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0095",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "leicht",
-      "frage": "Wer gewann am 25. Oktober 2026 die Stichwahl um das Präsidentenamt in Brasilien?",
-      "antworten": [
-        "Luiz Inácio Lula da Silva",
-        "Flávio Bolsonaro",
-        "Jair Bolsonaro",
-        "Tarcísio de Freitas"
-      ],
-      "erklaerung": "Amtsinhaber Lula setzte sich am 25. Oktober 2026 laut Wahlgericht TSE mit 51,79 Prozent gegen Flávio Bolsonaro durch, der im ersten Wahlgang am 4. Oktober noch vorn gelegen hatte.",
-      "quelle": "https://www.evangelisch.de/inhalte/260359/26-10-2026/amtsinhaber-lula-gewinnt-praesidentschaftswahl-brasilien",
-      "erstellt": "2026-10-31",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0117",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Wer wurde bei den Emmys 2026 als beste Hauptdarstellerin in einer Dramaserie für „Pluribus“ ausgezeichnet?",
-      "antworten": [
-        "Rhea Seehorn",
-        "Bella Ramsey",
-        "Keri Russell",
-        "Sarah Snook"
-      ],
-      "erklaerung": "Rhea Seehorn gewann den Emmy für ihre Rolle in „Pluribus“; Jean Smart siegte bei den Comedyserien für „Hacks“.",
-      "quelle": "https://www.npr.org/2026/09/14/nx-s1-5957565/emmys-2026-winners",
-      "erstellt": "2026-11-06",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0158",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Welches Wort wählte das Cambridge Dictionary für 2026 zum Wort des Jahres – mit Blick auf künstliche Intelligenz?",
-      "antworten": [
-        "Human",
-        "Agent",
-        "Analogue",
-        "Wholesome"
-      ],
-      "erklaerung": "Die Wahl wurde am 18. November 2026 bekanntgegeben; 2025 hatte „parasocial“ gewonnen.",
-      "quelle": "https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/",
-      "erstellt": "2026-11-28",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0146",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Auf welche Summe wurde das Preisgeld des Ingeborg-Bachmann-Preises im Jubiläumsjahr 2026 angehoben?",
-      "antworten": [
-        "30.000 Euro",
-        "25.000 Euro",
-        "40.000 Euro",
-        "50.000 Euro"
-      ],
-      "erklaerung": "Zuvor lag die Dotierung bei 25.000 Euro; 2026 fanden die Tage der deutschsprachigen Literatur zum 50. Mal statt.",
-      "quelle": "https://www.tt.com/artikel/30937006/ein-text-von-existenzieller-wucht-lena-schaette-gewinnt-bachmann-preis-2026",
-      "erstellt": "2026-11-21",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0149",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Wer wurde beim Österreichischen Filmpreis 2026 für „Vier minus drei“ als bester Regisseur ausgezeichnet?",
-      "antworten": [
-        "Adrian Goiginger",
-        "Arash T. Riahi",
-        "Ulrich Seidl",
-        "Jessica Hausner"
-      ],
-      "erklaerung": "Goiginger räumte mit seinem Film fünf Auszeichnungen ab; die Gala fand am 18. Juni 2026 statt.",
-      "quelle": "https://www.salzburg24.at/news/salzburg/adrian-goiginger-raeumt-mit-vier-minus-drei-beim-oesterreichischen-filmpreis-ab-art-329166",
-      "erstellt": "2026-11-21",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0104",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Mit welchem Ergebnis gewann der FC Bayern am 14. Mai 2026 in Köln das DFB-Pokalfinale der Frauen gegen den VfL Wolfsburg?",
-      "antworten": [
-        "4:0",
-        "2:1",
-        "3:1",
-        "1:0 nach Verlängerung"
-      ],
-      "erklaerung": "Die Bayern-Frauen siegten am 14. Mai 2026 vor 46.064 Zuschauern in Köln mit 4:0 (1:0) gegen Wolfsburg und holten ihren dritten Pokalsieg nach 2012 und 2025.",
-      "quelle": "https://www.zdfheute.de/sport/frauen-dfb-pokal-vfl-wolfsburg-bayern-muenchen-100.html",
-      "erstellt": "2026-11-01",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0128",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Welcher Demokrat bewarb sich nach den Zwischenwahlen 2026 um das Amt des Sprechers des Repräsentantenhauses?",
-      "antworten": [
-        "Hakeem Jeffries",
-        "Chuck Schumer",
-        "Mike Johnson",
-        "Nancy Pelosi"
-      ],
-      "erklaerung": "Der bisherige Sprecher Mike Johnson (Republikaner) verzichtete sogar auf den Posten des Minderheitsführers.",
-      "quelle": "https://abc7news.com/live-updates/midterm-elections-2026-live-updates-election-results-key-races-us/20001292/entry/20015664/",
-      "erstellt": "2026-11-07",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0108",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "leicht",
-      "frage": "Welcher Mercedes-Pilot gewann am 25. Oktober 2026 den Großen Preis der USA in Austin?",
-      "antworten": [
-        "Kimi Antonelli",
-        "George Russell",
-        "Max Verstappen",
-        "Lewis Hamilton"
-      ],
-      "erklaerung": "Antonelli siegte von der Pole Position mit über 13 Sekunden Vorsprung – sein neunter Saisonsieg; den WM-Titel konnte er damit noch nicht perfekt machen.",
-      "quelle": "https://www.radiox.co.uk/news/sport/united-states-gp-kimi-antonelli-wins-austin-r/",
-      "erstellt": "2026-11-01",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0144",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Welcher Schriftsteller, der in „Die Welt im Rücken“ über seine bipolare Erkrankung schrieb, erhält 2026 den Kleist-Preis?",
-      "antworten": [
-        "Thomas Melle",
-        "Clemens J. Setz",
-        "Daniel Kehlmann",
-        "Thomas Kunst"
-      ],
-      "erklaerung": "Der mit dem Kleist-Preis ausgezeichnete Autor ist 51 Jahre alt; die Auszeichnung wurde von Heinrich von Berenberg als Vertrauensperson vergeben.",
-      "quelle": "https://orf.at/stories/3427403/",
-      "erstellt": "2026-11-14",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0151",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Ab wann gelten die wichtigsten Änderungen der Grundsicherung, die das Bürgergeld ersetzt?",
-      "antworten": [
-        "Ab dem 1. Juli 2026",
-        "Ab dem 1. Januar 2026",
-        "Ab dem 1. April 2026",
-        "Ab dem 1. Januar 2027"
-      ],
-      "erklaerung": "Die Änderungen treten schrittweise ab Juli 2026 in Kraft; die Regelsätze bleiben gleich.",
-      "quelle": "https://www.berliner-zeitung.de/news/bundestag-schafft-buergergeld-ab-neue-grundsicherung-gilt-ab-juli-li.10022719",
-      "erstellt": "2026-11-21",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0119",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Welche Sängerin wurde bei den MTV VMAs 2026 zur „Artist of the Year“ gekürt und räumte mit „Confessions II“ mehrere Preise ab?",
-      "antworten": [
-        "Madonna",
-        "Lady Gaga",
-        "Beyoncé",
-        "Dua Lipa"
-      ],
-      "erklaerung": "Madonna gewann bei der Verleihung am 27. September 2026 im Peacock Theater unter anderem auch Best Dance und Best Album.",
-      "quelle": "https://www.tvinsider.com/1293389/2026-mtv-vmas-winners-kacey-musgraves-dolly-parton-tribute/",
-      "erstellt": "2026-11-06",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0143",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welcher US-Schauspieler, bekannt als TV-Privatdetektiv Mike Hammer, starb am 10. November 2026 im Alter von 85 Jahren?",
-      "antworten": [
-        "Stacy Keach",
-        "Tom Selleck",
-        "Burt Reynolds",
-        "Don Johnson"
-      ],
-      "erklaerung": "Stacy Keach spielte Mike Hammer in den 1980er-Jahren und war auch in „American History X“ zu sehen.",
-      "quelle": "https://www.filmstarts.de/nachrichten/1000231778.html",
-      "erstellt": "2026-11-14",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0120",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Welche Band gewann bei den MTV VMAs 2026 den Preis „Song of the Year“ mit dem Titel „Swim“?",
-      "antworten": [
-        "BTS",
-        "Blackpink",
-        "Stray Kids",
-        "Coldplay"
-      ],
-      "erklaerung": "BTS wurde für „Swim“ als Song des Jahres ausgezeichnet; als bester Newcomer siegte Sienna Spiro.",
-      "quelle": "https://www.tvinsider.com/1293389/2026-mtv-vmas-winners-kacey-musgraves-dolly-parton-tribute/",
-      "erstellt": "2026-11-06",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0135",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "In welcher Stadt begann am 9. November 2026 die 31. UN-Klimakonferenz (COP31)?",
-      "antworten": [
-        "Antalya",
-        "Istanbul",
-        "Ankara",
-        "Sydney"
-      ],
-      "erklaerung": "Die Konferenz dauert bis zum 20. November; der Gipfel der Staats- und Regierungschefs fand am 11. und 12. November statt.",
-      "quelle": "https://aa.com.tr/en/turkiye/cop31-climate-summit-opens-in-turkiye-amid-calls-for-stronger-action/4116474",
-      "erstellt": "2026-11-14",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0082",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Auf welchem Platz landete Gastgeber Österreich mit „Tanzschein“ von Cosmó beim ESC 2026 in Wien?",
-      "antworten": [
-        "Platz 24",
-        "Platz 15",
-        "Platz 19",
-        "Platz 21"
-      ],
-      "erklaerung": "Österreich bekam im Finale in Wien nur 6 Punkte; Bulgarien gewann.",
-      "quelle": "https://www.weekend.at/lifestyle/unterhaltung/cosmo-esc-2026-tanzschein-ergebnis-platz-24",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0141",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Wer erhielt beim Deutschen Fernsehpreis 2026 in Köln den Ehrenpreis der Stifter für sein Lebenswerk?",
-      "antworten": [
-        "Peter Kloeppel",
-        "Thomas Gottschalk",
-        "Günther Jauch",
-        "Anne Will"
-      ],
-      "erklaerung": "Die Gala fand am 9. September 2026 erstmals im Confex-Center in Köln statt, Barbara Schöneberger moderierte zum neunten Mal.",
-      "quelle": "https://www.tvmovie.de/news/deutscher-fernsehpreis-2026-das-sind-die-gewinner-161482",
-      "erstellt": "2026-11-14",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0152",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welche Entfernung zur Erde erreichte die Raumsonde Voyager 1 am 18. November 2026 – gemessen in der Laufzeit des Lichts?",
-      "antworten": [
-        "Einen Lichttag",
-        "Eine Lichtstunde",
-        "Eine Lichtwoche",
-        "Ein Lichtjahr"
-      ],
-      "erklaerung": "Das entspricht rund 25,9 Milliarden Kilometern; so weit war noch kein von Menschen gebautes Objekt entfernt.",
-      "quelle": "https://www.dlr.de/de/blog/archiv/2026/sonde-voyager-1-ist-jetzt-einen-lichttag-entfernt",
-      "erstellt": "2026-11-21",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0094",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Mit welcher Gesamtpunktzahl gewann der Kasache Mikhail Shaidorov am 13. Februar 2026 das olympische Eiskunstlauf-Einzel der Männer?",
-      "antworten": [
-        "291,58 Punkte",
-        "296,12 Punkte",
-        "284,37 Punkte",
-        "280,06 Punkte"
-      ],
-      "erklaerung": "Shaidorov lag nach dem Kurzprogramm nur auf Rang 5, siegte aber nach einer Kür von 198,64 Punkten mit 291,58 Punkten vor dem Japaner Yuma Kagiyama (280,06). Es war das erste olympische Gold für Kasachstan im Eiskunstlauf.",
-      "quelle": "https://www.goldenskate.com/stunned-mikhail-shaidorov-of-kazakhstan-takes-olympic-gold-in-shocking-upset/",
-      "erstellt": "2026-10-30",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0090",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Wer wurde beim WM-Einzelzeitfahren der Männer 2026 in Montreal hinter Remco Evenepoel und Filippo Ganna Dritter?",
-      "antworten": [
-        "Paul Seixas",
-        "Tadej Pogačar",
-        "Joshua Tarling",
-        "Stefan Küng"
-      ],
-      "erklaerung": "Der erst 19-jährige Franzose Seixas hatte 1:13,04 Minuten Rückstand auf Evenepoel (44:53,13 Minuten über 39,2 km).",
-      "quelle": "https://www.tour-magazin.de/profi-radsport/aktuelles/wm-2026-einzelzeitfahren-maenner-evenepoel-holt-historisches-viertes-gold/",
-      "erstellt": "2026-10-25",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0089",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Wer gewann im September 2026 in Montreal zum vierten Mal in Folge den Weltmeistertitel im Einzelzeitfahren der Männer?",
-      "antworten": [
-        "Remco Evenepoel",
-        "Filippo Ganna",
-        "Tadej Pogačar",
-        "Stefan Küng"
-      ],
-      "erklaerung": "Remco Evenepoel gewann das WM-Zeitfahren in Montreal am 20. September 2026 nach 44:53 Minuten und ist damit der erste Fahrer mit vier Zeitfahr-Titeln in Folge.",
-      "quelle": "https://www.zdfheute.de/sport/radsport-wm-montreal-zeitfahren-remco-evenepoel-vierter-titel-in-folge-100.html",
-      "erstellt": "2026-10-25",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0040",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "leicht",
-      "frage": "Welche Partei wurde bei der Landtagswahl in Sachsen-Anhalt im September 2026 mit weitem Abstand stärkste Kraft?",
-      "antworten": [
-        "AfD",
-        "CDU",
-        "SPD",
-        "Die Linke"
-      ],
-      "erklaerung": "Die AfD kam auf 43,8 Prozent, die CDU nur auf 17,2 Prozent – die absolute Mehrheit verfehlte die AfD.",
-      "quelle": "https://www.kas.de/documents/d/guest/wahlanalyse-der-landtagswahl-in-sachsen-anhalt-am-6-september-2026-1",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0124",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "leicht",
-      "frage": "Welcher Begriff wurde im Oktober 2026 auf der Frankfurter Buchmesse zum Jugendwort des Jahres gewählt?",
-      "antworten": [
-        "Ragebait",
-        "Peak",
-        "Crashout",
-        "Macker"
-      ],
-      "erklaerung": "„Ragebait“ meint Online-Inhalte, die absichtlich Wut auslösen; der Begriff setzte sich knapp mit 36,5 Prozent vor „Peak“ und „Crashout“ durch.",
-      "quelle": "https://www.zdfheute.de/panorama/jugendwort-des-jahres-2026-gewinner-ragebait-100.html",
-      "erstellt": "2026-11-06",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0179",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Welches Land gewann am 29. November 2026 in Bologna den Davis Cup – bereits zum vierten Mal in Folge?",
-      "antworten": [
-        "Italien",
-        "Spanien",
-        "Deutschland",
-        "Großbritannien"
-      ],
-      "erklaerung": "Italien schlug Spanien im Finale 2:1 und siegte erneut ohne den verletzten Jannik Sinner.",
-      "quelle": "https://www.dhnet.be/dernieres-depeches/2026/11/29/coupe-davis-litalie-souleve-son-quatrieme-saladier-dargent-de-suite-en-battant-lespagne-en-finale-F3ZYOTNSRVHJ3AB6V2CMHRAKZ4/",
-      "erstellt": "2026-12-05",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0167",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Auf wie viel Milliarden Euro steigt laut dem Bundeshaushalt 2027 die Neuverschuldung?",
-      "antworten": [
-        "Auf rund 210 Milliarden Euro",
-        "Auf rund 90 Milliarden Euro",
-        "Auf rund 150 Milliarden Euro",
-        "Auf rund 300 Milliarden Euro"
-      ],
-      "erklaerung": "Der Haushaltsausschuss beschloss den Etat am 13. November 2026; das Parlament stimmt in der Sitzungswoche Ende November ab.",
-      "quelle": "https://www.boersen-zeitung.de/konjunktur-politik/neuverschuldung-steigt-auf-210-mrd-euro",
-      "erstellt": "2026-11-28",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0148",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Welcher Film wurde 2026 beim 16. Österreichischen Filmpreis als bester Spielfilm ausgezeichnet?",
-      "antworten": [
-        "Perla",
-        "Vier minus drei",
-        "Everytime",
-        "Rose"
-      ],
-      "erklaerung": "Produziert wurde „Perla“ von Arash T. Riahi und Sabine Gruber; die Akademie des Österreichischen Films hat rund 700 Mitglieder.",
-      "quelle": "https://orf.at/stories/3433750/",
-      "erstellt": "2026-11-21",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0147",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welcher Autor gewann 2026 den Pulitzer-Preis für Belletristik mit einem Roman über einen Soldaten im Ersten Weltkrieg, der in einem einzigen Satz erzählt ist?",
-      "antworten": [
-        "Daniel Kraus",
-        "Talene Monahon",
-        "Percival Everett",
-        "Richard Powers"
-      ],
-      "erklaerung": "„Angel Down“ erschien bei Atria Books; die Pulitzer-Preise wurden am 4. Mai 2026 bekanntgegeben.",
-      "quelle": "https://www.kirkusreviews.com/news-and-features/articles/winners-of-the-2026-pulitzer-prizes-announced/",
-      "erstellt": "2026-11-21",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0047",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welcher Film gewann bei der Berlinale 2026 den Goldenen Bären?",
-      "antworten": [
-        "„Gelbe Briefe“",
-        "„Rose“",
-        "„Kurtuluş“",
-        "„Sentimental Value“"
-      ],
-      "erklaerung": "Das Drama von İlker Çatak gewann den Hauptpreis der 76. Berlinale; „Rose“ brachte Sandra Hüller den Silbernen Bären als beste Darstellerin.",
-      "quelle": "https://www.tvmovie.de/news/berlinale-2026-alle-gewinner-gelbe-briefe-gewinnt-den-goldenen-baeren-156300",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0162",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Wer wurde bei den Emmys 2026 als bester Hauptdarsteller in einer Dramaserie für „The Pitt“ ausgezeichnet?",
-      "antworten": [
-        "Noah Wyle",
-        "Pedro Pascal",
-        "Adam Scott",
-        "Jeff Bridges"
-      ],
-      "erklaerung": "Die Serie gewann zugleich den Emmy als beste Dramaserie.",
-      "quelle": "https://www.npr.org/2026/09/14/nx-s1-5957565/emmys-2026-winners",
-      "erstellt": "2026-11-28",
-      "gueltigBis": "2027-12-31"
-    },
-    {
       "id": "akt26-0109",
       "version": 1,
       "kategorie": "Aktuelles 2026",
@@ -1331,648 +753,19 @@
       "gueltigBis": "2027-12-31"
     },
     {
-      "id": "akt26-0115",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welche Serie gewann bei den Emmys im September 2026 den Preis als beste Dramaserie – erneut nach dem Sieg im Vorjahr?",
-      "antworten": [
-        "The Pitt",
-        "Severance",
-        "The Last of Us",
-        "Slow Horses"
-      ],
-      "erklaerung": "„The Pitt“ setzte sich bei der 78. Verleihung am 14. September 2026 gegen sieben Konkurrenten durch; Noah Wyle wurde als bester Hauptdarsteller im Drama ausgezeichnet.",
-      "quelle": "https://www.npr.org/2026/09/14/nx-s1-5957565/emmys-2026-winners",
-      "erstellt": "2026-11-06",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0098",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Mit welchem Ergebnis gewann der Chinese Wu Yize im Mai 2026 das Finale der Snooker-WM in Sheffield gegen Shaun Murphy?",
-      "antworten": [
-        "18:17",
-        "18:16",
-        "18:15",
-        "18:14"
-      ],
-      "erklaerung": "Wu Yize gewann das Finale am 4. Mai 2026 im Crucible Theatre erst im Entscheidungsframe mit 18:17 und wurde mit 22 Jahren Weltmeister.",
-      "quelle": "https://www.sportinglife.com/snooker/news/wu-yize-wins-world-snooker-championship-final-with-epic-18-17-victory-over-shaun-murphy-at-the-crucible/231893",
-      "erstellt": "2026-10-31",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0173",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Mit welcher Rakete startete Ende November 2026 der Frachter Cygnus NG-25 zur Internationalen Raumstation?",
-      "antworten": [
-        "Falcon 9",
-        "Ariane 6",
-        "Vulcan Centaur",
-        "Atlas V"
-      ],
-      "erklaerung": "Cygnus NG-25 startete am 29. November 2026 auf einer Falcon 9 von Cape Canaveral mit rund 5 Tonnen Fracht zur ISS.",
-      "quelle": "https://www.natureworldnews.com/articles/74159/20261130/spacex-launches-cygnus-ss-jim-lovell-11000-pounds-science-supplies-space-station.htm",
-      "erstellt": "2026-12-05",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0154",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welches Weltraumteleskop der ESA entdeckte im Herbst 2026 zufällig seinen ersten bisher unbekannten Kometen, C/2026 S1?",
-      "antworten": [
-        "Euclid",
-        "Gaia",
-        "Hubble",
-        "Plato"
-      ],
-      "erklaerung": "Der Komet fiel auf Aufnahmen vom September 2026 auf und wurde am 8. Oktober vom Minor Planet Center bestätigt.",
-      "quelle": "https://www.esa.int/Science_Exploration/Space_Science/Euclid_discovers_new_comet",
-      "erstellt": "2026-11-21",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0122",
+      "id": "akt26-0119",
       "version": 1,
       "kategorie": "Aktuelles 2026",
       "stufe": "schwer",
-      "frage": "Welcher Film des Südkoreaners Lee Chang-dong erhielt bei den Filmfestspielen von Venedig 2026 den Großen Preis der Jury (Silberner Löwe)?",
+      "frage": "Welche Sängerin wurde bei den MTV VMAs 2026 zur „Artist of the Year“ gekürt und räumte mit „Confessions II“ mehrere Preise ab?",
       "antworten": [
-        "Possible Love",
-        "Burning",
-        "Poetry",
-        "Oasis"
+        "Madonna",
+        "Lady Gaga",
+        "Beyoncé",
+        "Dua Lipa"
       ],
-      "erklaerung": "Lee Chang-dong, der 2018 mit „Burning“ in Cannes bekannt wurde, gewann in Venedig den Silbernen Löwen für „Possible Love“.",
-      "quelle": "https://www.avclub.com/venice-film-festival-winners-2026",
-      "erstellt": "2026-11-06",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0045",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Wer gewann bei den Oscars 2026 den Preis als bester Hauptdarsteller?",
-      "antworten": [
-        "Michael B. Jordan",
-        "Timothée Chalamet",
-        "Leonardo DiCaprio",
-        "Ethan Hawke"
-      ],
-      "erklaerung": "Jordan siegte für seine Doppelrolle in „Blood & Sinners“ und setzte sich unter anderem gegen Chalamet durch.",
-      "quelle": "https://www.tvmovie.de/news/oscar-gewinner-2026-one-battle-after-another-raeumt-gross-ab-156974",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0156",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Wonach soll die chinesische Mondmission Chang’e-7 am Südpol des Mondes erstmals direkt suchen?",
-      "antworten": [
-        "Wassereis",
-        "Helium-3",
-        "Seltene Erden",
-        "Spuren von Leben"
-      ],
-      "erklaerung": "Die Mission besteht aus Orbiter, Lander, Hüpfer und Rover; ihr Start wurde 2026 wegen eines Tropensturms verschoben.",
-      "quelle": "https://www.planetary.org/space-missions/change-7",
-      "erstellt": "2026-11-21",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0123",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welcher US-Schauspieler erhielt bei den Filmfestspielen von Venedig 2026 den Volpi-Pokal als bester Darsteller?",
-      "antworten": [
-        "John Malkovich",
-        "Willem Dafoe",
-        "Adam Driver",
-        "Colin Farrell"
-      ],
-      "erklaerung": "John Malkovich wurde für „Wild Horse Nine“ ausgezeichnet; den Goldenen Löwen gewann „Woman Unknown“ von May el-Toukhy.",
-      "quelle": "https://www.avclub.com/venice-film-festival-winners-2026",
-      "erstellt": "2026-11-06",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0136",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Welche zwei Länder teilen sich bei der COP31 erstmals die Präsidentschaft der UN-Klimakonferenz?",
-      "antworten": [
-        "Türkei und Australien",
-        "Türkei und Brasilien",
-        "Aserbaidschan und Australien",
-        "Ägypten und Kanada"
-      ],
-      "erklaerung": "Die Türkei ist Gastgeber und für die Aktionsagenda zuständig, Australien leitet die Verhandlungen (Klimaminister Chris Bowen).",
-      "quelle": "https://aa.com.tr/en/turkiye/cop31-climate-summit-opens-in-turkiye-amid-calls-for-stronger-action/4116474",
-      "erstellt": "2026-11-14",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0100",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Wer gewann im April 2026 auf Zypern das Kandidatenturnier und wurde damit Herausforderer von Schach-Weltmeister Gukesh?",
-      "antworten": [
-        "Javokhir Sindarov",
-        "Fabiano Caruana",
-        "Hikaru Nakamura",
-        "Rameshbabu Praggnanandhaa"
-      ],
-      "erklaerung": "Der 20-jährige Usbeke sicherte sich den Turniersieg am 14. April 2026 schon eine Runde vor Schluss mit einem Remis gegen Anish Giri. Er ist der erste Usbeke, der das Kandidatenturnier gewann.",
-      "quelle": "https://chess.com/news/view/2026-fide-candidates-tournament-round-13",
-      "erstellt": "2026-10-31",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0157",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welches Wort wählte das Collins Dictionary im November 2026 zum Wort des Jahres?",
-      "antworten": [
-        "Mogging",
-        "Maxxing",
-        "Rizz",
-        "Slop"
-      ],
-      "erklaerung": "Es bedeutet, jemanden oder etwas zu überstrahlen; die Nutzung stieg laut Collins 2026 um 210 Prozent.",
-      "quelle": "https://www.euronews.com/2026/11/03/collins-english-dictionary-reveals-their-2026-word-of-the-year-do-you-know-what-mogging-me",
-      "erstellt": "2026-11-28",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0026",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Wer erhielt 2026 den Wirtschaftsnobelpreis?",
-      "antworten": [
-        "Robert Hall und Michael Woodford",
-        "Daron Acemoğlu und James Robinson",
-        "Esther Duflo und Abhijit Banerjee",
-        "Paul Krugman und Joseph Stiglitz"
-      ],
-      "erklaerung": "Die US-Ökonomen wurden für Grundlagen der makroökonomischen Stabilisierung ausgezeichnet.",
-      "quelle": "https://www.trend.at/politik/us-oekonomen-robert-hall-und-michael-woodford-gewinnen-wirtschaftsnobelpreis",
-      "erstellt": "2026-10-16",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0046",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Wer wurde nach der Landtagswahl 2026 Ministerpräsident von Rheinland-Pfalz?",
-      "antworten": [
-        "Gordon Schnieder (CDU)",
-        "Alexander Schweitzer (SPD)",
-        "Julia Klöckner (CDU)",
-        "Malu Dreyer (SPD)"
-      ],
-      "erklaerung": "Die CDU gewann am 22. März 2026 vor der SPD; nach 35 Jahren SPD-Führung bildete Schnieder eine Koalition mit der SPD.",
-      "quelle": "https://ms-aktuell.de/welt/rheinland-pfalz-koalition-cdu-spd-schnieder/",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0044",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Wer gewann bei den Oscars 2026 den Preis als beste Hauptdarstellerin?",
-      "antworten": [
-        "Jessie Buckley",
-        "Emma Stone",
-        "Renate Reinsve",
-        "Kate Hudson"
-      ],
-      "erklaerung": "Buckley wurde für „Hamnet“ ausgezeichnet (Verleihung am 15. März 2026).",
-      "quelle": "https://www.tvmovie.de/news/oscar-gewinner-2026-one-battle-after-another-raeumt-gross-ab-156974",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0073",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Wie viel Prozent erreichte die SPD bei der Landtagswahl in Baden-Württemberg im März 2026 (vorläufiges Ergebnis)?",
-      "antworten": [
-        "5,5 Prozent",
-        "7,2 Prozent",
-        "9,8 Prozent",
-        "4,4 Prozent"
-      ],
-      "erklaerung": "Das war das schlechteste Ergebnis der SPD im Südwesten überhaupt; FDP und Linke scheiterten mit je 4,4 Prozent.",
-      "quelle": "https://www.apotheke-adhoc.de/nachrichten/detail/politik/baden-wuerttemberg-gruenen-knapp-vorne/print.html",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0177",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Wer führt mit elf Nominierungen das Feld der Grammy-Nominierten 2027 an?",
-      "antworten": [
-        "RAYE",
-        "Rosalía",
-        "Ella Langley",
-        "Olivia Rodrigo"
-      ],
-      "erklaerung": "Die Nominierungen für die 69. Grammys wurden am 16. November 2026 verkündet; RAYE hat elf, Rosalía neun, Ella Langley sieben.",
-      "quelle": "https://www.thefader.com/2026/11/16/2027-grammy-nominations-raye-underscores",
-      "erstellt": "2026-12-05",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0041",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "leicht",
-      "frage": "Welche Partei wurde bei der Berlin-Wahl im September 2026 erstmals stärkste Kraft?",
-      "antworten": [
-        "Die Linke",
-        "CDU",
-        "SPD",
-        "Die Grünen"
-      ],
-      "erklaerung": "Die Linke erreichte am 20. September 2026 vorläufig 25,7 Prozent und verdoppelte ihr Ergebnis von 2023.",
-      "quelle": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/581533/wahl-zum-abgeordnetenhaus-berlin-2026-die-linke-wird-erstmals-staerkste-kraft/",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0140",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "In welchem Land, das Papst Leo XIV. im November 2026 besucht, wirkte er früher als Missionar?",
-      "antworten": [
-        "Peru",
-        "Uruguay",
-        "Argentinien",
-        "Bolivien"
-      ],
-      "erklaerung": "Der Peru-Teil der Reise (Lima, Chiclayo, Cusco, Pucallpa) hat für den Papst eine besondere persönliche Bedeutung.",
-      "quelle": "https://www.euronews.com/my-europe/2026/08/05/pope-leo-xiv-to-visit-uruguay-argentina-and-peru-in-november-vatican-says",
-      "erstellt": "2026-11-14",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0048",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welcher Film gewann 2026 in Cannes die Goldene Palme?",
-      "antworten": [
-        "„Fjord“",
-        "„Minotaur“",
-        "„Vaterland“",
-        "„Coward“"
-      ],
-      "erklaerung": "Cristian Mungius „Fjord“ mit Sebastian Stan und Renate Reinsve siegte bei den 79. Filmfestspielen (12.–23. Mai 2026).",
-      "quelle": "https://www.netzwelt.de/news/254287-cannes-2026-gewinner-ueberblick.html",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0155",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welche ungewöhnliche Substanz stand im Mittelpunkt einer Studie, die 2026 mit einem Ig-Nobelpreis ausgezeichnet wurde?",
-      "antworten": [
-        "Kakerlakenmilch",
-        "Spinnenseide",
-        "Ameisensäure",
-        "Bienenwachs"
-      ],
-      "erklaerung": "Die Ig-Nobelpreise für kuriose Forschung wurden im September 2026 zum 36. Mal verliehen.",
-      "quelle": "https://www.pbs.org/newshour/science/scientists-studying-cockroach-milk-nose-blowing-win-2026-ig-nobel-prizes-for-quirky-science",
-      "erstellt": "2026-11-21",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0068",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Welche Zeit lief Alison dos Santos bei seinem Weltrekord über 400 m Hürden in Zürich am 27. August 2026?",
-      "antworten": [
-        "45,80 Sekunden",
-        "45,94 Sekunden",
-        "46,09 Sekunden",
-        "46,29 Sekunden"
-      ],
-      "erklaerung": "Er unterbot Karsten Warholms Rekord von Tokio 2021 um 14 Hundertstel; Warholm wurde in 46,69 Sekunden Zweiter.",
-      "quelle": "https://www.srf.ch/sport/leichtathletik/highlight-im-letzigrund-dos-santos-verbluefft-mit-neuem-weltrekord-ueber-400-m-huerden",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0114",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Wofür erhielten Henri Kagan und Kenso Soai den Chemie-Nobelpreis 2026?",
-      "antworten": [
-        "Für nichtlineare Effekte und Autokatalyse in der asymmetrischen Synthese",
-        "Für die Entwicklung von Lithium-Feststoffbatterien",
-        "Für die Strukturvorhersage von Proteinen",
-        "Für neue Katalysatoren zur CO₂-Speicherung"
-      ],
-      "erklaerung": "Ihre Entdeckung erklärt, wie aus fast gleichen Mengen Spiegelbild-Molekülen eine Sorte die Oberhand gewinnt – wichtig für Medikamente.",
-      "quelle": "https://www.nobelprize.org/prizes/chemistry/2026/summary/",
-      "erstellt": "2026-11-01",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0101",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Welche Mathematikerin erhielt am 23. Juli 2026 in Philadelphia die Fields-Medaille – als erst dritte Frau überhaupt?",
-      "antworten": [
-        "Hong Wang",
-        "Maryna Viazovska",
-        "Lisa Sauermann",
-        "Sophie Morel"
-      ],
-      "erklaerung": "Hong Wang (New York University und IHES) wurde am 23. Juli 2026 beim Internationalen Mathematikerkongress u. a. für ihre Arbeiten zur Kakeya-Vermutung ausgezeichnet. Weitere Preisträger 2026 waren Yu Deng, John Pardon und Jacob Tsimerman.",
-      "quelle": "https://quantamagazine.org/hong-wang-wins-2026-fields-medal-the-third-woman-ever-20260723",
-      "erstellt": "2026-10-31",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0116",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Welche Apple-TV-Serie stellte bei den Emmys 2026 mit 14 Auszeichnungen einen Rekord für eine Comedyserie auf?",
-      "antworten": [
-        "Widow’s Bay",
-        "Hacks",
-        "The Studio",
-        "Only Murders in the Building"
-      ],
-      "erklaerung": "„Widow’s Bay“ gewann u. a. die Preise für beste Comedyserie, Regie und Drehbuch und hält damit den Rekord für die meisten Emmys einer Comedyserie.",
-      "quelle": "https://www.npr.org/2026/09/14/nx-s1-5957565/emmys-2026-winners",
-      "erstellt": "2026-11-06",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0168",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welche Hip-Hop-Gruppe gehört zur Klasse 2026 der Rock and Roll Hall of Fame, die am 14. November in Los Angeles geehrt wurde?",
-      "antworten": [
-        "Wu-Tang Clan",
-        "Public Enemy",
-        "N.W.A",
-        "Run-D.M.C."
-      ],
-      "erklaerung": "Zur Performer-Klasse gehören außerdem Phil Collins, Oasis, Sade, Iron Maiden und Billy Idol.",
-      "quelle": "https://abc7.com/18882559/",
-      "erstellt": "2026-11-28",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0091",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "leicht",
-      "frage": "Welche US-Amerikanerin gewann bei den Olympischen Winterspielen 2026 in Mailand und Cortina Gold im Eiskunstlauf-Einzel der Frauen?",
-      "antworten": [
-        "Alysa Liu",
-        "Amber Glenn",
-        "Isabeau Levito",
-        "Bradie Tennell"
-      ],
-      "erklaerung": "Alysa Liu gewann am 19. Februar 2026 mit 226,79 Punkten vor den Japanerinnen Kaori Sakamoto und Ami Nakai. Es war das erste US-Gold im Frauen-Einzel seit Sarah Hughes 2002.",
-      "quelle": "https://www.opb.org/article/2026/02/19/alysa-liu-gives-us-its-first-women-s-figure-skating-olympic-gold-in-24-years-bests-japanese-rivals",
-      "erstellt": "2026-10-30",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0142",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welches Wort wurde im September 2026 von einer Berliner Jury zum „Wortgetüm des Jahres“ gewählt?",
-      "antworten": [
-        "Zwei-Faktor-Authentifizierung",
-        "Bürgergeldreform",
-        "Kriegstüchtigkeitsgesetz",
-        "Sondervermögensverwaltung"
-      ],
-      "erklaerung": "Die Berlin-Brandenburgische Akademie der Wissenschaften kürte das lange Wort am 8. September 2026.",
-      "quelle": "https://www.bbaw.de/files-bbaw/presse/pressemitteilungen/Pressemitteilungen_2026/PM-15_Wortgetuem/PM_15_Wortgetuem_2026.pdf",
-      "erstellt": "2026-11-14",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0125",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Was wurde 2026 erstmals nach 74 Ausgaben ausgesetzt – angeblich aus Spargründen?",
-      "antworten": [
-        "Die Bambi-Verleihung",
-        "Die Goldene Kamera",
-        "Der Deutsche Fernsehpreis",
-        "Der Echo Pop"
-      ],
-      "erklaerung": "Der Medienkonzern Burda setzte den Bambi 2026 aus; für 2027 ist ein Neustart mit neuem Konzept geplant.",
-      "quelle": "https://www.joyn.de/bts/themen/programmaenderung/paukenschlag-bambi-verleihung2026-faellt-aus-151108",
-      "erstellt": "2026-11-06",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0139",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "In welche drei Länder Südamerikas reist Papst Leo XIV. im November 2026 auf seiner ersten Reise dorthin?",
-      "antworten": [
-        "Uruguay, Argentinien, Peru",
-        "Brasilien, Chile, Bolivien",
-        "Kolumbien, Ecuador, Peru",
-        "Mexiko, Kuba, Argentinien"
-      ],
-      "erklaerung": "Die Reise vom 6. bis 17. November ist seine bisher längste Auslandsreise.",
-      "quelle": "https://www.euronews.com/my-europe/2026/08/05/pope-leo-xiv-to-visit-uruguay-argentina-and-peru-in-november-vatican-says",
-      "erstellt": "2026-11-14",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0111",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welcher Film gewann beim Deutschen Filmpreis im Mai 2026 die Goldene Lola als bester Spielfilm?",
-      "antworten": [
-        "„In die Sonne schauen“",
-        "„Gelbe Briefe“",
-        "„Ach, diese Lücke, diese entsetzliche Lücke“",
-        "„Zirkuskind“"
-      ],
-      "erklaerung": "Mascha Schilinskis Drama gewann am 29. Mai 2026 in Berlin insgesamt zehn Lolas; Silber ging an „Gelbe Briefe“.",
-      "quelle": "https://www.nordkurier.de/kultur/deutscher-filmpreis-geht-an-in-die-sonne-schauen-4608006",
-      "erstellt": "2026-11-01",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0113",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Welcher Film gewann im September 2026 den Goldenen Löwen der Filmfestspiele von Venedig?",
-      "antworten": [
-        "„Woman Unknown“ von May el-Toukhy",
-        "„Naza“",
-        "„Minotaur“",
-        "„Fjord“"
-      ],
-      "erklaerung": "Die Jury unter Maggie Gyllenhaal zeichnete den Film der dänischen Regisseurin aus; „Naza“ bekam den Spezialpreis der Jury.",
-      "quelle": "https://de.euronews.com/kultur/2026/09/12/filmfestspiele-venedig-2026-may-el-toukhys-woman-unknown-gewinnt-den-goldenen-lowen",
-      "erstellt": "2026-11-01",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0096",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welcher Verein sicherte sich im Mai 2026 vorzeitig die deutsche Meisterschaft in der Handball-Bundesliga?",
-      "antworten": [
-        "SC Magdeburg",
-        "Füchse Berlin",
-        "THW Kiel",
-        "SG Flensburg-Handewitt"
-      ],
-      "erklaerung": "Der SC Magdeburg machte den Titel am 21. Mai 2026 mit einem Heimsieg gegen die SG Flensburg-Handewitt drei Spieltage vor Saisonende perfekt – sein vierter Bundesliga-Meistertitel.",
-      "quelle": "https://www.zdfheute.de/sport/handball-sc-magdeburg-deutscher-meister-handball-100.html",
-      "erstellt": "2026-10-31",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0080",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Welcher Film erhielt bei den Filmfestspielen von Cannes 2026 den Großen Preis der Jury (Grand Prix)?",
-      "antworten": [
-        "„Minotaur“ von Andrei Swjaginzew",
-        "„Fjord“ von Cristian Mungiu",
-        "„Coward“",
-        "„All of a Sudden“"
-      ],
-      "erklaerung": "Die Goldene Palme ging an „Fjord“; den Preis der Jury erhielt Valeska Grisebach für „Das geträumte Abenteuer“.",
-      "quelle": "https://www.netzwelt.de/news/254287-cannes-2026-gewinner-ueberblick.html",
-      "erstellt": "2026-10-24",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0106",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Wer gewann am 27. September 2026 den Berlin-Marathon der Männer?",
-      "antworten": [
-        "Guye Adola",
-        "Gemechu Dida",
-        "Gabriel Geay",
-        "Eliud Kipchoge"
-      ],
-      "erklaerung": "Der Äthiopier Guye Adola siegte in 2:02:50 Stunden (persönliche Bestzeit) vor Gemechu Dida und Gabriel Geay; es war sein zweiter Berlin-Sieg nach 2021.",
-      "quelle": "https://www.letsrun.com/news/2026/09/2026-berlin-marathon-results-guye-adola-20250-and-tigst-assefa-21104-win/",
-      "erstellt": "2026-11-01",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0130",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welche Britpop-Band wird am 14. November 2026 in Los Angeles in die Rock and Roll Hall of Fame aufgenommen?",
-      "antworten": [
-        "Oasis",
-        "Blur",
-        "Pulp",
-        "Suede"
-      ],
-      "erklaerung": "Zum Jahrgang 2026 gehören auch Phil Collins, Iron Maiden, Sade und der Wu-Tang Clan.",
-      "quelle": "https://rockhall.com/press-release/the-rock-roll-hall-of-fame-reveals-2026-inductees/",
-      "erstellt": "2026-11-07",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0103",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Welcher Verein wurde im Juni 2026 Deutscher Basketballmeister – mit einem Sieg im fünften Finalspiel beim FC Bayern?",
-      "antworten": [
-        "Alba Berlin",
-        "Bamberg Baskets",
-        "ratiopharm Ulm",
-        "Telekom Baskets Bonn"
-      ],
-      "erklaerung": "Alba Berlin gewann im Juni 2026 das fünfte und entscheidende Finalspiel beim FC Bayern in München und entschied die Serie mit 3:2 für sich.",
-      "quelle": "https://sport.sky.de/basketball/artikel/alba-berlin-gewinnt-spiel-5-beim-fc-bayern-und-ist-deutscher-meister-im-basketball/13556480/34240",
-      "erstellt": "2026-11-01",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0178",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "schwer",
-      "frage": "Welcher Song aus dem Jahr 2003 war 2026 der meistgestreamte Titel in Deutschland auf Spotify?",
-      "antworten": [
-        "„Mr. Brightside“ von The Killers",
-        "„Seven Nation Army“ von The White Stripes",
-        "„Hey Ya!“ von OutKast",
-        "„Clocks“ von Coldplay"
-      ],
-      "erklaerung": "„Mr. Brightside“ führte laut Spotify Wrapped 2026 die deutschen Charts an, auch dank des Auftritts der Killers beim Champions-League-Finale.",
-      "quelle": "https://www.stuttgarter-zeitung.de/kultur/spotify-wrapped-jetzt-verfuegbar-linkin-park-fuehrt-spotify-jahrescharts-in-deutschland-an-79809286.html",
-      "erstellt": "2026-12-05",
-      "gueltigBis": "2027-12-31"
-    },
-    {
-      "id": "akt26-0121",
-      "version": 1,
-      "kategorie": "Aktuelles 2026",
-      "stufe": "mittel",
-      "frage": "Welches Land war 2026 Ehrengast der Frankfurter Buchmesse?",
-      "antworten": [
-        "Tschechien",
-        "Polen",
-        "Norwegen",
-        "Ungarn"
-      ],
-      "erklaerung": "Tschechien prägte die 78. Frankfurter Buchmesse (7. bis 11. Oktober 2026) unter dem Motto „Ein Land an der Küste“.",
-      "quelle": "https://ms-aktuell.de/welt/frankfurter-buchmesse-07-10-2026/",
+      "erklaerung": "Madonna gewann bei der Verleihung am 27. September 2026 im Peacock Theater unter anderem auch Best Dance und Best Album.",
+      "quelle": "https://www.tvinsider.com/1293389/2026-mtv-vmas-winners-kacey-musgraves-dolly-parton-tribute/",
       "erstellt": "2026-11-06",
       "gueltigBis": "2027-12-31"
     },
@@ -1994,6 +787,74 @@
       "gueltigBis": "2027-12-31"
     },
     {
+      "id": "akt26-0170",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "leicht",
+      "frage": "Wer gewann am 22. November 2026 in Turin erstmals die ATP Finals?",
+      "antworten": [
+        "Carlos Alcaraz",
+        "Jannik Sinner",
+        "Novak Djokovic",
+        "Daniil Medwedew"
+      ],
+      "erklaerung": "Alcaraz schlug im Finale Alexander Zverev 6:2, 7:6 und holte erstmals den Titel beim Saisonabschluss.",
+      "quelle": "https://www.ewn.co.za/2026/11/23/alcaraz-downs-zverev-to-win-atp-finals-for-first-time",
+      "erstellt": "2026-12-05",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0092",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Zum wievielten Mal in Folge gewann der Schweizer Marco Odermatt im März 2026 den Ski-Gesamtweltcup?",
+      "antworten": [
+        "Zum fünften Mal",
+        "Zum vierten Mal",
+        "Zum dritten Mal",
+        "Zum sechsten Mal"
+      ],
+      "erklaerung": "Odermatt sicherte sich am 13. März 2026 mit Rang 3 in der Abfahrt von Courchevel vorzeitig seine fünfte große Kristallkugel in Folge. Nur Marcel Hirscher hat mit acht Titeln in Serie mehr gewonnen.",
+      "quelle": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/abfahrt-maenner-courchevel-mit-rang-3-odermatt-gewinnt-gesamt-und-abfahrtsweltcup",
+      "erstellt": "2026-10-30",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0188",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welches Wort wählte das amerikanische Wörterbuch Merriam-Webster zum Wort des Jahres 2026?",
+      "antworten": [
+        "„Doomscrolling“",
+        "„Slop“",
+        "„Gerrymander“",
+        "„Performative“"
+      ],
+      "erklaerung": "Gemeint ist übermäßiges Scrollen durch belastende Nachrichten; Finalisten waren „Gerrymander“ und „Performative“.",
+      "quelle": "https://de.euronews.com/2026/12/08/merriam-webster-doomscrolling-wird-wort-des-jahres-2026",
+      "erstellt": "2026-12-12",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0073",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Wie viel Prozent erreichte die SPD bei der Landtagswahl in Baden-Württemberg im März 2026 (vorläufiges Ergebnis)?",
+      "antworten": [
+        "5,5 Prozent",
+        "7,2 Prozent",
+        "9,8 Prozent",
+        "4,4 Prozent"
+      ],
+      "erklaerung": "Das war das schlechteste Ergebnis der SPD im Südwesten überhaupt; FDP und Linke scheiterten mit je 4,4 Prozent.",
+      "quelle": "https://www.apotheke-adhoc.de/nachrichten/detail/politik/baden-wuerttemberg-gruenen-knapp-vorne/print.html",
+      "erstellt": "2026-10-24",
+      "gueltigBis": "2027-12-31"
+    },
+    {
       "id": "akt26-0180",
       "version": 1,
       "kategorie": "Aktuelles 2026",
@@ -2011,20 +872,20 @@
       "gueltigBis": "2027-12-31"
     },
     {
-      "id": "akt26-0110",
+      "id": "akt26-0140",
       "version": 1,
       "kategorie": "Aktuelles 2026",
-      "stufe": "ingomania",
-      "frage": "Wer wurde zum wertvollsten Spieler (MVP) der World Series 2026 gewählt?",
+      "stufe": "mittel",
+      "frage": "In welchem Land, das Papst Leo XIV. im November 2026 besucht, wirkte er früher als Missionar?",
       "antworten": [
-        "William Contreras",
-        "Christian Yelich",
-        "Jackson Chourio",
-        "Freddy Peralta"
+        "Peru",
+        "Uruguay",
+        "Argentinien",
+        "Bolivien"
       ],
-      "erklaerung": "Der Catcher der Milwaukee Brewers war erst der achte Fänger, der diese Auszeichnung erhielt.",
-      "quelle": "https://www.wisn.com/article/world-series-milwaukee-brewers-win-history-rays/74278356",
-      "erstellt": "2026-11-01",
+      "erklaerung": "Der Peru-Teil der Reise (Lima, Chiclayo, Cusco, Pucallpa) hat für den Papst eine besondere persönliche Bedeutung.",
+      "quelle": "https://www.euronews.com/my-europe/2026/08/05/pope-leo-xiv-to-visit-uruguay-argentina-and-peru-in-november-vatican-says",
+      "erstellt": "2026-11-14",
       "gueltigBis": "2027-12-31"
     },
     {
@@ -2042,6 +903,1145 @@
       "erklaerung": "Der französisch-britische Völkerrechtler und Autor Philippe Sands wurde am 11. Oktober 2026 zum Abschluss der Frankfurter Buchmesse ausgezeichnet; der Preis ist mit 25.000 Euro dotiert.",
       "quelle": "https://www.volksstimme.de/kultur/volkerrechtsanwalt-sands-mit-friedenspreis-geehrt-4337029",
       "erstellt": "2026-10-31",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0105",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "leicht",
+      "frage": "Welches Land stand bei den Asienspielen 2026 in Aichi und Nagoya an der Spitze des Medaillenspiegels?",
+      "antworten": [
+        "China",
+        "Japan",
+        "Südkorea",
+        "Indien"
+      ],
+      "erklaerung": "Bei den Asienspielen in Aichi und Nagoya (19. September bis 4. Oktober 2026) holte China mit großem Abstand die meisten Goldmedaillen vor Gastgeber Japan.",
+      "quelle": "https://en.wikipedia.org/wiki/2026_Asian_Games",
+      "erstellt": "2026-11-01",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0115",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welche Serie gewann bei den Emmys im September 2026 den Preis als beste Dramaserie – erneut nach dem Sieg im Vorjahr?",
+      "antworten": [
+        "The Pitt",
+        "Severance",
+        "The Last of Us",
+        "Slow Horses"
+      ],
+      "erklaerung": "„The Pitt“ setzte sich bei der 78. Verleihung am 14. September 2026 gegen sieben Konkurrenten durch; Noah Wyle wurde als bester Hauptdarsteller im Drama ausgezeichnet.",
+      "quelle": "https://www.npr.org/2026/09/14/nx-s1-5957565/emmys-2026-winners",
+      "erstellt": "2026-11-06",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0137",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "In welcher bulgarischen Stadt findet der Eurovision Song Contest 2027 statt?",
+      "antworten": [
+        "Burgas",
+        "Sofia",
+        "Warna",
+        "Plowdiw"
+      ],
+      "erklaerung": "EBU und der Sender BNT wählten am 13. August 2026 die Küstenstadt Burgas; der Wettbewerb läuft vom 11. bis 15. Mai 2027.",
+      "quelle": "https://www.zdfheute.de/panorama/esc-eurovision-song-contest-bulgarien-burgas-2027-rumaenien-bangaranga-host-city-100.html",
+      "erstellt": "2026-11-14",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0134",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Wie alt war M. John Harrison, als er 2026 den Booker Prize gewann – und damit ältester Preisträger aller Zeiten wurde?",
+      "antworten": [
+        "81 Jahre",
+        "74 Jahre",
+        "68 Jahre",
+        "77 Jahre"
+      ],
+      "erklaerung": "Mit 81 Jahren löste Harrison den bisherigen Altersrekord ab und ist zugleich der erste Science-Fiction-Autor mit dem Preis.",
+      "quelle": "https://www.ibtimes.co.uk/m-john-harrison-wins-2026-booker-prize-1831268",
+      "erstellt": "2026-11-14",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0181",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "leicht",
+      "frage": "Wer sicherte sich 2026 mit Rang drei beim Großen Preis von Mexiko vorzeitig den Formel-1-Weltmeistertitel?",
+      "antworten": [
+        "Kimi Antonelli",
+        "Max Verstappen",
+        "George Russell",
+        "Oscar Piastri"
+      ],
+      "erklaerung": "Der Mercedes-Pilot wurde mit 20 Jahren und 68 Tagen der jüngste Weltmeister der Formel-1-Geschichte.",
+      "quelle": "https://www.echo24.de/sport/kimi-antonelli-wird-juengster-formel-weltmeister-aller-zeiten-zr-94569058.html",
+      "erstellt": "2026-12-12",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0151",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Ab wann gelten die wichtigsten Änderungen der Grundsicherung, die das Bürgergeld ersetzt?",
+      "antworten": [
+        "Ab dem 1. Juli 2026",
+        "Ab dem 1. Januar 2026",
+        "Ab dem 1. April 2026",
+        "Ab dem 1. Januar 2027"
+      ],
+      "erklaerung": "Die Änderungen treten schrittweise ab Juli 2026 in Kraft; die Regelsätze bleiben gleich.",
+      "quelle": "https://www.berliner-zeitung.de/news/bundestag-schafft-buergergeld-ab-neue-grundsicherung-gilt-ab-juli-li.10022719",
+      "erstellt": "2026-11-21",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0114",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Wofür erhielten Henri Kagan und Kenso Soai den Chemie-Nobelpreis 2026?",
+      "antworten": [
+        "Für nichtlineare Effekte und Autokatalyse in der asymmetrischen Synthese",
+        "Für die Entwicklung von Lithium-Feststoffbatterien",
+        "Für die Strukturvorhersage von Proteinen",
+        "Für neue Katalysatoren zur CO₂-Speicherung"
+      ],
+      "erklaerung": "Ihre Entdeckung erklärt, wie aus fast gleichen Mengen Spiegelbild-Molekülen eine Sorte die Oberhand gewinnt – wichtig für Medikamente.",
+      "quelle": "https://www.nobelprize.org/prizes/chemistry/2026/summary/",
+      "erstellt": "2026-11-01",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0072",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Wie viele der 199 Parlamentssitze gewann die Tisza-Partei von Péter Magyar bei der Ungarn-Wahl am 12. April 2026?",
+      "antworten": [
+        "141 Sitze",
+        "133 Sitze",
+        "120 Sitze",
+        "155 Sitze"
+      ],
+      "erklaerung": "Damit hatte Tisza eine Zweidrittelmehrheit; Fidesz kam auf 52 Sitze, Mi Hazánk auf sechs. Orbáns 16 Jahre an der Macht endeten.",
+      "quelle": "https://www.bluewin.ch/de/news/international/zweidrittelmehrheit-fuer-tisza-gesichert-betrugsvorwurf-von-magyar-li.3195432",
+      "erstellt": "2026-10-24",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0123",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welcher US-Schauspieler erhielt bei den Filmfestspielen von Venedig 2026 den Volpi-Pokal als bester Darsteller?",
+      "antworten": [
+        "John Malkovich",
+        "Willem Dafoe",
+        "Adam Driver",
+        "Colin Farrell"
+      ],
+      "erklaerung": "John Malkovich wurde für „Wild Horse Nine“ ausgezeichnet; den Goldenen Löwen gewann „Woman Unknown“ von May el-Toukhy.",
+      "quelle": "https://www.avclub.com/venice-film-festival-winners-2026",
+      "erstellt": "2026-11-06",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0071",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Wer gewann den Großen Preis der Niederlande 2026 in Zandvoort, nachdem er Mercedes-Pilot Antonelli in der Schlussphase überholt hatte?",
+      "antworten": [
+        "Lando Norris",
+        "George Russell",
+        "Charles Leclerc",
+        "Lewis Hamilton"
+      ],
+      "erklaerung": "Norris gewann vor Antonelli und Russell; Russell hatte am Samstag den Sprint gewonnen, Verstappen schied nach einer Runde aus.",
+      "quelle": "https://www.silverstone.co.uk/news/f1-2026-dutch-grand-prix-results-norris-overcomes-antonelli-win-zandvoort-russell-takes-sprint",
+      "erstellt": "2026-10-24",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0100",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Wer gewann im April 2026 auf Zypern das Kandidatenturnier und wurde damit Herausforderer von Schach-Weltmeister Gukesh?",
+      "antworten": [
+        "Javokhir Sindarov",
+        "Fabiano Caruana",
+        "Hikaru Nakamura",
+        "Rameshbabu Praggnanandhaa"
+      ],
+      "erklaerung": "Der 20-jährige Usbeke sicherte sich den Turniersieg am 14. April 2026 schon eine Runde vor Schluss mit einem Remis gegen Anish Giri. Er ist der erste Usbeke, der das Kandidatenturnier gewann.",
+      "quelle": "https://chess.com/news/view/2026-fide-candidates-tournament-round-13",
+      "erstellt": "2026-10-31",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0174",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welche Rockband war 2026 laut Spotify Wrapped der meistgestreamte Künstler in Deutschland?",
+      "antworten": [
+        "Linkin Park",
+        "Rammstein",
+        "Die Toten Hosen",
+        "Coldplay"
+      ],
+      "erklaerung": "Linkin Park führt die deutschen Spotify-Jahrescharts 2026 an, vor Taylor Swift und Pashanim.",
+      "quelle": "https://www.zdfheute.de/panorama/linkin-park-spotify-jahrescharts-100.html",
+      "erstellt": "2026-12-05",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0132",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Aus welchem Land stammt der Architekt Smiljan Radić, der 2026 den Pritzker-Preis erhielt?",
+      "antworten": [
+        "Chile",
+        "Kroatien",
+        "Argentinien",
+        "Slowenien"
+      ],
+      "erklaerung": "Radić lebt und arbeitet in Santiago de Chile; der Pritzker-Preis gilt als „Nobelpreis der Architektur“.",
+      "quelle": "https://de.euronews.com/culture/2026/03/12/chile-smiljan-radic-clarke-erhalt-pritzker-architekturpreis-2026",
+      "erstellt": "2026-11-07",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0177",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Wer führt mit elf Nominierungen das Feld der Grammy-Nominierten 2027 an?",
+      "antworten": [
+        "RAYE",
+        "Rosalía",
+        "Ella Langley",
+        "Olivia Rodrigo"
+      ],
+      "erklaerung": "Die Nominierungen für die 69. Grammys wurden am 16. November 2026 verkündet; RAYE hat elf, Rosalía neun, Ella Langley sieben.",
+      "quelle": "https://www.thefader.com/2026/11/16/2027-grammy-nominations-raye-underscores",
+      "erstellt": "2026-12-05",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0088",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Wer erhielt am 5. Oktober 2026 den Deutschen Buchpreis für den Roman „Die Lücken“?",
+      "antworten": [
+        "Shida Bazyar",
+        "Franziska Gänsler",
+        "Valeria Gordeev",
+        "Elias Hirschl"
+      ],
+      "erklaerung": "Shida Bazyar wurde am 5. Oktober 2026 in Frankfurt für „Die Lücken“ (Kiepenheuer & Witsch) ausgezeichnet; der Preis ist mit 25.000 Euro dotiert.",
+      "quelle": "https://www.hessenschau.de/kultur/buchmesse/shortlist-deutscher-buchpreis-2026-diese-romane-konkurrieren-um-den-titel-v3,2026-deutscher-buchpreis-shortlist-100.html",
+      "erstellt": "2026-10-25",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0139",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "In welche drei Länder Südamerikas reist Papst Leo XIV. im November 2026 auf seiner ersten Reise dorthin?",
+      "antworten": [
+        "Uruguay, Argentinien, Peru",
+        "Brasilien, Chile, Bolivien",
+        "Kolumbien, Ecuador, Peru",
+        "Mexiko, Kuba, Argentinien"
+      ],
+      "erklaerung": "Die Reise vom 6. bis 17. November ist seine bisher längste Auslandsreise.",
+      "quelle": "https://www.euronews.com/my-europe/2026/08/05/pope-leo-xiv-to-visit-uruguay-argentina-and-peru-in-november-vatican-says",
+      "erstellt": "2026-11-14",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0103",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welcher Verein wurde im Juni 2026 Deutscher Basketballmeister – mit einem Sieg im fünften Finalspiel beim FC Bayern?",
+      "antworten": [
+        "Alba Berlin",
+        "Bamberg Baskets",
+        "ratiopharm Ulm",
+        "Telekom Baskets Bonn"
+      ],
+      "erklaerung": "Alba Berlin gewann im Juni 2026 das fünfte und entscheidende Finalspiel beim FC Bayern in München und entschied die Serie mit 3:2 für sich.",
+      "quelle": "https://sport.sky.de/basketball/artikel/alba-berlin-gewinnt-spiel-5-beim-fc-bayern-und-ist-deutscher-meister-im-basketball/13556480/34240",
+      "erstellt": "2026-11-01",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0082",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Auf welchem Platz landete Gastgeber Österreich mit „Tanzschein“ von Cosmó beim ESC 2026 in Wien?",
+      "antworten": [
+        "Platz 24",
+        "Platz 15",
+        "Platz 19",
+        "Platz 21"
+      ],
+      "erklaerung": "Österreich bekam im Finale in Wien nur 6 Punkte; Bulgarien gewann.",
+      "quelle": "https://www.weekend.at/lifestyle/unterhaltung/cosmo-esc-2026-tanzschein-ergebnis-platz-24",
+      "erstellt": "2026-10-24",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0178",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welcher Song aus dem Jahr 2003 war 2026 der meistgestreamte Titel in Deutschland auf Spotify?",
+      "antworten": [
+        "„Mr. Brightside“ von The Killers",
+        "„Seven Nation Army“ von The White Stripes",
+        "„Hey Ya!“ von OutKast",
+        "„Clocks“ von Coldplay"
+      ],
+      "erklaerung": "„Mr. Brightside“ führte laut Spotify Wrapped 2026 die deutschen Charts an, auch dank des Auftritts der Killers beim Champions-League-Finale.",
+      "quelle": "https://www.stuttgarter-zeitung.de/kultur/spotify-wrapped-jetzt-verfuegbar-linkin-park-fuehrt-spotify-jahrescharts-in-deutschland-an-79809286.html",
+      "erstellt": "2026-12-05",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0157",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welches Wort wählte das Collins Dictionary im November 2026 zum Wort des Jahres?",
+      "antworten": [
+        "Mogging",
+        "Maxxing",
+        "Rizz",
+        "Slop"
+      ],
+      "erklaerung": "Es bedeutet, jemanden oder etwas zu überstrahlen; die Nutzung stieg laut Collins 2026 um 210 Prozent.",
+      "quelle": "https://www.euronews.com/2026/11/03/collins-english-dictionary-reveals-their-2026-word-of-the-year-do-you-know-what-mogging-me",
+      "erstellt": "2026-11-28",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0130",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welche Britpop-Band wird am 14. November 2026 in Los Angeles in die Rock and Roll Hall of Fame aufgenommen?",
+      "antworten": [
+        "Oasis",
+        "Blur",
+        "Pulp",
+        "Suede"
+      ],
+      "erklaerung": "Zum Jahrgang 2026 gehören auch Phil Collins, Iron Maiden, Sade und der Wu-Tang Clan.",
+      "quelle": "https://rockhall.com/press-release/the-rock-roll-hall-of-fame-reveals-2026-inductees/",
+      "erstellt": "2026-11-07",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0111",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welcher Film gewann beim Deutschen Filmpreis im Mai 2026 die Goldene Lola als bester Spielfilm?",
+      "antworten": [
+        "„In die Sonne schauen“",
+        "„Gelbe Briefe“",
+        "„Ach, diese Lücke, diese entsetzliche Lücke“",
+        "„Zirkuskind“"
+      ],
+      "erklaerung": "Mascha Schilinskis Drama gewann am 29. Mai 2026 in Berlin insgesamt zehn Lolas; Silber ging an „Gelbe Briefe“.",
+      "quelle": "https://www.nordkurier.de/kultur/deutscher-filmpreis-geht-an-in-die-sonne-schauen-4608006",
+      "erstellt": "2026-11-01",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0098",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Mit welchem Ergebnis gewann der Chinese Wu Yize im Mai 2026 das Finale der Snooker-WM in Sheffield gegen Shaun Murphy?",
+      "antworten": [
+        "18:17",
+        "18:16",
+        "18:15",
+        "18:14"
+      ],
+      "erklaerung": "Wu Yize gewann das Finale am 4. Mai 2026 im Crucible Theatre erst im Entscheidungsframe mit 18:17 und wurde mit 22 Jahren Weltmeister.",
+      "quelle": "https://www.sportinglife.com/snooker/news/wu-yize-wins-world-snooker-championship-final-with-epic-18-17-victory-over-shaun-murphy-at-the-crucible/231893",
+      "erstellt": "2026-10-31",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0096",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welcher Verein sicherte sich im Mai 2026 vorzeitig die deutsche Meisterschaft in der Handball-Bundesliga?",
+      "antworten": [
+        "SC Magdeburg",
+        "Füchse Berlin",
+        "THW Kiel",
+        "SG Flensburg-Handewitt"
+      ],
+      "erklaerung": "Der SC Magdeburg machte den Titel am 21. Mai 2026 mit einem Heimsieg gegen die SG Flensburg-Handewitt drei Spieltage vor Saisonende perfekt – sein vierter Bundesliga-Meistertitel.",
+      "quelle": "https://www.zdfheute.de/sport/handball-sc-magdeburg-deutscher-meister-handball-100.html",
+      "erstellt": "2026-10-31",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0094",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Mit welcher Gesamtpunktzahl gewann der Kasache Mikhail Shaidorov am 13. Februar 2026 das olympische Eiskunstlauf-Einzel der Männer?",
+      "antworten": [
+        "291,58 Punkte",
+        "296,12 Punkte",
+        "284,37 Punkte",
+        "280,06 Punkte"
+      ],
+      "erklaerung": "Shaidorov lag nach dem Kurzprogramm nur auf Rang 5, siegte aber nach einer Kür von 198,64 Punkten mit 291,58 Punkten vor dem Japaner Yuma Kagiyama (280,06). Es war das erste olympische Gold für Kasachstan im Eiskunstlauf.",
+      "quelle": "https://www.goldenskate.com/stunned-mikhail-shaidorov-of-kazakhstan-takes-olympic-gold-in-shocking-upset/",
+      "erstellt": "2026-10-30",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0080",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Welcher Film erhielt bei den Filmfestspielen von Cannes 2026 den Großen Preis der Jury (Grand Prix)?",
+      "antworten": [
+        "„Minotaur“ von Andrei Swjaginzew",
+        "„Fjord“ von Cristian Mungiu",
+        "„Coward“",
+        "„All of a Sudden“"
+      ],
+      "erklaerung": "Die Goldene Palme ging an „Fjord“; den Preis der Jury erhielt Valeska Grisebach für „Das geträumte Abenteuer“.",
+      "quelle": "https://www.netzwelt.de/news/254287-cannes-2026-gewinner-ueberblick.html",
+      "erstellt": "2026-10-24",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0144",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welcher Schriftsteller, der in „Die Welt im Rücken“ über seine bipolare Erkrankung schrieb, erhält 2026 den Kleist-Preis?",
+      "antworten": [
+        "Thomas Melle",
+        "Clemens J. Setz",
+        "Daniel Kehlmann",
+        "Thomas Kunst"
+      ],
+      "erklaerung": "Der mit dem Kleist-Preis ausgezeichnete Autor ist 51 Jahre alt; die Auszeichnung wurde von Heinrich von Berenberg als Vertrauensperson vergeben.",
+      "quelle": "https://orf.at/stories/3427403/",
+      "erstellt": "2026-11-14",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0101",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Welche Mathematikerin erhielt am 23. Juli 2026 in Philadelphia die Fields-Medaille – als erst dritte Frau überhaupt?",
+      "antworten": [
+        "Hong Wang",
+        "Maryna Viazovska",
+        "Lisa Sauermann",
+        "Sophie Morel"
+      ],
+      "erklaerung": "Hong Wang (New York University und IHES) wurde am 23. Juli 2026 beim Internationalen Mathematikerkongress u. a. für ihre Arbeiten zur Kakeya-Vermutung ausgezeichnet. Weitere Preisträger 2026 waren Yu Deng, John Pardon und Jacob Tsimerman.",
+      "quelle": "https://quantamagazine.org/hong-wang-wins-2026-fields-medal-the-third-woman-ever-20260723",
+      "erstellt": "2026-10-31",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0168",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welche Hip-Hop-Gruppe gehört zur Klasse 2026 der Rock and Roll Hall of Fame, die am 14. November in Los Angeles geehrt wurde?",
+      "antworten": [
+        "Wu-Tang Clan",
+        "Public Enemy",
+        "N.W.A",
+        "Run-D.M.C."
+      ],
+      "erklaerung": "Zur Performer-Klasse gehören außerdem Phil Collins, Oasis, Sade, Iron Maiden und Billy Idol.",
+      "quelle": "https://abc7.com/18882559/",
+      "erstellt": "2026-11-28",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0069",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Welche Weltrekordzeit lief die Amerikanerin Masai Russell am selben Abend in Zürich über 100 m Hürden?",
+      "antworten": [
+        "12,09 Sekunden",
+        "12,12 Sekunden",
+        "12,16 Sekunden",
+        "12,04 Sekunden"
+      ],
+      "erklaerung": "Neben dos Santos gelang ihr beim Weltklasse Zürich ebenfalls ein Weltrekord (27. August 2026).",
+      "quelle": "https://www.zdfheute.de/sport/diamond-league-dos-santos-400-meter-huerden-weltrekord-100.html",
+      "erstellt": "2026-10-24",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0120",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Welche Band gewann bei den MTV VMAs 2026 den Preis „Song of the Year“ mit dem Titel „Swim“?",
+      "antworten": [
+        "BTS",
+        "Blackpink",
+        "Stray Kids",
+        "Coldplay"
+      ],
+      "erklaerung": "BTS wurde für „Swim“ als Song des Jahres ausgezeichnet; als bester Newcomer siegte Sienna Spiro.",
+      "quelle": "https://www.tvinsider.com/1293389/2026-mtv-vmas-winners-kacey-musgraves-dolly-parton-tribute/",
+      "erstellt": "2026-11-06",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0160",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Wer moderiert die 99. Oscar-Verleihung im März 2027?",
+      "antworten": [
+        "Conan O’Brien",
+        "Jimmy Kimmel",
+        "Ellen DeGeneres",
+        "Billy Crystal"
+      ],
+      "erklaerung": "Die Academy gab im Mai 2026 bekannt, dass O’Brien erneut als Gastgeber zurückkehrt.",
+      "quelle": "https://www.pbs.org/newshour/arts/conan-obrien-will-return-to-host-the-99th-academy-awards-next-year",
+      "erstellt": "2026-11-28",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0118",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Wer gewann bei den MTV Video Music Awards im September 2026 in Los Angeles den Hauptpreis „Video of the Year“?",
+      "antworten": [
+        "Taylor Swift",
+        "Madonna",
+        "Sabrina Carpenter",
+        "BTS"
+      ],
+      "erklaerung": "Taylor Swift siegte mit „The Fate of Ophelia“ und baute ihren Rekord als meistausgezeichnete Künstlerin der VMA-Geschichte aus.",
+      "quelle": "https://www.tvinsider.com/1293389/2026-mtv-vmas-winners-kacey-musgraves-dolly-parton-tribute/",
+      "erstellt": "2026-11-06",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0068",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Welche Zeit lief Alison dos Santos bei seinem Weltrekord über 400 m Hürden in Zürich am 27. August 2026?",
+      "antworten": [
+        "45,80 Sekunden",
+        "45,94 Sekunden",
+        "46,09 Sekunden",
+        "46,29 Sekunden"
+      ],
+      "erklaerung": "Er unterbot Karsten Warholms Rekord von Tokio 2021 um 14 Hundertstel; Warholm wurde in 46,69 Sekunden Zweiter.",
+      "quelle": "https://www.srf.ch/sport/leichtathletik/highlight-im-letzigrund-dos-santos-verbluefft-mit-neuem-weltrekord-ueber-400-m-huerden",
+      "erstellt": "2026-10-24",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0142",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welches Wort wurde im September 2026 von einer Berliner Jury zum „Wortgetüm des Jahres“ gewählt?",
+      "antworten": [
+        "Zwei-Faktor-Authentifizierung",
+        "Bürgergeldreform",
+        "Kriegstüchtigkeitsgesetz",
+        "Sondervermögensverwaltung"
+      ],
+      "erklaerung": "Die Berlin-Brandenburgische Akademie der Wissenschaften kürte das lange Wort am 8. September 2026.",
+      "quelle": "https://www.bbaw.de/files-bbaw/presse/pressemitteilungen/Pressemitteilungen_2026/PM-15_Wortgetuem/PM_15_Wortgetuem_2026.pdf",
+      "erstellt": "2026-11-14",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0185",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welcher Film von Christopher Nolan führt mit neun Nominierungen die Golden Globes 2027 an (gleichauf mit anderen Filmen)?",
+      "antworten": [
+        "„The Odyssey“",
+        "„Oppenheimer“",
+        "„Interstellar“",
+        "„Tenet“"
+      ],
+      "erklaerung": "Die Nominierungen wurden am 7. Dezember 2026 bekanntgegeben; die Verleihung ist am 10. Januar 2027.",
+      "quelle": "https://de.euronews.com/2026/12/07/golden-globes-2027-nolan-epos-the-odyssey-fuhrt-nominierungen-an-digger-uberrascht",
+      "erstellt": "2026-12-12",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0135",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "In welcher Stadt begann am 9. November 2026 die 31. UN-Klimakonferenz (COP31)?",
+      "antworten": [
+        "Antalya",
+        "Istanbul",
+        "Ankara",
+        "Sydney"
+      ],
+      "erklaerung": "Die Konferenz dauert bis zum 20. November; der Gipfel der Staats- und Regierungschefs fand am 11. und 12. November statt.",
+      "quelle": "https://aa.com.tr/en/turkiye/cop31-climate-summit-opens-in-turkiye-amid-calls-for-stronger-action/4116474",
+      "erstellt": "2026-11-14",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0127",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welche Partei gewann bei den US-Zwischenwahlen am 3. November 2026 die Mehrheit im Repräsentantenhaus?",
+      "antworten": [
+        "Die Demokraten",
+        "Die Republikaner",
+        "Die Libertären",
+        "Die Grünen"
+      ],
+      "erklaerung": "Die Demokraten holten mehr als die nötigen 218 Sitze; die Republikaner hatten vorher knapp regiert.",
+      "quelle": "https://www.aljazeera.com/news/2026/11/4/democratic-party-gains-us-house-majority-in-2026-midterm-elections",
+      "erstellt": "2026-11-07",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0077",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Welchen seit Apollo 13 (1970) bestehenden Rekord brach die Artemis-II-Crew im April 2026?",
+      "antworten": [
+        "Größte Entfernung von der Erde",
+        "Längste Mission im Mondorbit",
+        "Höchste Geschwindigkeit eines Raumschiffs",
+        "Nächste Annäherung an den Mond"
+      ],
+      "erklaerung": "Orion entfernte sich rund 406.000 Kilometer von der Erde und übertraf damit Apollo 13 (etwa 400.000 Kilometer).",
+      "quelle": "https://www.globalsecurity.org/space/library/news/2026/space-260406-nasa01.htm",
+      "erstellt": "2026-10-24",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0189",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Wer moderiert die Golden-Globe-Verleihung am 10. Januar 2027 zum dritten Mal in Folge?",
+      "antworten": [
+        "Nikki Glaser",
+        "Jerrod Carmichael",
+        "Tina Fey",
+        "Amy Poehler"
+      ],
+      "erklaerung": "Die Gala läuft live auf CBS und wird bei Paramount+ gestreamt.",
+      "quelle": "https://6abc.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/",
+      "erstellt": "2026-12-12",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0055",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welche Partei scheiterte bei der Landtagswahl in Mecklenburg-Vorpommern 2026 erstmals in einem Bundesland an der Fünf-Prozent-Hürde?",
+      "antworten": [
+        "CDU",
+        "FDP",
+        "BSW",
+        "Die Grünen"
+      ],
+      "erklaerung": "Die CDU kam am 20. September 2026 vorläufig nur auf 4,9 Prozent; die AfD wurde mit 38,2 Prozent stärkste Kraft vor der SPD.",
+      "quelle": "https://www.stuttgarter-zeitung.de/politik/wahl-in-mecklenburg-vorpommern-cdu-scheitert-an-5-prozent-huerde-79487184.html",
+      "erstellt": "2026-10-24",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0171",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welches Wort kürte Oxford University Press am 1. Dezember 2026 zum englischen Wort des Jahres?",
+      "antworten": [
+        "„Slopaganda“",
+        "„Rage bait“",
+        "„Brain rot“",
+        "„Vibe coding“"
+      ],
+      "erklaerung": "„Slopaganda“ verbindet „Slop“ (KI-Massenware) mit „Propaganda“; die Häufigkeit stieg laut Oxford um 1.300 %.",
+      "quelle": "https://newsweek.com/oxford-word-of-the-year-2026-12771061",
+      "erstellt": "2026-12-05",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0159",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welche Wortendung kürte Dictionary.com 2026 zum Wort des Jahres?",
+      "antworten": [
+        "„maxxing“",
+        "„core“",
+        "„gate“",
+        "„pilled“"
+      ],
+      "erklaerung": "Das Wort steht für das Maximieren oder Optimieren von etwas und lässt sich an fast jedes Wort hängen.",
+      "quelle": "https://katv.com/news/nation-world/maxxing-named-dictionarycom-2026-word-of-the-year-why-internet-slang-maximize-looksmaxxing-tanmaxxing-nonnamaxxing-cozymaxxing-social-media-affordability-data-center-odyssey-unc-definition-viral",
+      "erstellt": "2026-11-28",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0099",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "leicht",
+      "frage": "Wer erhielt am 26. Oktober 2026 in London den Ballon d’Or als bester Fußballer der Welt?",
+      "antworten": [
+        "Harry Kane",
+        "Kylian Mbappé",
+        "Lamine Yamal",
+        "Ousmane Dembélé"
+      ],
+      "erklaerung": "Der Stürmer des FC Bayern gewann den Ballon d’Or am 26. Oktober 2026 im London Palladium vor Kylian Mbappé und Lamine Yamal. Er ist der erste Engländer seit Michael Owen (2001) mit dieser Auszeichnung.",
+      "quelle": "https://www.bundesliga.com/de/bundesliga/news/harry-kane-gewinnt-den-ballon-dor-2026-39739",
+      "erstellt": "2026-10-31",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0108",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "leicht",
+      "frage": "Welcher Mercedes-Pilot gewann am 25. Oktober 2026 den Großen Preis der USA in Austin?",
+      "antworten": [
+        "Kimi Antonelli",
+        "George Russell",
+        "Max Verstappen",
+        "Lewis Hamilton"
+      ],
+      "erklaerung": "Antonelli siegte von der Pole Position mit über 13 Sekunden Vorsprung – sein neunter Saisonsieg; den WM-Titel konnte er damit noch nicht perfekt machen.",
+      "quelle": "https://www.radiox.co.uk/news/sport/united-states-gp-kimi-antonelli-wins-austin-r/",
+      "erstellt": "2026-11-01",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0090",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Wer wurde beim WM-Einzelzeitfahren der Männer 2026 in Montreal hinter Remco Evenepoel und Filippo Ganna Dritter?",
+      "antworten": [
+        "Paul Seixas",
+        "Tadej Pogačar",
+        "Joshua Tarling",
+        "Stefan Küng"
+      ],
+      "erklaerung": "Der erst 19-jährige Franzose Seixas hatte 1:13,04 Minuten Rückstand auf Evenepoel (44:53,13 Minuten über 39,2 km).",
+      "quelle": "https://www.tour-magazin.de/profi-radsport/aktuelles/wm-2026-einzelzeitfahren-maenner-evenepoel-holt-historisches-viertes-gold/",
+      "erstellt": "2026-10-25",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0153",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Wie lange braucht ein Funkbefehl von der Erde zu Voyager 1, seit die Sonde einen Lichttag entfernt ist – nur Hinweg?",
+      "antworten": [
+        "Etwa 24 Stunden",
+        "Etwa 12 Stunden",
+        "Etwa 48 Stunden",
+        "Etwa 6 Stunden"
+      ],
+      "erklaerung": "Für Befehl und Antwort zusammen vergehen damit rund 48 Stunden.",
+      "quelle": "https://www.news.at/news/voyager-1-lichttag-entfernung-erde-18-november",
+      "erstellt": "2026-11-21",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0084",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Wer erhielt bei den Oscars 2026 den Preis für die beste Regie?",
+      "antworten": [
+        "Paul Thomas Anderson",
+        "Ryan Coogler",
+        "Chloé Zhao",
+        "Joachim Trier"
+      ],
+      "erklaerung": "Er gewann für „One Battle After Another“, der auch als bester Film ausgezeichnet wurde.",
+      "quelle": "https://www.promiflash.de/news/2026/03/16/oscarverleihung-2026-alle-gewinner-auf-einen-blick.html",
+      "erstellt": "2026-10-24",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0192",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welches Wort wurde 2026 zum österreichischen Wort des Jahres gekürt?",
+      "antworten": [
+        "„Schlapfenradius“",
+        "„Oaschbude“",
+        "„Brandtragödie“",
+        "„KI-Ära“"
+      ],
+      "erklaerung": "„Oaschbude“ landete im Publikumsvoting auf Platz zwei; die Jury entschied sich für „Schlapfenradius“.",
+      "quelle": "https://www.tt.com/artikel/30948297/schlapfenradius-und-oaschbude-die-oesterreichischen-worte-des-jahres-2026",
+      "erstellt": "2026-12-12",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0129",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Wer erhielt am 3. November 2026 in Paris den Prix Goncourt?",
+      "antworten": [
+        "Philippe Jaenada",
+        "Sylvain Prudhomme",
+        "Laurent Mauvignier",
+        "Nathacha Appanah"
+      ],
+      "erklaerung": "Ausgezeichnet wurde „L’Inconnue du quai de Javel“ mit sechs zu drei Stimmen vor Sylvain Prudhomme; Mauvignier gewann 2025.",
+      "quelle": "https://fr.euronews.com/2026/11/03/prix-goncourt-2026-philippe-jaenada-recompense-pour-son-roman-linconnue-du-quai-de-javel",
+      "erstellt": "2026-11-07",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0161",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "An welchem Datum findet die 99. Oscar-Verleihung statt?",
+      "antworten": [
+        "Am 14. März 2027",
+        "Am 7. März 2027",
+        "Am 28. Februar 2027",
+        "Am 21. März 2027"
+      ],
+      "erklaerung": "Die 100. Verleihung ist für den 5. März 2028 angesetzt.",
+      "quelle": "https://au.variety.com/2026/film/oscars-2027-2028-ceremony-dates-march-35012/",
+      "erstellt": "2026-11-28",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0155",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welche ungewöhnliche Substanz stand im Mittelpunkt einer Studie, die 2026 mit einem Ig-Nobelpreis ausgezeichnet wurde?",
+      "antworten": [
+        "Kakerlakenmilch",
+        "Spinnenseide",
+        "Ameisensäure",
+        "Bienenwachs"
+      ],
+      "erklaerung": "Die Ig-Nobelpreise für kuriose Forschung wurden im September 2026 zum 36. Mal verliehen.",
+      "quelle": "https://www.pbs.org/newshour/science/scientists-studying-cockroach-milk-nose-blowing-win-2026-ig-nobel-prizes-for-quirky-science",
+      "erstellt": "2026-11-21",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0182",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "leicht",
+      "frage": "Welche neue Steuer auf zuckerhaltige Getränke wie Limonaden beschloss der Bundestag am 27. November 2026 im Haushaltsbegleitgesetz 2027?",
+      "antworten": [
+        "Die Zuckersteuer",
+        "Die Fettsteuer",
+        "Die Salzsteuer",
+        "Die Plastiksteuer"
+      ],
+      "erklaerung": "Das Gesetz enthält außerdem die Senkung der Stromsteuer für 2027; die Alkopopsteuer wird zur Gegenfinanzierung erweitert.",
+      "quelle": "https://www.bundestag.de/presse/hib/kurzmeldungen-1238868",
+      "erstellt": "2026-12-12",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0173",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Mit welcher Rakete startete Ende November 2026 der Frachter Cygnus NG-25 zur Internationalen Raumstation?",
+      "antworten": [
+        "Falcon 9",
+        "Ariane 6",
+        "Vulcan Centaur",
+        "Atlas V"
+      ],
+      "erklaerung": "Cygnus NG-25 startete am 29. November 2026 auf einer Falcon 9 von Cape Canaveral mit rund 5 Tonnen Fracht zur ISS.",
+      "quelle": "https://www.natureworldnews.com/articles/74159/20261130/spacex-launches-cygnus-ss-jim-lovell-11000-pounds-science-supplies-space-station.htm",
+      "erstellt": "2026-12-05",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0124",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "leicht",
+      "frage": "Welcher Begriff wurde im Oktober 2026 auf der Frankfurter Buchmesse zum Jugendwort des Jahres gewählt?",
+      "antworten": [
+        "Ragebait",
+        "Peak",
+        "Crashout",
+        "Macker"
+      ],
+      "erklaerung": "„Ragebait“ meint Online-Inhalte, die absichtlich Wut auslösen; der Begriff setzte sich knapp mit 36,5 Prozent vor „Peak“ und „Crashout“ durch.",
+      "quelle": "https://www.zdfheute.de/panorama/jugendwort-des-jahres-2026-gewinner-ragebait-100.html",
+      "erstellt": "2026-11-06",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0062",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welche Marke übersprang der DAX am 3. August 2026 erstmals im Schlusskurs?",
+      "antworten": [
+        "26.000 Punkte",
+        "25.000 Punkte",
+        "24.000 Punkte",
+        "30.000 Punkte"
+      ],
+      "erklaerung": "Der Schlusskurs lag bei 26.001,31 Punkten; einen Tag später folgte ein neues Rekordhoch.",
+      "quelle": "https://ms-aktuell.de/welt/04082026-dax-rekordhoch-26266/",
+      "erstellt": "2026-10-24",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0113",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welcher Film gewann im September 2026 den Goldenen Löwen der Filmfestspiele von Venedig?",
+      "antworten": [
+        "„Woman Unknown“ von May el-Toukhy",
+        "„Naza“",
+        "„Minotaur“",
+        "„Fjord“"
+      ],
+      "erklaerung": "Die Jury unter Maggie Gyllenhaal zeichnete den Film der dänischen Regisseurin aus; „Naza“ bekam den Spezialpreis der Jury.",
+      "quelle": "https://de.euronews.com/kultur/2026/09/12/filmfestspiele-venedig-2026-may-el-toukhys-woman-unknown-gewinnt-den-goldenen-lowen",
+      "erstellt": "2026-11-01",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0146",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Auf welche Summe wurde das Preisgeld des Ingeborg-Bachmann-Preises im Jubiläumsjahr 2026 angehoben?",
+      "antworten": [
+        "30.000 Euro",
+        "25.000 Euro",
+        "40.000 Euro",
+        "50.000 Euro"
+      ],
+      "erklaerung": "Zuvor lag die Dotierung bei 25.000 Euro; 2026 fanden die Tage der deutschsprachigen Literatur zum 50. Mal statt.",
+      "quelle": "https://www.tt.com/artikel/30937006/ein-text-von-existenzieller-wucht-lena-schaette-gewinnt-bachmann-preis-2026",
+      "erstellt": "2026-11-21",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0089",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Wer gewann im September 2026 in Montreal zum vierten Mal in Folge den Weltmeistertitel im Einzelzeitfahren der Männer?",
+      "antworten": [
+        "Remco Evenepoel",
+        "Filippo Ganna",
+        "Tadej Pogačar",
+        "Stefan Küng"
+      ],
+      "erklaerung": "Remco Evenepoel gewann das WM-Zeitfahren in Montreal am 20. September 2026 nach 44:53 Minuten und ist damit der erste Fahrer mit vier Zeitfahr-Titeln in Folge.",
+      "quelle": "https://www.zdfheute.de/sport/radsport-wm-montreal-zeitfahren-remco-evenepoel-vierter-titel-in-folge-100.html",
+      "erstellt": "2026-10-25",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0176",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Wie heißt der Beschlussentwurf der COP31 in Antalya, der nach Einspruch der EU und weiterer Länder nicht angenommen wurde?",
+      "antworten": [
+        "Antalya-Pakt",
+        "Bosporus-Abkommen",
+        "Istanbul-Erklärung",
+        "Ankara-Konsens"
+      ],
+      "erklaerung": "Die COP31 (9.–22. November 2026) endete nach der bisher längsten Verlängerung ohne den „Antalya-Pakt“ als Abschlussbeschluss.",
+      "quelle": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-",
+      "erstellt": "2026-12-05",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0116",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Welche Apple-TV-Serie stellte bei den Emmys 2026 mit 14 Auszeichnungen einen Rekord für eine Comedyserie auf?",
+      "antworten": [
+        "Widow’s Bay",
+        "Hacks",
+        "The Studio",
+        "Only Murders in the Building"
+      ],
+      "erklaerung": "„Widow’s Bay“ gewann u. a. die Preise für beste Comedyserie, Regie und Drehbuch und hält damit den Rekord für die meisten Emmys einer Comedyserie.",
+      "quelle": "https://www.npr.org/2026/09/14/nx-s1-5957565/emmys-2026-winners",
+      "erstellt": "2026-11-06",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0141",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Wer erhielt beim Deutschen Fernsehpreis 2026 in Köln den Ehrenpreis der Stifter für sein Lebenswerk?",
+      "antworten": [
+        "Peter Kloeppel",
+        "Thomas Gottschalk",
+        "Günther Jauch",
+        "Anne Will"
+      ],
+      "erklaerung": "Die Gala fand am 9. September 2026 erstmals im Confex-Center in Köln statt, Barbara Schöneberger moderierte zum neunten Mal.",
+      "quelle": "https://www.tvmovie.de/news/deutscher-fernsehpreis-2026-das-sind-die-gewinner-161482",
+      "erstellt": "2026-11-14",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0184",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Wen kürte das Magazin Time am 10. Dezember 2026 zur Person des Jahres?",
+      "antworten": [
+        "Dario Amodei, Chef von Anthropic",
+        "Elon Musk",
+        "Sam Altman",
+        "Jensen Huang"
+      ],
+      "erklaerung": "Time würdigte ihn dafür, eine neue Form von Intelligenz geprägt und ihre Chancen und Risiken benannt zu haben; 2025 waren es die „Architects of AI“.",
+      "quelle": "https://www.boston25news.com/news/trending/time-person-year-who-is-anthropic-ceo-dario-amodei/ODYT3IOMOFDQRFL5RDNLDONSGE/",
+      "erstellt": "2026-12-12",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0117",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "ingomania",
+      "frage": "Wer wurde bei den Emmys 2026 als beste Hauptdarstellerin in einer Dramaserie für „Pluribus“ ausgezeichnet?",
+      "antworten": [
+        "Rhea Seehorn",
+        "Bella Ramsey",
+        "Keri Russell",
+        "Sarah Snook"
+      ],
+      "erklaerung": "Rhea Seehorn gewann den Emmy für ihre Rolle in „Pluribus“; Jean Smart siegte bei den Comedyserien für „Hacks“.",
+      "quelle": "https://www.npr.org/2026/09/14/nx-s1-5957565/emmys-2026-winners",
+      "erstellt": "2026-11-06",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0112",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welche Schriftstellerin erhielt im Oktober 2026 in Darmstadt den Georg-Büchner-Preis?",
+      "antworten": [
+        "Christine Wunnicke",
+        "Judith Schalansky",
+        "Juli Zeh",
+        "Ursula Krechel"
+      ],
+      "erklaerung": "Der mit 50 000 Euro dotierte Preis wurde am 24. Oktober 2026 verliehen; Ursula Krechel war die Preisträgerin 2025.",
+      "quelle": "https://www.hessenschau.de/kultur/georg-buechner-preis-2026-fuer-christine-wunnicke-v2,buechner-preis-104.html",
+      "erstellt": "2026-11-01",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0126",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "mittel",
+      "frage": "Welches Buch gewann im Mai 2026 den International Booker Prize – als erstes Werk einer taiwanischen Autorin?",
+      "antworten": [
+        "Taiwan Travelogue",
+        "Heart Lamp",
+        "The Book of Disappearance",
+        "Perfection"
+      ],
+      "erklaerung": "Der Roman von Yang Shuang-zi, übersetzt von Lin King, wurde aus 128 eingereichten Büchern ausgewählt.",
+      "quelle": "https://www.nhpr.org/2026-05-19/taiwan-travelogue-wins-the-2026-international-booker-prize",
+      "erstellt": "2026-11-06",
+      "gueltigBis": "2027-12-31"
+    },
+    {
+      "id": "akt26-0190",
+      "version": 1,
+      "kategorie": "Aktuelles 2026",
+      "stufe": "schwer",
+      "frage": "Wessen Rekord als jüngster Formel-1-Weltmeister (23 Jahre, Titel 2010) löste Kimi Antonelli 2026 ab?",
+      "antworten": [
+        "Sebastian Vettel",
+        "Lewis Hamilton",
+        "Max Verstappen",
+        "Fernando Alonso"
+      ],
+      "erklaerung": "Antonelli war bei seinem Titelgewinn 20 Jahre alt und ist der erste italienische Weltmeister seit Alberto Ascari.",
+      "quelle": "https://www.echo24.de/sport/kimi-antonelli-wird-juengster-formel-weltmeister-aller-zeiten-zr-94569058.html",
+      "erstellt": "2026-12-12",
       "gueltigBis": "2027-12-31"
     }
   ]

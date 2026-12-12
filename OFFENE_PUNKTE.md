@@ -607,6 +607,9 @@ Kategorien recherchieren.
     Auffüllen 2026-12-05: 40 von 40 (Samstag 23: Technik 3, Geschichte 3, Erdkunde 1, Film 3, Sehenswürdigkeiten 2, Küche 3, Büroalltag 2,
     Besserwisser 4, Bienchen 1, Bauernfänger 1; Sonntag-Fortsetzung 17: Erdkunde 4, Einzelhandel 3, Jahre 2, Bienchen 4, Bauernfänger 3,
     Technik 1; 20 mittel, 20 schwer; alle Antworten per Websuche geprüft, `gueltigBis` null; Stand Phase 2: noch rund 996 mittel und 605 schwer fehlend).
+    Rotation 2026-12-12: 12 von 12 ersetzt (12 älteste Fragen vom 16./24.10. raus: Wirtschaftsnobelpreis, Grammys, Landtagswahlen, Oscars,
+    Berlinale, Cannes, Dschungelkönig u. a.; Time-Person des Jahres, Golden-Globe-Nominierungen, F1-Titel Antonelli, Zuckersteuer/Stromsteuer,
+    Darts-WM, Wörter des Jahres, Froboess rein), Sportanteil ca. 25 % → ca. 27 % (Schätzung), Stufen 13/46/42/19 (leicht/mittel/schwer/ingomania).
     **Ab 17.11.2026 (Anweisung Axel):** Die Samstags-Rotation schreibt zusätzlich 40 neue mittlere/schwere Fragen für die
     festen Kategorien (Phase 2 auffüllen, nichts löschen); die Sonntags-Fortsetzung ergänzt, was fehlt. Fortschritt je
     Woche als Zeile „Auffüllen <Datum>: X von 40 (Kategorien …)“ hier unten.
