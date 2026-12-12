@@ -610,6 +610,9 @@ Kategorien recherchieren.
     Rotation 2026-12-12: 12 von 12 ersetzt (12 älteste Fragen vom 16./24.10. raus: Wirtschaftsnobelpreis, Grammys, Landtagswahlen, Oscars,
     Berlinale, Cannes, Dschungelkönig u. a.; Time-Person des Jahres, Golden-Globe-Nominierungen, F1-Titel Antonelli, Zuckersteuer/Stromsteuer,
     Darts-WM, Wörter des Jahres, Froboess rein), Sportanteil ca. 25 % → ca. 27 % (Schätzung), Stufen 13/46/42/19 (leicht/mittel/schwer/ingomania).
+    Auffüllen 2026-12-12: 40 von 40 (Technik 4, Geschichte 4, Erdkunde 5, Film 3, Sehenswürdigkeiten 2, Küche 2, Einzelhandel 3,
+    Büroalltag 3, Besserwisser 4, Jahre 3, Bienchen 4, Bauernfänger 3; 27 mittel, 13 schwer; alle Antworten per Websuche geprüft,
+    `gueltigBis` null; Stand Phase 2: noch rund 960 mittel und 590 schwer fehlend).
     **Ab 17.11.2026 (Anweisung Axel):** Die Samstags-Rotation schreibt zusätzlich 40 neue mittlere/schwere Fragen für die
     festen Kategorien (Phase 2 auffüllen, nichts löschen); die Sonntags-Fortsetzung ergänzt, was fehlt. Fortschritt je
     Woche als Zeile „Auffüllen <Datum>: X von 40 (Kategorien …)“ hier unten.
