@@ -37,38 +37,38 @@
     {
       "datei": "technik.json",
       "titel": "Technik",
-      "version": 25,
-      "fragen": 137
+      "version": 26,
+      "fragen": 140
     },
     {
       "datei": "geschichte.json",
       "titel": "Geschichte",
-      "version": 25,
-      "fragen": 135
+      "version": 26,
+      "fragen": 138
     },
     {
       "datei": "erdkunde.json",
       "titel": "Erdkunde",
-      "version": 26,
-      "fragen": 139
+      "version": 27,
+      "fragen": 143
     },
     {
       "datei": "film.json",
       "titel": "Film & Fernsehen",
-      "version": 24,
-      "fragen": 135
+      "version": 25,
+      "fragen": 138
     },
     {
       "datei": "sehenswuerdigkeiten.json",
       "titel": "Sehenswürdigkeiten",
-      "version": 24,
-      "fragen": 132
+      "version": 25,
+      "fragen": 135
     },
     {
       "datei": "kueche.json",
       "titel": "Küche & Genuss",
-      "version": 24,
-      "fragen": 132
+      "version": 25,
+      "fragen": 136
     },
     {
       "datei": "aktuell-2026.json",
@@ -79,38 +79,38 @@
     {
       "datei": "einzelhandel.json",
       "titel": "Einzelhandel",
-      "version": 24,
-      "fragen": 133
+      "version": 25,
+      "fragen": 136
     },
     {
       "datei": "bueroalltag.json",
       "titel": "Büroalltag",
-      "version": 24,
-      "fragen": 132
-    },
-    {
-      "datei": "besserwisser.json",
-      "titel": "Besserwisser",
       "version": 25,
       "fragen": 135
     },
     {
+      "datei": "besserwisser.json",
+      "titel": "Besserwisser",
+      "version": 26,
+      "fragen": 139
+    },
+    {
       "datei": "jahre.json",
       "titel": "Die 80er, 90er und 00er Jahre",
-      "version": 17,
-      "fragen": 132
+      "version": 18,
+      "fragen": 136
     },
     {
       "datei": "natur.json",
       "titel": "Bienchen & Blümchen",
-      "version": 16,
-      "fragen": 135
+      "version": 17,
+      "fragen": 138
     },
     {
       "datei": "bauernfaenger.json",
       "titel": "Nepper, Schlepper, Bauernfänger",
-      "version": 16,
-      "fragen": 133
+      "version": 17,
+      "fragen": 136
     }
   ]
 }

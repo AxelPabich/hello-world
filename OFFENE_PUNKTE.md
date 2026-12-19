@@ -616,6 +616,10 @@ Kategorien recherchieren.
     Rotation 2026-12-19: 12 von 12 ersetzt (12 älteste Fragen vom 24.10. raus: Landtagswahlen, DAX-Marke, Leichtathletik-Weltrekorde,
     F1 Zandvoort, Oscars/Grammys/Cannes/ESC-Platzierungen u. a.; Wort des Jahres 2026, NBA Cup, Jahrescharts, Zuckersteuer-Start, Papst-Reise,
     Avengers-Start, WWF-Artenbericht rein), Sportanteil ca. 27 % → ca. 26 % (Schätzung), Stufen 15/52/43/10 (leicht/mittel/schwer/ingomania).
+    Auffüllen 2026-12-19: 40 von 40 (Technik 3, Geschichte 3, Erdkunde 4, Film 3, Sehenswürdigkeiten 3, Küche 4, Einzelhandel 3,
+    Büroalltag 3, Besserwisser 4, Jahre 4, Bienchen 3, Bauernfänger 3; 27 mittel, 13 schwer; die meisten Antworten per Websuche geprüft,
+    einige Basisfakten (Brennstoffzelle, Hauptstädte, Raclette, Xbox, Skorpione u. a.) aus gesichertem Wissen; `gueltigBis` null;
+    Stand Phase 2: noch rund 920 mittel und 575 schwer fehlend).
     **Ab 17.11.2026 (Anweisung Axel):** Die Samstags-Rotation schreibt zusätzlich 40 neue mittlere/schwere Fragen für die
     festen Kategorien (Phase 2 auffüllen, nichts löschen); die Sonntags-Fortsetzung ergänzt, was fehlt. Fortschritt je
     Woche als Zeile „Auffüllen <Datum>: X von 40 (Kategorien …)“ hier unten.
