@@ -434,6 +434,21 @@ Kategorien recherchieren.
 
 ## Offen
 
+128. **Diag vom 24.12.2026** (Heiligabend, 6 Geräte, Spielleiter Tab S11 mit Build 53; ein Handy noch mit Build 52):
+    - **Jedes App-Update an einen Spieler trennt alle anderen.** Das Handy mit Build 52 (Android 17) verband sich viermal
+      „zum Aktualisieren“ (18:41:57, 18:43:22, 18:44:21, 18:45:28); jedes Mal war der Spielleiter für alle anderen 12–13 s
+      still, alle wurden getrennt, zweimal übernahm ein Spieler kurz die Leitung und gab sie zurück. Danach (ab 18:47) lief
+      das Quiz mit 20 Fragen ohne Störung. Vermutete Ursache: Für die 11-MB-APK schaltet Nearby die Verbindung auf WLAN um
+      (Standard-Verbindungsart) und unterbricht dabei die übrigen Verbindungen des Spielleiters.
+    - Vorschlag (noch nicht umgesetzt, Entscheidung Axel): Spielleiter wirbt mit nicht störender Verbindungsart
+      (`AdvertisingOptions … setConnectionType(ConnectionType.NON_DISRUPTIVE)`, ebenso beim Beitritt), dann bleibt das Spiel
+      stabil, die APK geht aber ggf. langsamer über Bluetooth (geschätzt 1–2 Minuten statt Sekunden). Wirkt für neue
+      Spieler-Builds sofort, für alte nur über die Seite des Spielleiters.
+    - Update auf Android 17: Der Installer-Dialog scheiterte zuerst (Freigabe „Unbekannte Apps installieren“ fehlte), der
+      Paket-Installer meldet „Self update is blocked by unknown source package“ (wie am 16.11. auf dem Tab S11) – dieser
+      Ausweg funktioniert auf neuen Android-Versionen nicht mehr. Nach App-Neustart klappte der Installer-Dialog.
+      Vorschlag: bei diesem Fehler den Paket-Installer überspringen und gleich wieder den Dialog anbieten.
+    - Spielzählung unverändert (letzte hochgeladene Quiz-Statistik vom 25.10.).
 127. **Diag vom 17.11.2026** (Diagnosen 15.11. Build 52 und 16.11. Build 53; behoben, kommt mit dem nächsten Build):
     - Intensivtest 71 von 72: „Offline und zurück – Samsung S6 – nicht getrennt“. Der S6 (Tab S6, Android 12) war
       sofort offline, der Spielleiter bekam die Trennung von Nearby aber erst 12 s später – im selben Moment wie den
