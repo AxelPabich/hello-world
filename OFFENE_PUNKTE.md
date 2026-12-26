@@ -637,7 +637,10 @@ Kategorien recherchieren.
     Stand Phase 2: noch rund 920 mittel und 575 schwer fehlend).
     Rotation 2026-12-26: 12 von 12 ersetzt (12 älteste Fragen vom 24.–31.10. raus: ESC-Platz, Oscar-Regie, Commonwealth Games, Buchpreis,
     Rad-WM, Ski-Weltcup, Olympia-Springen, Handball-Meister, Brasilien-Stichwahl u. a.; Sportlerwahl 2026, Avengers-Start, Steinmeier-Weihnachtsrede,
-    jüngster Exoplanet rein), Sportanteil ca. 26 % → ca. 20 % (Schätzung), Stufen 16/52/41/11 (leicht/mittel/schwer/ingomania).
+    jüngster Exoplanet rein), Sportanteil ca. 26 % → ca. 23 % (Schätzung), Stufen 16/52/41/11 (leicht/mittel/schwer/ingomania).
+    Auffüllen 2026-12-26: 40 von 40 (Technik 3, Geschichte 4, Erdkunde 4, Film 3, Sehenswürdigkeiten 3, Küche 4, Einzelhandel 3,
+    Büroalltag 3, Besserwisser 4, Jahre 3, Bienchen 3, Bauernfänger 3; ca. 29 mittel, 11 schwer; rund die Hälfte der Antworten per Websuche geprüft, der
+    Rest Basiswissen (Hauptstädte, Film- und Medienfakten u. a.); `gueltigBis` null; Stand Phase 2: noch rund 880 mittel und 560 schwer fehlend).
     **Ab 17.11.2026 (Anweisung Axel):** Die Samstags-Rotation schreibt zusätzlich 40 neue mittlere/schwere Fragen für die
     festen Kategorien (Phase 2 auffüllen, nichts löschen); die Sonntags-Fortsetzung ergänzt, was fehlt. Fortschritt je
     Woche als Zeile „Auffüllen <Datum>: X von 40 (Kategorien …)“ hier unten.
