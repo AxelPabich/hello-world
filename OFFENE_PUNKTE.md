@@ -762,7 +762,8 @@ Kategorien recherchieren.
     solange offen). Stand: Konto/Branches liegen bei Axel (GitHub-Rechte); der Signaturschlüssel
     (`app/buzzer-debug.keystore`, Passwort `buzzer`) liegt öffentlich im Repository – Fälschungen mit gleicher
     Signatur sind möglich. Maßnahmen, bitte abhaken:
-    - [ ] GitHub-Konto: Zwei-Faktor-Anmeldung (Passkey/Authenticator), keine Tokens in öffentlichen Dateien.
+    - [x] GitHub-Konto: Zwei-Faktor-Anmeldung (Passkey/Authenticator), keine Tokens in öffentlichen Dateien.
+      (Axel, 27.12.2026: umgesetzt.)
     - [ ] Branch-Schutz für `master` und den Arbeits-Branch (keine Force-Pushes, kein Löschen).
     - [ ] Eigener geheimer Signaturschlüssel als GitHub-Secret (Mitspieler müssen einmal neu installieren),
       danach App nimmt nur noch Updates mit diesem Schlüssel an – Vorbereitung durch Claude auf Zuruf.
