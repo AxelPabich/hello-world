@@ -195,22 +195,6 @@ class NearbyLink(context: Context, private val listener: Listener) {
         client.sendPayload(endpointId, Payload.fromBytes(MessageCodec.encode(message)))
     }
 
-    /**
-     * Schickt eine Datei. [announce] erhält vorher die Payload-ID, damit der Empfänger die Datei
-     * zuordnen kann (Nachricht vor der Datei senden).
-     */
-    fun sendFile(endpointId: String, file: File, announce: (Long) -> Unit) {
-        val payload = Payload.fromFile(file)
-        outgoingFiles += payload.id
-        fileEndpoints[payload.id] = endpointId
-        announce(payload.id)
-        client.sendPayload(endpointId, payload).addOnFailureListener {
-            outgoingFiles.remove(payload.id)
-            fileEndpoints.remove(payload.id)
-            listener.onFileSent(endpointId, payload.id, false)
-        }
-    }
-
     fun disconnect(endpointId: String) = client.disconnectFromEndpoint(endpointId)
 
     fun stopAll() {

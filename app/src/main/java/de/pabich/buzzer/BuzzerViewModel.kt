@@ -41,7 +41,7 @@ import java.util.Date
 import java.util.Locale
 import kotlin.math.abs
 
-enum class Screen { START, DISCOVER, MASTER, PLAYER, TAKEOVER, UPDATE, SETTINGS, HELP, ABOUT }
+enum class Screen { START, DISCOVER, MASTER, PLAYER, TAKEOVER, SETTINGS, HELP, ABOUT }
 
 /** Gefundene Gruppe; [peer] enthält Name und Version des Spielleiters. */
 data class Group(val endpointId: String, val peer: PeerInfo) {
@@ -256,14 +256,6 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
         private set
     var downloadProgress by mutableStateOf<Float?>(null)
         private set
-
-    /** Spieler: Verbindung nur zum Aktualisieren (Screen UPDATE). */
-    var updatePeerName by mutableStateOf<String?>(null)
-        private set
-    private var updatePeer: PeerInfo? = null
-
-    /** Master: Verbindungen nur zum Aktualisieren. */
-    private val updateEndpoints = mutableMapOf<String, PeerInfo>()
 
     /** Angekündigte Dateien: Payload-ID → (Absender, Build). */
     private val expectedApks = mutableMapOf<Long, Pair<String, Int>>()
@@ -663,19 +655,8 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
         joinCode = null
         connectingTo = group.endpointId
         masterPeer = group.peer
-        updatePeer = null
         Diagnostics.log("Beitritt angefragt bei ${group.endpointId} (Build ${group.peer.build ?: "alt"})")
         link.requestConnection(PeerInfo.format(myName.trim(), AppUpdate.ownBuild), group.endpointId)
-    }
-
-    /** Nur zum Aktualisieren verbinden: wer die ältere Version hat, bekommt die neuere. */
-    fun joinForUpdate(group: Group) {
-        joinCode = null
-        connectingTo = group.endpointId
-        masterPeer = group.peer
-        updatePeer = group.peer
-        Diagnostics.log("Verbindung zum Aktualisieren bei ${group.endpointId} (Build ${group.peer.build})")
-        link.requestConnection(PeerInfo.format(myName.trim(), AppUpdate.ownBuild, updateOnly = true), group.endpointId)
     }
 
     /** Reguläres Beenden; auf Wunsch werden danach alle Diagnosedaten gelöscht. */
@@ -718,9 +699,6 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
         confirmAfterUpload.clear()
         joinCode = null
         masterPeer = null
-        updatePeer = null
-        updatePeerName = null
-        updateEndpoints.clear()
         peerBuilds.clear()
         expectedApks.clear()
         receivedFiles.clear()
@@ -757,12 +735,7 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
         joinRequests.remove(request)
         val peer = request.peer
         when {
-            // Nur zum Aktualisieren: geht jederzeit, spielt aber nicht mit.
-            peer.updateOnly || (!peer.compatible && !peer.legacy) -> {
-                updateEndpoints[request.endpointId] = peer
-                link.accept(request.endpointId)
-            }
-            peer.legacy -> link.reject(request.endpointId)
+            peer.updateOnly || !peer.compatible || peer.legacy -> link.reject(request.endpointId)
             master?.canAcceptJoin() == true -> link.accept(request.endpointId)
             else -> link.reject(request.endpointId)
         }
@@ -1182,45 +1155,6 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
         store.setDesign(id)
     }
 
-    // ------------------------------------------------------------------ Versionen und Updates
-
-    /** Master: Spieler mit älterem Build (kompatibel) – „Alle auf Build N bringen“. */
-    val outdatedPlayers: List<String>
-        get() = masterSnapshot?.players.orEmpty().filter { it.connected && it.id != LOCAL_PLAYER_ID }
-            .filter { (peerBuilds[it.id] ?: Int.MAX_VALUE) < AppUpdate.ownBuild }.map { it.id }
-
-    /** Master: ein Spieler hat eine neuere Version (Endpunkt, Name, Build). */
-    val newerPlayer: Triple<String, String, Int>?
-        get() = masterSnapshot?.players.orEmpty().filter { it.connected }
-            .mapNotNull { p -> peerBuilds[p.id]?.takeIf { it > AppUpdate.ownBuild }?.let { Triple(p.id, p.name, it) } }
-            .maxByOrNull { it.third }
-
-    /** Master: eigene Version an alle Spieler mit älterem Build schicken. */
-    fun pushUpdateToAll() {
-        val targets = outdatedPlayers
-        if (targets.isEmpty()) return
-        Diagnostics.log("Update: Build ${AppUpdate.ownBuild} an ${targets.size} Spieler")
-        targets.forEach { sendOwnApk(it, masterSnapshot?.players?.firstOrNull { p -> p.id == it }?.name ?: it) }
-    }
-
-    /** Master: die neuere Version eines Spielers holen. */
-    fun fetchUpdateFrom(endpointId: String) {
-        Diagnostics.log("Update: neuere Version von $endpointId angefordert")
-        link.send(endpointId, Message.ApkRequest)
-    }
-
-    private fun sendOwnApk(endpointId: String, name: String) {
-        val apk = AppUpdate.ownApk(getApplication())
-        runCatching {
-            link.sendFile(endpointId, apk) { id -> link.send(endpointId, Message.ApkInfo(id, AppUpdate.ownBuild, apk.length())) }
-        }.onSuccess {
-            transfer = Transfer(name, incoming = false, build = AppUpdate.ownBuild, progress = 0f)
-        }.onFailure {
-            Diagnostics.log("Update: Senden nicht möglich: ${it.message}")
-            status = "Die App-Version konnte nicht gesendet werden."
-        }
-    }
-
     // ------------------------------------------------------------------ WLAN für Update (Punkt 116)
 
     enum class NetAction { CHECK, DOWNLOAD }
@@ -1570,6 +1504,18 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
             }
             return
         }
+        // Keine App-Übertragung, solange ein Spiel eröffnet ist (Diag 24.12.2026: die 11-MB-APK trennte alle anderen Spieler).
+        if (peer.updateOnly || (!peer.compatible && !peer.legacy)) {
+            link.reject(endpointId)
+            val theirs = peer.build ?: 0
+            Diagnostics.log("${peer.name} (Build $theirs) abgewiesen – keine App-Übertragung während eines Spiels")
+            status = if (theirs > AppUpdate.ownBuild) {
+                "${peer.name} hat Build $theirs. Neue Version bitte unter „Über & Diagnose“ von der Release-Seite laden."
+            } else {
+                "${peer.name} hat Build $theirs und muss unter „Über & Diagnose → Nach neuer Version suchen“ aktualisieren."
+            }
+            return
+        }
         // Während einer laufenden Runde wartet die Anfrage; angezeigt wird sie erst in der nächsten Pause.
         joinRequests += JoinRequest(endpointId, peer, authCode)
         if (!masterIdle) Diagnostics.log("Beitrittsanfrage wartet bis zur nächsten Pause")
@@ -1579,13 +1525,6 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
         Diagnostics.log("Verbunden mit $endpointId")
         val engine = master
         if (engine != null) {
-            val update = updateEndpoints[endpointId]
-            if (update != null) {
-                // Nur zum Aktualisieren: wer neuer ist, schickt seine Version.
-                val theirs = update.build ?: 0
-                if (theirs < AppUpdate.ownBuild) sendOwnApk(endpointId, update.name) else if (theirs > AppUpdate.ownBuild) fetchUpdateFrom(endpointId)
-                return
-            }
             val peer = PeerInfo.parse(name)
             peerBuilds[endpointId] = peer.build
             // Hängt noch eine alte Verbindung desselben Spielers, wird sie ersetzt (Punkte bleiben).
@@ -1611,13 +1550,6 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
         link.stopDiscovery()
         // Mit GitHub-Zugang: anbieten, Diagnosen eines Spielleiters ohne Zugang hochzuladen.
         if (diagnoseUpload.hasToken) link.send(endpointId, Message.DiagnoseCourier)
-        val forUpdate = updatePeer
-        if (forUpdate != null) {
-            updatePeerName = forUpdate.name
-            screen = Screen.UPDATE
-            // Der Spielleiter entscheidet: Er schickt seine neuere Version oder fordert unsere an.
-            return
-        }
         takeover?.let { t ->
             Diagnostics.log("Übernahme: verbunden mit ${t.taker ?: masterPeer?.name}")
             status = "${t.taker ?: masterPeer?.name ?: "Ein Mitspieler"} leitet jetzt das Spiel."
@@ -1684,16 +1616,6 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
         }
         joinRequests.removeAll { it.endpointId == endpointId }
         val engine = master
-        if (engine != null && updateEndpoints.remove(endpointId) != null) {
-            Diagnostics.log("Update-Verbindung beendet: $endpointId")
-            return
-        }
-        if (master == null && screen == Screen.UPDATE && endpointId == masterEndpoint) {
-            Diagnostics.log("Update-Verbindung beendet")
-            masterEndpoint = null
-            if (transfer?.done != true && receivedUpdate == null) status = "Die Verbindung wurde getrennt."
-            return
-        }
         if (engine != null) {
             peerBuilds.remove(endpointId)
             Diagnostics.log("Getrennt von $endpointId")
@@ -1735,9 +1657,8 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
         // Versionsabgleich läuft neben dem Spiel, unabhängig von Master/Spieler.
         when (message) {
             Message.ApkRequest -> {
-                val name = masterSnapshot?.players?.firstOrNull { it.id == endpointId }?.name ?: updateEndpoints[endpointId]?.name ?: masterPeer?.name ?: "Mitspieler"
-                Diagnostics.log("Update: $name bittet um Build ${AppUpdate.ownBuild}")
-                sendOwnApk(endpointId, name)
+                // Ältere Builds fragen noch danach; im Spiel wird die App nicht übertragen.
+                Diagnostics.log("Update: Anfrage von $endpointId nach Build ${AppUpdate.ownBuild} ignoriert – keine App-Übertragung während eines Spiels")
                 return
             }
             is Message.DiagnoseChunk -> {
@@ -3383,8 +3304,7 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
     }
 
     private fun senderName(endpointId: String): String =
-        masterSnapshot?.players?.firstOrNull { it.id == endpointId }?.name ?: updateEndpoints[endpointId]?.name
-            ?: masterPeer?.name ?: "Mitspieler"
+        masterSnapshot?.players?.firstOrNull { it.id == endpointId }?.name ?: masterPeer?.name ?: "Mitspieler"
 
     override fun onTransferProgress(endpointId: String, payloadId: Long, bytes: Long, total: Long, incoming: Boolean) {
         val t = transfer ?: return
@@ -3411,14 +3331,11 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
             return
         }
         offerUpdate(apk, senderName(from))
-        // Reine Update-Verbindung danach trennen.
-        if (master != null && updateEndpoints.containsKey(from)) link.disconnect(from)
     }
 
     override fun onFileSent(endpointId: String, payloadId: Long, ok: Boolean) {
         Diagnostics.log("Update: Senden an $endpointId ${if (ok) "fertig" else "abgebrochen"}")
         transfer = transfer?.copy(progress = if (ok) 1f else transfer?.progress ?: 0f, done = ok, failed = !ok)
-        if (ok && master != null && updateEndpoints.containsKey(endpointId)) link.disconnect(endpointId)
     }
 
     override fun onCleared() {

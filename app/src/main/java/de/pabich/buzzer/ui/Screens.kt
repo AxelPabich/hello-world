@@ -503,44 +503,9 @@ private fun GroupCard(vm: BuzzerViewModel, group: Group) {
             else -> null
         }
         if (info != null) Text(info, color = theme.muted, fontSize = 14.sp)
-        if (!peer.legacy && theirs != null && theirs != own && vm.connectingTo == null) {
-            val label = if (theirs > own) "Build $theirs vom Spielleiter holen" else "Meine Version (Build $own) an den Spielleiter geben"
-            TextButton(onClick = { vm.joinForUpdate(group) }) { Text(label, color = theme.accent2, fontWeight = FontWeight.Bold) }
-        }
-        if (!peer.compatible && !peer.legacy && (theirs ?: 0) > own) {
-            TextButton(onClick = { vm.navigate(Screen.ABOUT) }) { Text("Neueste Version von der Release-Seite laden", color = theme.accent2) }
-        }
-    }
-}
-
-/** Nur zum Aktualisieren verbunden: Fortschritt und Installation. */
-@Composable
-fun UpdateScreen(vm: BuzzerViewModel) {
-    val theme = LocalBuzzerTheme.current
-    BackHandler { vm.leave() }
-    ThemedScreen {
-        BackHeader("Aktualisieren") { vm.leave() }
-        ScrollPage {
-            val t = vm.transfer
-            Text("Verbunden mit ${vm.updatePeerName ?: "dem Spielleiter"} – nur zum Aktualisieren.", color = theme.text, fontSize = 16.sp)
-            Spacer(Modifier.height(16.dp))
-            when {
-                t == null -> Text("Warte auf die Übertragung …", color = theme.muted, fontSize = 15.sp)
-                t.failed -> Text("Die Übertragung ist abgebrochen.", color = Color(0xFFFF9A9A), fontSize = 15.sp)
-                else -> TimeBar(
-                    t.progress,
-                    (if (t.incoming) "Empfange Build ${t.build}" else "Sende Build ${t.build}") + " – ${(t.progress * 100).toInt()} %" + if (t.done) " · fertig" else "",
-                    theme.accent2,
-                    Modifier.fillMaxWidth(),
-                )
-            }
-            if (t?.done == true && !t.incoming) {
-                Spacer(Modifier.height(12.dp))
-                Text("Fertig – der Spielleiter installiert jetzt die neue Version. Danach kannst du wieder beitreten.", color = theme.text, fontSize = 15.sp)
-            }
-            Spacer(Modifier.height(16.dp))
-            StatusText(vm)
-            GhostButton("Zurück zum Start", { vm.leave() }, Modifier.fillMaxWidth())
+        // Die App kommt nur noch von der Release-Seite, nicht mehr vom Spielleiter (Diag 24.12.2026).
+        if (!peer.legacy && (theirs ?: 0) > own) {
+            TextButton(onClick = { vm.navigate(Screen.ABOUT) }) { Text("Neueste Version von der Release-Seite laden", color = theme.accent2, fontWeight = FontWeight.Bold) }
         }
     }
 }
@@ -873,19 +838,6 @@ fun MasterScreen(vm: BuzzerViewModel) {
                                     onClick = { showMenu = false; vm.stopQuiz() },
                                 )
                             }
-                            val outdated = vm.outdatedPlayers
-                            if (outdated.isNotEmpty()) {
-                                DropdownMenuItem(
-                                    text = { Text("Alle auf Build ${AppUpdate.ownBuild} bringen (${outdated.size})") },
-                                    onClick = { showMenu = false; vm.pushUpdateToAll() },
-                                )
-                            }
-                            vm.newerPlayer?.let { (id, name, build) ->
-                                DropdownMenuItem(
-                                    text = { Text("Build $build von $name holen") },
-                                    onClick = { showMenu = false; vm.fetchUpdateFrom(id) },
-                                )
-                            }
                             DropdownMenuItem(
                                 text = { Text("Diagnose senden") },
                                 onClick = { showMenu = false; showDiagnostics = true },
@@ -1069,29 +1021,10 @@ fun MasterScreen(vm: BuzzerViewModel) {
                 text = {
                     Text(
                         "${request.name} hat eine alte Version (Build 11 oder älter) und kann nicht mitspielen. " +
-                            "Bitte die App über „App weitergeben“ (QR-Code oder Bluetooth) aktualisieren – danach geht es automatisch.",
+                            "Bitte die App über „App weitergeben“ (QR-Code) oder die Release-Seite aktualisieren – danach geht es automatisch.",
                     )
                 },
                 confirmButton = { TextButton(onClick = { vm.rejectJoin(request); showShare = true }) { Text("App weitergeben") } },
-                dismissButton = { TextButton(onClick = { vm.rejectJoin(request) }) { Text("Ablehnen") } },
-            )
-            peer.updateOnly || !peer.compatible -> AlertDialog(
-                onDismissRequest = {},
-                title = { Text("App aktualisieren") },
-                text = {
-                    val theirs = peer.build ?: 0
-                    Column {
-                        Text(
-                            if (theirs > own) {
-                                "${request.name} hat eine neuere Version (Build $theirs, du: Build $own). Verbinden, um sie zu übernehmen?"
-                            } else {
-                                "${request.name} möchte deine Version (Build $own) übernehmen (hat Build $theirs). Nur zum Aktualisieren, nicht zum Mitspielen."
-                            },
-                        )
-                        AuthCodeBox(request.authCode, request.name)
-                    }
-                },
-                confirmButton = { TextButton(onClick = { vm.acceptJoin(request) }) { Text("Verbinden") } },
                 dismissButton = { TextButton(onClick = { vm.rejectJoin(request) }) { Text("Ablehnen") } },
             )
             else -> AlertDialog(
@@ -1125,7 +1058,7 @@ fun MasterScreen(vm: BuzzerViewModel) {
             onDismiss = { showCorrection = false },
         )
     }
-    if (showShare) ShareDialog { showShare = false }
+    if (showShare) ShareDialog(gameOpen = true) { showShare = false }
     if (showDiagnostics) DiagnosticsDialog(vm) { showDiagnostics = false }
     if (showSaved) SavedReportsDialog(vm) { showSaved = false }
     if (showSettings) SettingsDialog(vm, snapshot) { showSettings = false }

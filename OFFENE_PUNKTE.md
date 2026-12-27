@@ -440,7 +440,14 @@ Kategorien recherchieren.
       still, alle wurden getrennt, zweimal übernahm ein Spieler kurz die Leitung und gab sie zurück. Danach (ab 18:47) lief
       das Quiz mit 20 Fragen ohne Störung. Vermutete Ursache: Für die 11-MB-APK schaltet Nearby die Verbindung auf WLAN um
       (Standard-Verbindungsart) und unterbricht dabei die übrigen Verbindungen des Spielleiters.
-    - Vorschlag (noch nicht umgesetzt, Entscheidung Axel): Spielleiter wirbt mit nicht störender Verbindungsart
+    - **Entscheidung Axel (27.12.2026): keine App-Übertragung vom Spielleiter, sobald ein Spiel eröffnet ist** (umgesetzt,
+      kommt mit dem nächsten Build; Spezifikation Abschnitte 22 und 26). Verbindungen „nur zum Aktualisieren“ und
+      Spieler mit nicht passender Version lehnt der Spielleiter sofort ab (Hinweis: über die Release-Seite
+      aktualisieren), `APK_REQUEST` älterer Builds wird ignoriert, die Menüpunkte „Alle auf Build N bringen“ /
+      „Build N von … holen“ und die Knöpfe auf der Suchseite sind weg, „App weitergeben“ beim Spielleiter zeigt nur
+      den QR-Code. Bluetooth/„Teilen …“ bleiben auf dem Startbildschirm.
+      - [ ] Test: Spieler mit älterem Build verbindet sich „zum Aktualisieren“ → wird abgewiesen, die anderen bleiben verbunden.
+    - Der folgende Vorschlag ist damit überholt: Spielleiter wirbt mit nicht störender Verbindungsart
       (`AdvertisingOptions … setConnectionType(ConnectionType.NON_DISRUPTIVE)`, ebenso beim Beitritt), dann bleibt das Spiel
       stabil, die APK geht aber ggf. langsamer über Bluetooth (geschätzt 1–2 Minuten statt Sekunden). Wirkt für neue
       Spieler-Builds sofort, für alte nur über die Seite des Spielleiters.

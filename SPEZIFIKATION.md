@@ -340,6 +340,7 @@ der Freigabe; die Verzögerung würfelt die App erst beim Start.
     auf dem Gerät nicht, erscheint die normale Teilen-Auswahl.
   - **Teilen …:** Teilen-Auswahl (Quick Share, Messenger usw.).
   - **QR-Code** mit dem festen Download-Link der neuesten Version.
+- Im Master-Menü (Spiel eröffnet) nur der QR-Code – keine Dateiübertragung vom Spielleiter (siehe Abschnitt 26).
 - Der Empfänger öffnet die Datei, erlaubt einmal „Installation aus unbekannten Quellen“
   und installiert. Weil alle Builds mit demselben Schlüssel signiert sind, lassen sich
   weitergegebene Versionen später als Update installieren.
@@ -441,14 +442,17 @@ Trommelwirbel; der Master kann ein neues Quiz einrichten.
   Protokoll-Version spricht. Beide stehen im Gerätenamen bei Suche und Beitritt:
   `Name [Build/Protokoll]`, nur zum Aktualisieren `Name [Build/Protokoll/u]`. Dieses Format
   bleibt in allen künftigen Versionen gleich. Builds bis 11 senden keine Angabe.
-- Die Gruppensuche zeigt, ob die Version passt. Bei Abweichung: „Build N vom Spielleiter holen“
-  bzw. „Meine Version an den Spielleiter geben“ – eine Verbindung nur zum Aktualisieren
-  (der Master bestätigt sie). Dabei schickt der Neuere seine APK über die Nearby-Verbindung
-  (ohne Internet), danach wird getrennt.
-- Der Master sieht abweichende Builds in der Spielerliste und im Menü ⋮: „Alle auf Build N
-  bringen“ (an ältere Spieler senden) bzw. „Build N von *Name* holen“.
-- Alternativ lädt „Über & Diagnose → Nach neuer Version suchen“ die neueste Version von der
-  Release-Seite des Repositorys.
+- Die Gruppensuche zeigt, ob die Version passt. Hat der Spielleiter eine neuere Version, bietet sie
+  „Neueste Version von der Release-Seite laden“ an (öffnet „Über & Diagnose“).
+- **Keine App-Übertragung bei eröffnetem Spiel** (Anweisung vom 27.12.2026, nach der Diagnose vom
+  24.12.: jede Übertragung der 11-MB-APK über Nearby trennte alle anderen Spieler). Die App kommt
+  nur noch über „Über & Diagnose → Nach neuer Version suchen“ von der Release-Seite des
+  Repositorys. Der Spielleiter lehnt Verbindungen „nur zum Aktualisieren“ (`/u`, ältere Builds) und
+  Spieler mit nicht passender Version sofort ab und zeigt, dass der Spieler selbst über die
+  Release-Seite aktualisieren muss; Anfragen älterer Builds nach der APK (`APK_REQUEST`) werden
+  ignoriert. Es gibt keine Menüpunkte mehr, um Spieler auf den eigenen Build zu bringen oder den
+  Build eines Spielers zu holen. „App weitergeben“ im Spielleiter-Menü zeigt nur noch den QR-Code
+  mit dem Download-Link; Bluetooth und „Teilen …“ gibt es nur auf dem Startbildschirm.
 - Vor der Installation prüft die App die Datei: Paketname, gleiche Signatur, höhere Build-
   Nummer. Android fragt einmal nach „Unbekannte Apps installieren“; Name, Profile und
   Statistik bleiben erhalten. Wer noch Build 11 oder älter hat, aktualisiert einmalig über

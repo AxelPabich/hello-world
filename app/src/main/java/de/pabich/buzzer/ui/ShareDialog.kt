@@ -35,10 +35,10 @@ import de.pabich.buzzer.ShareApp
 
 /**
  * App weitergeben: per Bluetooth (oder Teilen-Auswahl) als Installationsdatei oder über einen
- * QR-Code mit dem Download-Link.
+ * QR-Code mit dem Download-Link. Bei eröffnetem Spiel ([gameOpen]) nur der QR-Code.
  */
 @Composable
-fun ShareDialog(onDismiss: () -> Unit) {
+fun ShareDialog(gameOpen: Boolean = false, onDismiss: () -> Unit) {
     val theme = LocalBuzzerTheme.current
     val context = LocalContext.current
     var error by remember { mutableStateOf<String?>(null) }
@@ -51,26 +51,35 @@ fun ShareDialog(onDismiss: () -> Unit) {
                 Modifier.verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(10.dp),
             ) {
-                Text("So bekommen Mitspieler die App ohne Suche:", color = theme.text, fontSize = 15.sp)
-                PrimaryButton(
-                    "Per Bluetooth senden",
-                    { ShareApp.send(context, viaBluetooth = true) { error = it } },
-                    Modifier.fillMaxWidth(),
-                    height = 52.dp,
-                )
-                GhostButton(
-                    "Teilen … (Quick Share, Messenger)",
-                    { ShareApp.send(context, viaBluetooth = false) { error = it } },
-                    Modifier.fillMaxWidth(),
-                )
-                error?.let { Text(it, color = Color(0xFFFF9A9A), fontSize = 14.sp) }
-                Text(
-                    "Der Empfänger öffnet die Datei, erlaubt einmal „Installation aus unbekannten Quellen“ und tippt auf Installieren. " +
-                        "Über Bluetooth dauert die Übertragung je nach Handy bis zu ein bis zwei Minuten.",
-                    color = theme.muted,
-                    fontSize = 13.sp,
-                )
-                Kicker("Oder QR-Code scannen", Modifier.padding(top = 8.dp))
+                if (gameOpen) {
+                    // Eine Dateiübertragung vom Spielleiter trennt die Mitspieler (Diag 24.12.2026).
+                    Text(
+                        "Während ein Spiel eröffnet ist, gibt es die App nur über den Download-Link – eine Übertragung von diesem Gerät würde die Verbindung zu den Mitspielern stören.",
+                        color = theme.text,
+                        fontSize = 15.sp,
+                    )
+                } else {
+                    Text("So bekommen Mitspieler die App ohne Suche:", color = theme.text, fontSize = 15.sp)
+                    PrimaryButton(
+                        "Per Bluetooth senden",
+                        { ShareApp.send(context, viaBluetooth = true) { error = it } },
+                        Modifier.fillMaxWidth(),
+                        height = 52.dp,
+                    )
+                    GhostButton(
+                        "Teilen … (Quick Share, Messenger)",
+                        { ShareApp.send(context, viaBluetooth = false) { error = it } },
+                        Modifier.fillMaxWidth(),
+                    )
+                    error?.let { Text(it, color = Color(0xFFFF9A9A), fontSize = 14.sp) }
+                    Text(
+                        "Der Empfänger öffnet die Datei, erlaubt einmal „Installation aus unbekannten Quellen“ und tippt auf Installieren. " +
+                            "Über Bluetooth dauert die Übertragung je nach Handy bis zu ein bis zwei Minuten.",
+                        color = theme.muted,
+                        fontSize = 13.sp,
+                    )
+                }
+                Kicker(if (gameOpen) "QR-Code scannen" else "Oder QR-Code scannen", Modifier.padding(top = 8.dp))
                 QrCode(ShareApp.DOWNLOAD_URL, Modifier.size(200.dp).align(Alignment.CenterHorizontally))
                 Text("Der Link lädt immer die neueste Version.", color = theme.muted, fontSize = 13.sp)
                 Spacer(Modifier.height(2.dp))

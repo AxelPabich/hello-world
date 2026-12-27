@@ -39,7 +39,6 @@ import de.pabich.buzzer.ui.PlayerScreen
 import de.pabich.buzzer.ui.StartScreen
 import de.pabich.buzzer.ui.TransferBanner
 import de.pabich.buzzer.ui.UpdateDialog
-import de.pabich.buzzer.ui.UpdateScreen
 
 class MainActivity : ComponentActivity() {
     private val viewModel: BuzzerViewModel by viewModels()
@@ -108,13 +107,12 @@ private fun App(vm: BuzzerViewModel) {
             Screen.MASTER -> MasterScreen(vm)
             Screen.PLAYER -> PlayerScreen(vm)
             Screen.TAKEOVER -> de.pabich.buzzer.ui.TakeoverScreen(vm)
-            Screen.UPDATE -> UpdateScreen(vm)
             Screen.SETTINGS -> AppSettingsScreen(vm)
             Screen.HELP -> HelpScreen(vm)
             Screen.ABOUT -> AboutScreen(vm)
         }
         // Übertragung einer App-Version läuft neben dem Spiel – unten eingeblendet.
-        if (vm.screen != Screen.UPDATE) TransferBanner(vm, Modifier.align(androidx.compose.ui.Alignment.BottomCenter))
+        TransferBanner(vm, Modifier.align(androidx.compose.ui.Alignment.BottomCenter))
         // Spielstart-Animation (Rennszene) auf allen Geräten, Splash-Screen beim App-Start.
         vm.intro?.let { de.pabich.buzzer.ui.RaceIntro(it, vm.introSeq, onDone = vm::introDone) }
         vm.splash?.let { de.pabich.buzzer.ui.SplashScreen(it, onDone = { skipped -> vm.splashDone(skipped) }) }
