@@ -719,6 +719,10 @@ Trommelwirbel; der Master kann ein neues Quiz einrichten.
   ungültige Dateien räumt die App beim Start weg.
 - „Über & Diagnose“ zeigt zusätzlich „Direkter Download im Browser (buzzer.apk)“ und den Link zum
   Kopieren – Installation dann ohne die App über „Eigene Dateien“.
+- Echtheitsprüfung (Wunsch vom 27.12.2026): „Über & Diagnose“ zeigt unter der Version die SHA-256-Prüfsumme
+  der installierten APK in Achterblöcken (markierbar). Der Build schreibt dieselbe Prüfsumme in gleicher
+  Schreibweise auf die Release-Seiten (`buzzer-latest`, `build-<Nr>`, Major Release). Stimmen beide nicht
+  überein, stammt die installierte App nicht aus diesem Projekt.
 
 ## 51. Spielregeln, Avatar, Klänge
 

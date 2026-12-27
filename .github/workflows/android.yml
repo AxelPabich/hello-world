@@ -80,6 +80,14 @@ jobs:
       - name: APK mit Build-Nummer benennen
         run: cp app/build/outputs/apk/debug/app-debug.apk "buzzer-build-${BUILD_NUMBER}.apk"
 
+      # Dieselbe Schreibweise (Achterblöcke) zeigt die App unter „Über & Diagnose“.
+      - name: SHA-256 der APK berechnen
+        run: |
+          SHA=$(sha256sum "buzzer-build-${BUILD_NUMBER}.apk" | cut -d' ' -f1)
+          echo "APK_SHA256=${SHA}" >> "$GITHUB_ENV"
+          echo "APK_SHA256_BLOCKS=$(echo "$SHA" | fold -w8 | paste -sd' ')" >> "$GITHUB_ENV"
+          echo "SHA-256: ${SHA}"
+
       - name: APK als Artefakt speichern
         uses: actions/upload-artifact@v4
         with:
@@ -103,7 +111,7 @@ jobs:
             --prerelease \
             --target "$SRC_SHA" \
             --title "Buzzer – Build ${BUILD_NUMBER}" \
-            --notes "Build ${BUILD_NUMBER} (Version ${VERSION_NAME}), automatisch gebaut aus ${SOURCE}. Debug-APK zum Testen.$( [ -s aenderungen-build.md ] && printf '\n\n**Was ist neu:**\n%s' "$(cat aenderungen-build.md)" )"
+            --notes "Build ${BUILD_NUMBER} (Version ${VERSION_NAME}), automatisch gebaut aus ${SOURCE}. Debug-APK zum Testen.$( [ -s aenderungen-build.md ] && printf '\n\n**Was ist neu:**\n%s' "$(cat aenderungen-build.md)" )$(printf '\n\n**SHA-256 der APK** (muss mit „Über & Diagnose“ in der App übereinstimmen):\n`%s`' "$APK_SHA256_BLOCKS")"
 
       # Jeder Build bekommt eine eigene Seite „build-<Nr>“ mit seiner APK; der Stand im Repository
       # (Tag build-<Nr>) bleibt dauerhaft – daraus lässt sich jederzeit ein Rollback bauen.
@@ -118,6 +126,7 @@ jobs:
           NOTE="Build ${BUILD_NUMBER} (Version ${VERSION_NAME}) aus ${GITHUB_REF_NAME} (${SRC_SHA::7})."
           [ -n "$ROLLBACK_TO" ] && NOTE="Rollback: Quelltext von ${ROLLBACK_TO} (${SRC_SHA::7}) als neuer Build ${BUILD_NUMBER} (Version ${VERSION_NAME})."
           [ -s aenderungen-build.md ] && NOTE="${NOTE}"$'\n\n'"**Was ist neu:**"$'\n'"$(cat aenderungen-build.md)"
+          NOTE="${NOTE}"$'\n\n'"**SHA-256 der APK** (muss mit „Über & Diagnose“ in der App übereinstimmen):"$'\n'"\`${APK_SHA256_BLOCKS}\`"
           gh release create "build-${BUILD_NUMBER}" "buzzer-build-${BUILD_NUMBER}.apk" \
             --prerelease \
             --target "$SRC_SHA" \
@@ -137,6 +146,8 @@ jobs:
           VERSION_NAME="${MAJOR}.${BUILD_NUMBER}"
           NOTES_FILE="docs/release/${MAJOR}.md"
           [ -f "$NOTES_FILE" ] || { echo "Buzzer ${VERSION_NAME}" > release-notes.md; NOTES_FILE=release-notes.md; }
+          { cat "$NOTES_FILE"; printf '\n\n**SHA-256 der APK** (muss mit „Über & Diagnose“ in der App übereinstimmen):\n`%s`\n' "$APK_SHA256_BLOCKS"; } > release-notes-sha.md
+          NOTES_FILE=release-notes-sha.md
           gh release create "v${VERSION_NAME}" "buzzer-build-${BUILD_NUMBER}.apk" \
             --target "$SRC_SHA" \
             --latest \

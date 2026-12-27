@@ -39,6 +39,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -73,9 +74,13 @@ import de.pabich.buzzer.core.MasterEngine.Phase
 import de.pabich.buzzer.core.PlayerEngine
 import de.pabich.buzzer.core.StartMode
 import de.pabich.buzzer.core.withAvatar
+import java.io.File
+import java.security.MessageDigest
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 @Composable
 internal fun StatusText(vm: BuzzerViewModel) {
@@ -315,6 +320,7 @@ fun AboutScreen(vm: BuzzerViewModel) {
         ScrollPage {
             SectionTitle("Version")
             Text("Buzzer ${BuildConfig.VERSION_NAME} (Build ${BuildConfig.VERSION_CODE}, Protokoll $PROTOCOL_VERSION)", color = theme.text, fontSize = 16.sp)
+            ApkChecksum()
             UpdateSection(vm)
             SectionTitle("Fragen-Datenbank")
             Text("${vm.quizStore.questions.size} Fragen in ${vm.quizStore.packs.size} Paketen" + if (vm.quizDataVersion > 0) " (aktualisiert)" else "", color = theme.text, fontSize = 15.sp)
@@ -354,6 +360,41 @@ fun AboutScreen(vm: BuzzerViewModel) {
     }
     if (showDiagnostics) DiagnosticsDialog(vm) { showDiagnostics = false }
     if (showSaved) SavedReportsDialog(vm) { showSaved = false }
+}
+
+/** SHA-256 der installierten APK, in Achterblöcken wie auf der Release-Seite. */
+@Composable
+private fun ApkChecksum() {
+    val theme = LocalBuzzerTheme.current
+    val context = LocalContext.current
+    val checksum by produceState("wird berechnet …") {
+        value = withContext(Dispatchers.IO) {
+            runCatching { apkSha256(File(context.applicationInfo.sourceDir)).chunked(8).joinToString(" ") }
+                .getOrElse { "nicht lesbar (${it.message})" }
+        }
+    }
+    Text("Prüfsumme der App (SHA-256):", color = theme.muted, fontSize = 13.sp, modifier = Modifier.padding(top = 6.dp))
+    androidx.compose.foundation.text.selection.SelectionContainer {
+        Text(checksum, color = theme.text, fontSize = 13.sp, fontFamily = androidx.compose.ui.text.font.FontFamily.Monospace)
+    }
+    Text(
+        "Muss mit der Prüfsumme auf der Release-Seite von Build ${BuildConfig.VERSION_CODE} übereinstimmen – sonst stammt diese App nicht aus dem Buzzer-Projekt.",
+        color = theme.muted,
+        fontSize = 13.sp,
+    )
+}
+
+private fun apkSha256(file: File): String {
+    val digest = MessageDigest.getInstance("SHA-256")
+    file.inputStream().use { input ->
+        val buffer = ByteArray(64 * 1024)
+        while (true) {
+            val read = input.read(buffer)
+            if (read < 0) break
+            digest.update(buffer, 0, read)
+        }
+    }
+    return digest.digest().joinToString("") { "%02x".format(it) }
 }
 
 /** Einstellungen und Profile als .buzzconf sichern oder einlesen. */

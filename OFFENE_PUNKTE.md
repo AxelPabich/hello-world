@@ -767,7 +767,9 @@ Kategorien recherchieren.
     - [ ] Branch-Schutz für `master` und den Arbeits-Branch (keine Force-Pushes, kein Löschen).
     - [ ] Eigener geheimer Signaturschlüssel als GitHub-Secret (Mitspieler müssen einmal neu installieren),
       danach App nimmt nur noch Updates mit diesem Schlüssel an – Vorbereitung durch Claude auf Zuruf.
-    - [ ] SHA-256 der APK in „Über“ anzeigen und auf der Release-Seite veröffentlichen.
+    - [x] SHA-256 der APK in „Über“ anzeigen und auf der Release-Seite veröffentlichen.
+      (27.12.2026 umgesetzt, kommt mit dem nächsten Build; Spezifikation Abschnitt 50.)
+      - [ ] Test: Prüfsumme in „Über & Diagnose“ = Prüfsumme auf der Release-Seite.
     - [ ] Prüfsummen der Gradle-Abhängigkeiten festschreiben (`dependency-verification`).
 105. **„Frage neu stellen“ mischt die Antworten neu** (Wunsch vom 31.10.2026): Die neue Reihenfolge weicht je Spieler
     (bzw. gemeinsam, wenn das Mischen aus ist) garantiert von der bisherigen ab. Test in `PauseInRoundTest`.
