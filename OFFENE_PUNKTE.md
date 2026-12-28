@@ -456,12 +456,24 @@ Kategorien recherchieren.
       Ausweg funktioniert auf neuen Android-Versionen nicht mehr. Nach App-Neustart klappte der Installer-Dialog.
       Vorschlag: bei diesem Fehler den Paket-Installer überspringen und gleich wieder den Dialog anbieten.
     - Spielzählung unverändert (letzte hochgeladene Quiz-Statistik vom 25.10.).
+    - **Senkrechter Text, Antworten nicht vollständig** (Rückmeldung Axel 28.12.: auf zwei Spieler-Handys (Galaxy A55,
+      Android 17; OPPO CPH2305, Android 16), u. a. bei den Fragen mit Ersatzfrage – laut Spielerberichten
+      Runde 1 Frage 6 um 18:51 und Runde 2 Frage 5 um 19:18). Ursache: In der Kopfzeile wurde das Kästchen „KATEGORIE ·
+      STUFE“ zuerst vermessen, „FRAGE n / m“ bekam nur den Rest. Nachgemessen mit den App-Schriften: auf 360 dp Breite
+      fehlt schon bei normaler Schrift bei „Die 80er, 90er und 00er Jahre“ und „Nepper, Schlepper, Bauernfänger“ der Platz
+      (bei 1,3-facher Systemschrift bei 9 von 13 Kategorien) – „FRAGE n / m“ brach Buchstabe für Buchstabe um, die
+      Kopfzeile wurde hoch und nahm den Antwortfeldern die Höhe. Die Tablets im Intensivtest sind breit genug, daher fiel
+      es dort nie auf. Behoben (kommt mit dem nächsten Build): „FRAGE n / m“ bleibt einzeilig, das Kästchen bekommt nur
+      den Rest, darf zweizeilig werden und wird sonst gekürzt. Welche Fragen genau betroffen waren, steht nur beim
+      Spielleiter (seine Diagnose bzw. hochgeladene Quiz-Statistik, Feld „zuletzt“).
+      - [ ] Test: Quiz mit „Nepper, Schlepper, Bauernfänger“ auf den beiden Handys (Galaxy A55, OPPO) – Kopfzeile einzeilig, alle
+        Antworten sichtbar.
 127. **Diag vom 17.11.2026** (Diagnosen 15.11. Build 52 und 16.11. Build 53; behoben, kommt mit dem nächsten Build):
     - Intensivtest 71 von 72: „Offline und zurück – Samsung S6 – nicht getrennt“. Der S6 (Tab S6, Android 12) war
       sofort offline, der Spielleiter bekam die Trennung von Nearby aber erst 12 s später – im selben Moment wie den
       Neubeitritt (40 ms Abstand). Der Test wartete nur 8 s und fragte alle 250 ms ab, ob der Spieler fehlt. Jetzt
       wartet er bis 20 s und erkennt auch eine ersetzte Verbindung (neue Verbindungs-ID). Kein Fehler der App selbst.
-    - Mone (Android 17, Build 52): Der erste Berechtigungsdialog kam leer zurück (abgebrochen), die App hielt das für
+    - Ein Spieler-Handy (Android 17, Build 52): Der erste Berechtigungsdialog kam leer zurück (abgebrochen), die App hielt das für
       „alles erlaubt“ und startete die Suche → roher Fehler „8029: MISSING_PERMISSION_NEARBY_WIFI_DEVICES“. Jetzt
       wird nach dem Dialog der tatsächliche Berechtigungsstand geprüft; fehlt etwas, kommt der verständliche Hinweis.
     - Update auf dem Tab S11 (Spielleiter): Installer-Dialog schlug einmal fehl, der Paket-Installer meldete „Self

@@ -824,6 +824,10 @@ Trommelwirbel; der Master kann ein neues Quiz einrichten.
   sonst sieht er die Karte mit der markierten Lösung und dem Zeitbalken). Der Titel der
   Spielleiter-Seite entfällt in dieser Zeit. Darunter nur Zusätzliches: eine Wischzeile, wer schon
   geantwortet hat, und „Jetzt auflösen“ / „Frage überspringen“.
+- Kopfzeile (bei allen): „FRAGE n / m“ steht immer vollständig in einer Zeile; das Kästchen „Kategorie ·
+  Stufe“ bekommt nur den Rest der Breite, darf zweizeilig werden und wird sonst am Ende gekürzt (Diag
+  24.12.2026: bei langen Kategorien stand „FRAGE n / m“ auf schmalen Handys senkrecht und nahm den
+  Antwortfeldern den Platz).
 - **Auflösung:** gleiche Kopfzeile; spielt der Spielleiter mit, auch sein Ergebnis-Banner
   („Richtig! +1“). Die Verteilung je Antwort, Challenge und Entscheidungen bleiben.
 - **Buzzer:** Spielt der Spielleiter mit, bekommt sein Buzzer die Hälfte des Bildschirms.

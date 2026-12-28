@@ -621,19 +621,25 @@ fun TypingDots(modifier: Modifier = Modifier) {
 @Composable
 fun QuizHeader(number: Int, total: Int, category: String, level: String, modifier: Modifier = Modifier) {
     val theme = LocalBuzzerTheme.current
+    // „FRAGE n / m“ zuerst und ohne Umbruch: Bekam das Kategorie-Kästchen zuerst die Breite, blieb bei langen
+    // Kategorien („Nepper, Schlepper, Bauernfänger · Ingomania“) kaum Platz und der Text stand senkrecht (24.12.2026).
     Row(modifier, verticalAlignment = Alignment.CenterVertically) {
-        Text("FRAGE $number / $total", color = theme.accent, fontFamily = theme.display, fontSize = 20.sp, modifier = Modifier.weight(1f))
-        Text(
-            "${category.uppercase()} · ${level.uppercase()}",
-            color = theme.accent2,
-            fontSize = 11.sp,
-            fontWeight = FontWeight.Bold,
-            maxLines = 1,
-            overflow = TextOverflow.Ellipsis,
-            modifier = Modifier
-                .border(1.dp, theme.accent2, RoundedCornerShape(50))
-                .padding(horizontal = 10.dp, vertical = 4.dp),
-        )
+        Text("FRAGE $number / $total", color = theme.accent, fontFamily = theme.display, fontSize = 20.sp, maxLines = 1, softWrap = false)
+        Spacer(Modifier.width(10.dp))
+        Box(Modifier.weight(1f), contentAlignment = Alignment.CenterEnd) {
+            Text(
+                "${category.uppercase()} · ${level.uppercase()}",
+                color = theme.accent2,
+                fontSize = 11.sp,
+                fontWeight = FontWeight.Bold,
+                textAlign = TextAlign.End,
+                maxLines = 2,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier
+                    .border(1.dp, theme.accent2, RoundedCornerShape(if (category.length > 20) 10.dp else 50.dp))
+                    .padding(horizontal = 10.dp, vertical = 4.dp),
+            )
+        }
     }
 }
 
