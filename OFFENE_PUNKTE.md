@@ -434,6 +434,19 @@ Kategorien recherchieren.
 
 ## Offen
 
+130. **Analyse vom 28.12.2026** (Test mit Build 54 in der Nacht, 02:19–02:45; behoben, kommt mit dem nächsten Build):
+    - Darstellungstest zweimal 29/29 und Intensivtest 74/74 bestanden (Galaxy A53 384 × 853 dp, Verkleinerung ×0,96;
+      Tab S7 934 × 1421 dp). Die Erinnerung an den Darstellungstest erschien für beide Geräte, „Offline und zurück“ grün.
+    - Updates der alten Builds von der Release-Seite: das A53 (Build 52) mit WLAN-Abfrage erfolgreich; das Tab S6
+      (Build 53) blieb auf Build 53 – Installer-Dialog ohne Ergebnis, danach wartete der Paket-Installer auf eine
+      Bestätigung. Beim nächsten Mal auf dem Tab S6 noch einmal „Nach neuer Version suchen“.
+    - **Zwei Oberflächen gleichzeitig:** Nach dem Update (vermutlich „Öffnen“ im Installer) öffnete das App-Symbol um 02:32
+      eine zweite Buzzer-Oberfläche mit eigenem Spielzustand. Die alte stellte immer wieder die Verbindung zum Spielleiter
+      her, die neue trat erneut bei und trennte dabei per „Alte Verbindung hängt noch“ die der alten – rund 15 Trennungen
+      bis 02:33. Behoben: Die App hat nur noch eine Oberfläche (`launchMode="singleTask"`).
+    - Spielzählung unverändert (letzte hochgeladene Quiz-Statistik vom 25.10.).
+    - [ ] Test: nach dem nächsten Update über „Öffnen“ im Installer und danach über das App-Symbol – nur eine Oberfläche,
+      keine Trennungen.
 129. **Darstellung auf allen Geräten** (Wünsche vom 28.12.2026; in Build 54; Spezifikation
     Abschnitt 67):
     - Dynamische Lösung statt Einzelkorrekturen: Im Spiel wird die Systemschrift auf normal begrenzt (Wunsch „große

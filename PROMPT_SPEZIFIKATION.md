@@ -1031,6 +1031,9 @@ Trommelwirbel; der Master kann ein neues Quiz einrichten.
   Bildschirm im Spiel niedriger als 780 dp ist; sonst stehen Frage, Antworten, „wer hat geantwortet“ und die Knöpfe
   ohne Scrollen auf einem Bildschirm. Im Fokus bleibt die Kopfzeile „FRAGE n / m · Kategorie · Stufe“ sichtbar (gescrollt
   wird zu ihr, die Karte bekommt den Rest der Höhe) – vorher sah man sie erst nach Scrollen (Rückmeldung vom 28.12.).
+- **Nur eine Oberfläche:** Die App läuft mit `launchMode="singleTask"` – App-Symbol, Installer („Öffnen“) und
+  Benachrichtigung holen immer dieselbe Oberfläche nach vorn (Analyse vom 28.12.2026: zwei gleichzeitige Oberflächen
+  trennten sich gegenseitig die Verbindung).
 - **Gerätemeldung:** Nach dem Beitritt schickt jede App (ab diesem Build) `DEVICE|m=<Modell>&w=<dp>&h=<dp>&fs=<Schrift>`
   an den Spielleiter. Ältere Apps ignorieren die Nachricht.
 - **Erinnerung an den Darstellungstest:** Ein Spielleiter mit GitHub-Zugang merkt sich, welche Gerätemodelle schon

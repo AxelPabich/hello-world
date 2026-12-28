@@ -40,9 +40,12 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:label="Buzzer"
         android:theme="@android:style/Theme.Material.NoActionBar">
+        <!-- singleTask: nur eine Oberfläche. Sonst öffnete das App-Symbol nach einem Update („Öffnen“ im Installer)
+             eine zweite mit eigenem Spielzustand, und beide trennten sich gegenseitig die Verbindung (28.12.2026). -->
         <activity
             android:name=".MainActivity"
             android:exported="true"
+            android:launchMode="singleTask"
             android:screenOrientation="portrait">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

@@ -2,6 +2,13 @@
   "hinweis": "Neueste Einträge oben. \"build\": 0 = nächster Build – der Workflow trägt die Nummer beim Bauen ein.",
   "eintraege": [
     {
+      "build": 0,
+      "datum": "2026-12-28",
+      "punkte": [
+        "Nach einem Update öffnet das App-Symbol keine zweite Buzzer-Oberfläche mehr – zwei gleichzeitig trennten sich gegenseitig ständig die Verbindung zum Spielleiter."
+      ]
+    },
+    {
       "build": 54,
       "datum": "2026-12-28",
       "punkte": [
