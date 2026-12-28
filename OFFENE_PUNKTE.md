@@ -434,7 +434,7 @@ Kategorien recherchieren.
 
 ## Offen
 
-129. **Darstellung auf allen Geräten** (Wünsche vom 28.12.2026; umgesetzt, kommt mit dem nächsten Build; Spezifikation
+129. **Darstellung auf allen Geräten** (Wünsche vom 28.12.2026; in Build 54; Spezifikation
     Abschnitt 67):
     - Dynamische Lösung statt Einzelkorrekturen: Im Spiel wird die Systemschrift auf normal begrenzt (Wunsch „große
       Fonts verkleinern“), und Bildschirme unter 400 × 740 dp werden gleichmäßig verkleinert (höchstens auf 80 %), sodass
@@ -463,7 +463,7 @@ Kategorien recherchieren.
       das Quiz mit 20 Fragen ohne Störung. Vermutete Ursache: Für die 11-MB-APK schaltet Nearby die Verbindung auf WLAN um
       (Standard-Verbindungsart) und unterbricht dabei die übrigen Verbindungen des Spielleiters.
     - **Entscheidung Axel (27.12.2026): keine App-Übertragung vom Spielleiter, sobald ein Spiel eröffnet ist** (umgesetzt,
-      kommt mit dem nächsten Build; Spezifikation Abschnitte 22 und 26). Verbindungen „nur zum Aktualisieren“ und
+      in Build 54; Spezifikation Abschnitte 22 und 26). Verbindungen „nur zum Aktualisieren“ und
       Spieler mit nicht passender Version lehnt der Spielleiter sofort ab (Hinweis: über die Release-Seite
       aktualisieren), `APK_REQUEST` älterer Builds wird ignoriert, die Menüpunkte „Alle auf Build N bringen“ /
       „Build N von … holen“ und die Knöpfe auf der Suchseite sind weg, „App weitergeben“ beim Spielleiter zeigt nur
@@ -485,12 +485,12 @@ Kategorien recherchieren.
       fehlt schon bei normaler Schrift bei „Die 80er, 90er und 00er Jahre“ und „Nepper, Schlepper, Bauernfänger“ der Platz
       (bei 1,3-facher Systemschrift bei 9 von 13 Kategorien) – „FRAGE n / m“ brach Buchstabe für Buchstabe um, die
       Kopfzeile wurde hoch und nahm den Antwortfeldern die Höhe. Die Tablets im Intensivtest sind breit genug, daher fiel
-      es dort nie auf. Behoben (kommt mit dem nächsten Build): „FRAGE n / m“ bleibt einzeilig, das Kästchen bekommt nur
+      es dort nie auf. Behoben (in Build 54): „FRAGE n / m“ bleibt einzeilig, das Kästchen bekommt nur
       den Rest, darf zweizeilig werden und wird sonst gekürzt. Welche Fragen genau betroffen waren, steht nur beim
       Spielleiter (seine Diagnose bzw. hochgeladene Quiz-Statistik, Feld „zuletzt“).
       - [ ] Test: Quiz mit „Nepper, Schlepper, Bauernfänger“ auf den beiden Handys (Galaxy A55, OPPO) – Kopfzeile einzeilig, alle
         Antworten sichtbar.
-127. **Diag vom 17.11.2026** (Diagnosen 15.11. Build 52 und 16.11. Build 53; behoben, kommt mit dem nächsten Build):
+127. **Diag vom 17.11.2026** (Diagnosen 15.11. Build 52 und 16.11. Build 53; behoben in Build 54):
     - Intensivtest 71 von 72: „Offline und zurück – Samsung S6 – nicht getrennt“. Der S6 (Tab S6, Android 12) war
       sofort offline, der Spielleiter bekam die Trennung von Nearby aber erst 12 s später – im selben Moment wie den
       Neubeitritt (40 ms Abstand). Der Test wartete nur 8 s und fragte alle 250 ms ab, ob der Spieler fehlt. Jetzt
@@ -809,7 +809,7 @@ Kategorien recherchieren.
     - [ ] Eigener geheimer Signaturschlüssel als GitHub-Secret (Mitspieler müssen einmal neu installieren),
       danach App nimmt nur noch Updates mit diesem Schlüssel an – Vorbereitung durch Claude auf Zuruf.
     - [x] SHA-256 der APK in „Über“ anzeigen und auf der Release-Seite veröffentlichen.
-      (27.12.2026 umgesetzt, kommt mit dem nächsten Build; Spezifikation Abschnitt 50.)
+      (27.12.2026 umgesetzt, in Build 54; Spezifikation Abschnitt 50.)
       - [ ] Test: Prüfsumme in „Über & Diagnose“ = Prüfsumme auf der Release-Seite.
     - [ ] Prüfsummen der Gradle-Abhängigkeiten festschreiben (`dependency-verification`).
 105. **„Frage neu stellen“ mischt die Antworten neu** (Wunsch vom 31.10.2026): Die neue Reihenfolge weicht je Spieler
