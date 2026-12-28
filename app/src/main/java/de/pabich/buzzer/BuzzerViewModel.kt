@@ -232,6 +232,49 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
     /** Master: Build-Nummern der verbundenen Spieler (`null` = Build 11 oder älter). */
     val peerBuilds = mutableStateMapOf<String, Int?>()
 
+    /** Master: Gerät und Bildschirm der Spieler (ab dem Build, der sie meldet). */
+    private val peerDevices = mutableMapOf<String, Message.DeviceInfo>()
+
+    /** Master mit GitHub-Zugang: noch nicht geprüfte Geräte (Modell, Spieler) – Hinweis auf den Darstellungstest. */
+    var untestedDevices by mutableStateOf<List<Pair<String, String>>>(emptyList())
+        private set
+
+    /** In dieser Sitzung schon gemeldete Modelle – der Hinweis kommt je Modell nur einmal. */
+    private val hintedDevices = mutableSetOf<String>()
+
+    private val appPrefs get() = getApplication<Application>().getSharedPreferences("app", android.content.Context.MODE_PRIVATE)
+
+    /** Modelle, die schon einen Darstellungs- oder Intensivtest hinter sich haben. */
+    private fun testedDevices(): Set<String> = appPrefs.getStringSet(TESTED_DEVICES_KEY, emptySet()).orEmpty()
+
+    private fun rememberTestedDevices(models: Collection<String>) {
+        if (models.isEmpty()) return
+        appPrefs.edit().putStringSet(TESTED_DEVICES_KEY, testedDevices() + models).apply()
+        untestedDevices = untestedDevices.filter { it.first !in models }
+    }
+
+    private fun noteDevice(name: String, info: Message.DeviceInfo) {
+        if (!diagnoseUpload.hasToken || info.model in testedDevices() || !hintedDevices.add(info.model)) return
+        Diagnostics.log("Neues Gerät ohne Darstellungstest: ${info.model} ($name)")
+        untestedDevices = untestedDevices + (info.model to name)
+    }
+
+    fun dismissDeviceHint() {
+        untestedDevices = emptyList()
+    }
+
+    private fun deviceInfo(): Message.DeviceInfo {
+        val c = getApplication<Application>().resources.configuration
+        return Message.DeviceInfo("${android.os.Build.MANUFACTURER} ${android.os.Build.MODEL}".trim(), c.screenWidthDp, c.screenHeightDp, c.fontScale)
+    }
+
+    private fun describe(info: Message.DeviceInfo): String {
+        val factor = de.pabich.buzzer.ui.GameScale.factor(androidx.compose.ui.unit.Dp(info.widthDp.toFloat()), androidx.compose.ui.unit.Dp(info.heightDp.toFloat()))
+        val font = de.pabich.buzzer.ui.GameScale.fontScale(info.fontScale)
+        return "${info.model}, ${info.widthDp}×${info.heightDp} dp, Systemschrift ×${"%.2f".format(Locale.GERMANY, info.fontScale)}" +
+            " → im Spiel Schrift ×${"%.2f".format(Locale.GERMANY, font)}, Verkleinerung ×${"%.2f".format(Locale.GERMANY, factor)}"
+    }
+
     var transfer by mutableStateOf<Transfer?>(null)
         private set
     /** Bereitliegende neuere Version (empfangen, geladen oder vom letzten Mal) – bis sie installiert ist. */
@@ -699,7 +742,7 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
         confirmAfterUpload.clear()
         joinCode = null
         masterPeer = null
-        peerBuilds.clear()
+        peerBuilds.clear(); peerDevices.clear()
         expectedApks.clear()
         receivedFiles.clear()
         transfer = null
@@ -1550,6 +1593,8 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
         link.stopDiscovery()
         // Mit GitHub-Zugang: anbieten, Diagnosen eines Spielleiters ohne Zugang hochzuladen.
         if (diagnoseUpload.hasToken) link.send(endpointId, Message.DiagnoseCourier)
+        // Gerät und Bildschirm melden: Der Spielleiter erinnert bei neuen Geräten an den Darstellungstest.
+        link.send(endpointId, deviceInfo())
         takeover?.let { t ->
             Diagnostics.log("Übernahme: verbunden mit ${t.taker ?: masterPeer?.name}")
             status = "${t.taker ?: masterPeer?.name ?: "Ein Mitspieler"} leitet jetzt das Spiel."
@@ -1618,6 +1663,7 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
         val engine = master
         if (engine != null) {
             peerBuilds.remove(endpointId)
+            peerDevices.remove(endpointId)
             Diagnostics.log("Getrennt von $endpointId")
             engine.snapshot().players.firstOrNull { it.id == endpointId }?.let { lostPlayers[it.name] = UptimeClock.now() }
             engine.removePlayer(endpointId)
@@ -1752,6 +1798,14 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
                 if (master != null || endpointId != masterEndpoint) return
                 selfTestConsent = if (message.on) SelfTestConsent(message.id, message.intensive, masterPeer?.name ?: "Der Spielleiter") else null
                 Diagnostics.log(if (message.on) "Spielleiter fragt, ob er einen Selbsttest starten darf" else "Spielleiter hat die Selbsttest-Frage zurückgezogen")
+                return
+            }
+            is Message.DeviceInfo -> {
+                if (master == null) return
+                peerDevices[endpointId] = message
+                val name = master?.snapshot()?.players?.firstOrNull { it.id == endpointId }?.name ?: senderName(endpointId)
+                Diagnostics.log("Gerät von $name: ${describe(message)}")
+                noteDevice(name, message)
                 return
             }
             is Message.TestAck -> {
@@ -1924,7 +1978,13 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
      * Selbsttest starten (Spielleiter, zwischen den Runden). Ohne GitHub-Zugang und mit Spielern fragt der Spielleiter
      * vorher alle Mitspieler um Erlaubnis; der Bericht geht am Ende an einen Mitspieler mit Zugang (Wunsch vom 07.11.2026).
      */
-    fun runSelfTest(live: Boolean, intensive: Boolean = false) {
+    /** Kurzer Darstellungstest für neue Geräte: Verbindung und die längsten Fragen/Antworten auf jedem Bildschirm. */
+    fun runDisplayTest() {
+        untestedDevices = emptyList()
+        runSelfTest(live = false, intensive = true, displayOnly = true)
+    }
+
+    fun runSelfTest(live: Boolean, intensive: Boolean = false, displayOnly: Boolean = false) {
         val engine = master ?: return
         if (selfTestRunning || consentAnswers != null) return
         if (engine.snapshot().phase != MasterEngine.Phase.READY && engine.snapshot().phase != MasterEngine.Phase.QUIZ_REVEAL) {
@@ -1933,9 +1993,9 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
         }
         val remote = engine.snapshot().players.filter { it.connected && it.id != LOCAL_PLAYER_ID }
         if (!diagnoseUpload.hasToken && (live || intensive) && remote.isNotEmpty()) {
-            askConsent(remote, intensive) { startSelfTest(live, intensive) }
+            askConsent(remote, intensive) { startSelfTest(live, intensive, displayOnly) }
         } else {
-            startSelfTest(live, intensive)
+            startSelfTest(live, intensive, displayOnly)
         }
     }
 
@@ -1998,14 +2058,14 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
         Diagnostics.log("Selbsttest des Spielleiters: ${if (ok) "zugestimmt" else "abgelehnt"}")
     }
 
-    private fun startSelfTest(live: Boolean, intensive: Boolean) {
+    private fun startSelfTest(live: Boolean, intensive: Boolean, displayOnly: Boolean = false) {
         val engine = master ?: return
         if (selfTestRunning) return
         selfTestRunning = true
         selfTestCancel = false
         selfTestResults = null
         intensiveMatrix = null
-        Diagnostics.log("Selbsttest gestartet" + if (intensive) " (Intensivtest)" else if (live) " (mit Live-Test)" else "")
+        Diagnostics.log("Selbsttest gestartet" + if (displayOnly) " (Darstellungstest)" else if (intensive) " (Intensivtest)" else if (live) " (mit Live-Test)" else "")
         launchTest {
             val results = mutableListOf<SelfTest.Result>()
             try {
@@ -2016,7 +2076,7 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
                 selfTestStep = "Release-Seite …"
                 val latest = suspendCoroutine<Int?> { c -> AppUpdate.latestBuild { c.resume(it) } }
                 results += SelfTest.Result("Release-Seite erreichbar", latest != null, latest?.let { "neuester Build $it, hier Build ${AppUpdate.ownBuild}" } ?: "nicht erreichbar")
-                if (intensive) results += intensiveTest() else if (live) results += liveTest(engine)
+                if (intensive) results += intensiveTest(displayOnly) else if (live) results += liveTest(engine)
             } catch (e: Throwable) {
                 results += SelfTest.Result("Selbsttest abgebrochen", false, e.message ?: e.javaClass.simpleName)
             }
@@ -2143,10 +2203,13 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
      * offline mitten in der Frage, Übergabe der Spielleitung hin und zurück, Diagnosen.
      * Spieler ab Build [INTENSIVE_TEST_BUILD] kennen alle Schritte; bei älteren werden ihre Schritte übersprungen.
      */
-    private suspend fun intensiveTest(): List<SelfTest.Result> {
-        val first = master ?: return listOf(SelfTest.Result("Intensivtest", false, "kein Spiel"))
+    private suspend fun intensiveTest(displayOnly: Boolean = false): List<SelfTest.Result> {
+        // Darstellungstest: nur Verbindung und die längsten Fragen/Antworten (Erinnerung bei neuen Geräten, 28.12.2026).
+        val testName = if (displayOnly) "Darstellungstest" else "Intensivtest"
+        val first = master ?: return listOf(SelfTest.Result(testName, false, "kein Spiel"))
         val names = first.snapshot().players.filter { it.connected && it.id != LOCAL_PLAYER_ID }.map { it.name }
-        if (names.isEmpty()) return listOf(SelfTest.Result("Intensivtest", false, "keine Spieler verbunden"))
+        if (names.isEmpty()) return listOf(SelfTest.Result(testName, false, "keine Spieler verbunden"))
+        var testedModels = emptyList<String>()
         val results = mutableListOf<SelfTest.Result>()
         val matrix = linkedMapOf<String, MutableMap<String, String>>()
         val startedAt = UptimeClock.now()
@@ -2158,11 +2221,12 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
             "Offline mitten in der Frage", "Übergabe der Spielleitung", "Diagnosen",
         )
         var stepNo = 0
+        val stepCount = if (displayOnly) 2 else stepTitles.size
         fun step(title: String) {
             if (selfTestCancel) throw SelfTestCancelled()
             stepNo++
-            selfTestStep = "Intensivtest $stepNo/${stepTitles.size}: $title"
-            Diagnostics.log("Intensivtest: Schritt $stepNo – $title")
+            selfTestStep = "$testName $stepNo/$stepCount: $title"
+            Diagnostics.log("$testName: Schritt $stepNo – $title")
         }
         fun mark(check: String, name: String?, ok: Boolean?, detail: String = "") {
             val row = matrix.getOrPut(check) { linkedMapOf() }
@@ -2259,8 +2323,11 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
             for (n in names) {
                 val rtt = row(n)?.rttMs
                 mark("Verbindung", n, rtt != null && rtt < 1_500, rtt?.let { "$it ms, Build ${build(n)}" } ?: "keine Messung")
+                val device = row(n)?.id?.let { peerDevices[it] }
+                results += SelfTest.Result("Gerät – $n", true, device?.let { describe(it) } ?: "meldet kein Gerät (älterer Build)")
             }
 
+            if (!displayOnly) {
             // 2 Spielregeln bestätigen
             step(stepTitles[1])
             run {
@@ -2435,12 +2502,15 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
                 replayDone()
             }
 
+            }
+
             // 8 Quiz: die Frage mit dem längsten Text und die mit den längsten Antworten – passen sie auf jeden
             // Bildschirm? Sie bleiben länger stehen; tippt ein Mensch mit, läuft der Test einfach weiter.
             step(stepTitles[7])
             run {
                 val e = engine()
                 if (e.snapshot().phase != MasterEngine.Phase.READY) e.stopQuiz()
+                if (e.snapshot().kind != GameKind.QUIZ) e.chooseKind(GameKind.QUIZ)
                 val all = quizStore.questions
                 val longQ = all.maxByOrNull { it.text.length }
                 val longA = all.filter { it.id != longQ?.id }.maxByOrNull { q -> q.answers.sumOf { it.length } }
@@ -2477,11 +2547,13 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
                         mark(check, n, ack?.ok == true, ack?.detail?.removePrefix(prefix)?.trim() ?: "keine Rückmeldung")
                     }
                 }
+                testedModels = fitters.mapNotNull { n -> row(n)?.id?.let { peerDevices[it]?.model } }
                 fitters.forEach { cmd(it, "slow", 0) }
                 sleep(1_500)
                 replayDone()
             }
 
+            if (!displayOnly) {
             // 9 Quiz: Countdown-Wertung
             step(stepTitles[8])
             run {
@@ -2614,11 +2686,13 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
                 val ok = waitUntil(30_000) { diagReportsReceived - before >= connected }
                 mark("Diagnosen der Spieler", null, ok, "${diagReportsReceived - before} von $connected")
             }
+            }
         } catch (e: SelfTestCancelled) {
-            results += SelfTest.Result("Intensivtest abgebrochen", false, "vom Spielleiter bei Schritt $stepNo")
+            results += SelfTest.Result("$testName abgebrochen", false, "vom Spielleiter bei Schritt $stepNo")
         } catch (e: Exception) {
-            results += SelfTest.Result("Intensivtest abgebrochen", false, "Schritt $stepNo: ${e.message ?: e.javaClass.simpleName}")
+            results += SelfTest.Result("$testName abgebrochen", false, "Schritt $stepNo: ${e.message ?: e.javaClass.simpleName}")
         } finally {
+            rememberTestedDevices(testedModels)
             master?.let { e ->
                 e.onRulesConfirmed = null
                 e.endRulesConfirmation(false)
@@ -2631,8 +2705,8 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
             testGame = savedTest
             replayDone()
             val secs = (UptimeClock.now() - startedAt) / 1000
-            Diagnostics.log("Intensivtest: Dauer $secs s")
-            results += SelfTest.Result("Dauer des Intensivtests", true, "$secs s mit ${names.size} Spielern")
+            Diagnostics.log("$testName: Dauer $secs s")
+            results += SelfTest.Result("Dauer des ${testName}s", true, "$secs s mit ${names.size} Spielern")
             intensiveMatrix = buildString {
                 val width = (matrix.keys.maxOfOrNull { it.length } ?: 10) + 2
                 appendLine("Funktion".padEnd(width) + names.joinToString("  ") + "  alle")
@@ -2891,7 +2965,7 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
                 player = null
                 playerView = null
                 joinRequests.clear()
-                peerBuilds.clear()
+                peerBuilds.clear(); peerDevices.clear()
                 takenOver = null
                 startTakeover(s, "$name hat die Spielleitung übernommen, während du weg warst – du spielst dort weiter.")
             }
@@ -3048,7 +3122,7 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
             player = null
             playerView = null
             joinRequests.clear()
-            peerBuilds.clear()
+            peerBuilds.clear(); peerDevices.clear()
             takenOver = null
             startTakeover(s, "Du hast die Spielleitung an $name übergeben.")
         }
@@ -3396,6 +3470,7 @@ class BuzzerViewModel(app: Application) : AndroidViewModel(app), NearbyLink.List
 
         /** Intensivtest „lange Fragen“: ab diesem Build melden Spieler, ob Frage und Antworten passen. */
         const val FIT_TEST_BUILD = 50
+        const val TESTED_DEVICES_KEY = "testedDevices"
         /** So lange stehen die langen Fragen mit ihren Antworten, bevor die App antwortet, und danach die Auflösung. */
         const val LONG_VIEW_MS = 10_000L
         const val LONG_REVEAL_MS = 5_000L

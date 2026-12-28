@@ -104,8 +104,8 @@ private fun App(vm: BuzzerViewModel) {
                 onSearch = { withPermissions { vm.searchGroups() } },
             )
             Screen.DISCOVER -> DiscoverScreen(vm)
-            Screen.MASTER -> MasterScreen(vm)
-            Screen.PLAYER -> PlayerScreen(vm)
+            Screen.MASTER -> de.pabich.buzzer.ui.GameScaled { MasterScreen(vm) }
+            Screen.PLAYER -> de.pabich.buzzer.ui.GameScaled { PlayerScreen(vm) }
             Screen.TAKEOVER -> de.pabich.buzzer.ui.TakeoverScreen(vm)
             Screen.SETTINGS -> AppSettingsScreen(vm)
             Screen.HELP -> HelpScreen(vm)

@@ -58,6 +58,7 @@ object SelfTest {
             Message.Avatar("🦊"), Message.Rules("Regeln", listOf("Kategorien" to "Technik, Küche & Genuss")),
             Message.DiagnoseRequest, Message.MasterGone, Message.TestMode(true),
             Message.SelfTestAsk(7, true), Message.SelfTestReply(7, false), Message.DiagnoseCourier,
+            Message.DeviceInfo("OPPO CPH2305", 360, 740, 1.3f),
             Message.Succession("g1", "Axel", "", GameKind.QUIZ, 3, "Profil", SettingsCodec.toMap(Settings()),
                 listOf("Peter" to 2L), listOf(q.id), 0, false, listOf(q)),
         )

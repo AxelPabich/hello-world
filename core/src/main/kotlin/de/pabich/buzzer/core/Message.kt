@@ -246,6 +246,12 @@ sealed interface Message {
     /** S → M: Lesetempo des Spielers in Millisekunden je Zeichen (aus dem Lesetest). */
     data class ReadSpeed(val msPerChar: Int) : Message
 
+    /**
+     * S → M nach dem Beitritt: Gerät und Bildschirm des Spielers – Modell, nutzbare Breite und Höhe in dp und die in
+     * Android eingestellte Schriftgröße (1.0 = normal). Der Spielleiter erkennt daran noch nicht geprüfte Geräte.
+     */
+    data class DeviceInfo(val model: String, val widthDp: Int, val heightDp: Int, val fontScale: Float) : Message
+
     /** M → S: Der Spielleiter geht, die Spieler dürfen übernehmen (statt [Bye]). */
     data object MasterGone : Message
 
@@ -375,6 +381,9 @@ object MessageCodec {
             is Message.QuizEnd -> "QUIZ_END" to mapOf("a" to message.aborted)
             Message.ProfileRequest -> "PROFILE_REQ" to emptyMap()
             is Message.ReadSpeed -> "READ_SPEED" to mapOf("ms" to message.msPerChar)
+            is Message.DeviceInfo -> "DEVICE" to mapOf(
+                "m" to message.model, "w" to message.widthDp, "h" to message.heightDp, "fs" to message.fontScale,
+            )
         }
         val text = buildString {
             append(type)
@@ -493,6 +502,7 @@ object MessageCodec {
             "QUIZ_END" -> Message.QuizEnd(bool("a"))
             "PROFILE_REQ" -> Message.ProfileRequest
             "READ_SPEED" -> Message.ReadSpeed(int("ms"))
+            "DEVICE" -> Message.DeviceInfo(f.getValue("m"), int("w"), int("h"), f.getValue("fs").toFloat())
             else -> null
         }
     } catch (e: RuntimeException) {

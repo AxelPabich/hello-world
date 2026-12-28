@@ -386,6 +386,7 @@ fun SelfTestDialog(
     playerCount: Int,
     intensiveMinutes: Int,
     onStart: (live: Boolean, intensive: Boolean) -> Unit,
+    onDisplayTest: () -> Unit,
     onDismiss: () -> Unit,
 ) {
     var live by remember { mutableStateOf(playersConnected) }
@@ -442,6 +443,12 @@ fun SelfTestDialog(
                         "– passen sie auf jeden Bildschirm?), Kurznachrichten, Emoticons, " +
                         "Lesetempo, Profil kopieren, offline gehen und zurückkommen, verstummen, offline mitten in der Frage, Übergabe " +
                         "der Spielleitung hin und zurück.",
+                    style = MaterialTheme.typography.bodySmall,
+                )
+                Spacer(Modifier.padding(4.dp))
+                TextButton(onClick = onDisplayTest, enabled = playersConnected) { Text("Nur Darstellung prüfen (ca. 1–2 Min.)") }
+                Text(
+                    "Kurz für neue Geräte: Verbindung, Gerät und Bildschirm jedes Spielers sowie die längste Frage und die längsten Antworten – passen sie ohne Scrollen?",
                     style = MaterialTheme.typography.bodySmall,
                 )
                 Spacer(Modifier.padding(4.dp))

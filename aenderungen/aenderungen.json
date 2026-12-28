@@ -9,6 +9,8 @@
         "Berechtigungen: Wird die Abfrage beim ersten Start abgebrochen, sucht die App nicht mehr trotzdem (vorher Fehler 8029), sondern sagt, was fehlt.",
         "Intensivtest: „Offline und zurück“ erkennt jetzt auch Geräte, die ihre Trennung erst beim Wiederbeitritt melden (Fehlalarm beim Tab S6).",
         "Echtheitsprüfung: „Über & Diagnose“ zeigt die Prüfsumme (SHA-256) der App. Sie muss mit der Prüfsumme auf der Release-Seite übereinstimmen – sonst ist die App nicht echt.",
+        "Passt auf jedes Handy: Im Spiel wird eine in Android groß eingestellte Schrift auf normale Größe begrenzt, und schmale oder hochgezoomte Bildschirme werden gleichmäßig etwas verkleinert. Der Spielleiter, der mitspielt, muss auf großen Bildschirmen nicht mehr scrollen.",
+        "Spielleiter mit GitHub-Zugang: Tritt ein noch nicht geprüftes Gerät bei, erinnert die App an einen kurzen Darstellungstest (1–2 Minuten, auch im Selbsttest unter „Nur Darstellung prüfen“).",
         "Quiz auf schmalen Handys: Bei langen Kategorien (z. B. „Nepper, Schlepper, Bauernfänger“) stand „FRAGE 6 / 20“ senkrecht und die Antworten passten nicht mehr auf den Bildschirm – die Kopfzeile ist jetzt behoben.",
         "Updates nur noch von der Release-Seite: Ist ein Spiel eröffnet, überträgt der Spielleiter die App nicht mehr selbst – das hat an Heiligabend jedes Mal alle anderen Spieler getrennt. Wer eine ältere Version hat, aktualisiert unter „Über & Diagnose → Nach neuer Version suchen“ oder per QR-Code."
       ]

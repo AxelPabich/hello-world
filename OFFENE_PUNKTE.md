@@ -434,6 +434,21 @@ Kategorien recherchieren.
 
 ## Offen
 
+129. **Darstellung auf allen Geräten** (Wünsche vom 28.12.2026; umgesetzt, kommt mit dem nächsten Build; Spezifikation
+    Abschnitt 67):
+    - Dynamische Lösung statt Einzelkorrekturen: Im Spiel wird die Systemschrift auf normal begrenzt (Wunsch „große
+      Fonts verkleinern“), und Bildschirme unter 400 × 740 dp werden gleichmäßig verkleinert (höchstens auf 80 %), sodass
+      jedes Gerät mindestens so viel Platz bietet wie das Referenzgerät. Der Antwort-Fokus des mitspielenden Spielleiters
+      (Scrollen) gilt nur noch unter 780 dp Höhe – auf großen Handys und Tablets passt alles auf einen Bildschirm.
+    - Spieler melden Modell, Bildschirm (dp) und Systemschrift (`DEVICE`). Ein Spielleiter mit GitHub-Zugang wird bei
+      noch nicht geprüften Modellen an einen kurzen **Darstellungstest** erinnert (Verbindung + längste Fragen/Antworten,
+      1–2 Minuten, auch von Hand im Selbsttest-Dialog). Geprüfte Modelle merkt sich die App (auch nach einem
+      Intensivtest).
+    - Weitere Möglichkeit (noch nicht umgesetzt): automatische Bildschirmfotos der Quiz-Ansichten für eine Reihe von
+      Gerätegrößen und Schriftgrößen im Build (Screenshot-Tests), damit solche Fehler auffallen, bevor jemand spielt.
+    - [ ] Test: Quiz auf dem OPPO und dem Galaxy A55 mit großer Systemschrift – alles ohne Scrollen sichtbar.
+    - [ ] Test: Spielleiter spielt auf dem großen Handy/Tablet mit – kein Scrollen mehr nötig.
+    - [ ] Test: neues Gerät tritt bei → Erinnerung erscheint, Darstellungstest läuft durch, Bericht im Repository.
 128. **Diag vom 24.12.2026** (Heiligabend, 6 Geräte, Spielleiter Tab S11 mit Build 53; ein Handy noch mit Build 52):
     - **Jedes App-Update an einen Spieler trennt alle anderen.** Das Handy mit Build 52 (Android 17) verband sich viermal
       „zum Aktualisieren“ (18:41:57, 18:43:22, 18:44:21, 18:45:28); jedes Mal war der Spielleiter für alle anderen 12–13 s

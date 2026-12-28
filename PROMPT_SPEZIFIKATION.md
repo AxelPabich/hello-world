@@ -1017,4 +1017,27 @@ Trommelwirbel; der Master kann ein neues Quiz einrichten.
   Bildschirmhöhe und wird ins Bild gescrollt; Kopfzeile, Meldungen und Bedienknöpfe liegen darüber bzw. darunter und
   bleiben per Scrollen erreichbar. Nach seiner Antwort gilt wieder die normale Ansicht.
 - **Lesetest:** 20 Beispielzeilen (10 kurz, 10 lang); je Durchgang werden zufällig 2 kurze und 3 lange gezogen.
+
+## 67. Darstellung auf allen Geräten, Darstellungstest (Wunsch vom 28.12.2026)
+
+- **Schrift im Spiel:** Auf Spielleiter- und Spielerbildschirm wird eine in Android vergrößerte Schrift auf die normale
+  Größe begrenzt (Faktor höchstens 1,0); eine kleinere Systemschrift bleibt. Start, Einstellungen, Hilfe und „Über“
+  folgen weiter der Systemschrift.
+- **Bildschirm im Spiel:** Ist der nutzbare Bereich schmaler als 400 dp oder niedriger als 740 dp (auch durch eine
+  vergrößerte Anzeige), wird das ganze Spiel gleichmäßig verkleinert, bis es so viel Platz bietet wie dieses
+  Referenzgerät – höchstens auf 80 %. Größere Bildschirme bleiben unverändert. Innerhalb dieses Rahmens passen
+  Frage und Antworten wie bisher ihre Schrift selbst an (OFFENE_PUNKTE Punkt 111).
+- **Antwort-Fokus nur bei Bedarf:** Der Fokus des mitspielenden Spielleiters (Abschnitt 66) gilt nur noch, wenn der
+  Bildschirm im Spiel niedriger als 780 dp ist; sonst stehen Frage, Antworten, „wer hat geantwortet“ und die Knöpfe
+  ohne Scrollen auf einem Bildschirm.
+- **Gerätemeldung:** Nach dem Beitritt schickt jede App (ab diesem Build) `DEVICE|m=<Modell>&w=<dp>&h=<dp>&fs=<Schrift>`
+  an den Spielleiter. Ältere Apps ignorieren die Nachricht.
+- **Erinnerung an den Darstellungstest:** Ein Spielleiter mit GitHub-Zugang merkt sich, welche Gerätemodelle schon
+  einen Darstellungs- oder Intensivtest hinter sich haben. Tritt ein noch nicht geprüftes Modell bei, fragt die App
+  zwischen den Runden (Phase „bereit“, keine Beitrittsanfrage offen): „Neues Gerät … Test starten / Später“. Je
+  Modell kommt die Frage einmal pro Sitzung, bis es geprüft ist.
+- **Darstellungstest:** Kurzform des Intensivtests (etwa 1–2 Minuten, auch im Selbsttest-Dialog unter „Nur Darstellung
+  prüfen“): Verbindung, Gerät und Bildschirm jedes Spielers (Modell, dp, Systemschrift, Schrift und Verkleinerung im
+  Spiel) und die drei längsten Fragen/Antworten mit der Rückmeldung, ob alles ohne Scrollen passt. Der Bericht geht als
+  „Selbsttest-…“ ins Diagnose-Repository; danach gelten die Modelle als geprüft. Die Punkte stehen danach auf 0.
 ===== ENDE SPEZIFIKATION.md =====

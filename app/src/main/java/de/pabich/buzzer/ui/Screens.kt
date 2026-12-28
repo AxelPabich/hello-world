@@ -697,6 +697,9 @@ fun PlayerScreen(vm: BuzzerViewModel) {
 
 // ---------------------------------------------------------------------- Master
 
+/** Ab dieser Höhe (dp im Spiel) passen Frage, Antworten, „wer hat geantwortet“ und die Knöpfe ohne Scrollen. */
+private val MASTER_FULL_VIEW_HEIGHT = 780.dp
+
 @Composable
 fun MasterScreen(vm: BuzzerViewModel) {
     val theme = LocalBuzzerTheme.current
@@ -725,13 +728,15 @@ fun MasterScreen(vm: BuzzerViewModel) {
     val settings = snapshot.settings
     val pause = snapshot.phase == Phase.READY || snapshot.phase == Phase.ROUND_OVER
     // Spielt der Spielleiter mit und hat noch nicht geantwortet, gehören ihm Frage und Antworten der ganze Bildschirm:
-    // Kopfzeile, Meldungen und Knöpfe rutschen aus dem Bild und bleiben per Scrollen erreichbar (Wunsch vom 07.11.2026).
+    // Kopfzeile, Meldungen und Knöpfe rutschen aus dem Bild und bleiben per Scrollen erreichbar (Wunsch vom 07.11.2026) –
+    // aber nur, wenn der Bildschirm zu niedrig ist; sonst passt alles ohne Scrollen (Wunsch vom 28.12.2026).
     val ownQuiz = vm.playerView?.quiz
-    val focusAnswers = snapshot.kind == GameKind.QUIZ && settings.masterPlays && !snapshot.questionPaused &&
+    val focusWanted = snapshot.kind == GameKind.QUIZ && settings.masterPlays && !snapshot.questionPaused &&
         (snapshot.phase == Phase.QUIZ_QUESTION || snapshot.phase == Phase.QUIZ_ANSWERS) &&
         ownQuiz != null && ownQuiz.number == snapshot.quiz?.number && ownQuiz.chosen < 0 && ownQuiz.result == null
 
     BoxWithConstraints(Modifier.fillMaxSize().background(theme.ground)) {
+        val focusAnswers = focusWanted && maxHeight < MASTER_FULL_VIEW_HEIGHT
         val focusScroll = rememberScrollState()
         val viewport = maxHeight
         val focus = remember(focusAnswers, viewport) { if (focusAnswers) AnswerFocus(viewport, focusScroll) else null }
@@ -1010,6 +1015,25 @@ fun MasterScreen(vm: BuzzerViewModel) {
         vm.replay?.let { ReplayOverlay(it, onDone = vm::replayDone, onMusicEnd = vm::replayMusicEnd) }
     }
 
+    // Spielleiter mit GitHub-Zugang: neues, noch nicht geprüftes Gerät – an den kurzen Darstellungstest erinnern.
+    val untested = vm.untestedDevices
+    if (untested.isNotEmpty() && snapshot.phase == Phase.READY && vm.joinRequests.isEmpty() && !vm.selfTestRunning) {
+        AlertDialog(
+            onDismissRequest = { vm.dismissDeviceHint() },
+            title = { Text(if (untested.size == 1) "Neues Gerät" else "Neue Geräte") },
+            text = {
+                Text(
+                    "Noch nicht geprüft: ${untested.joinToString { (model, name) -> "$model ($name)" }}.\n\n" +
+                        "Ein kurzer Darstellungstest (etwa 1–2 Minuten) zeigt auf allen Handys die längste Frage und die längsten " +
+                        "Antworten und meldet, ob alles ohne Scrollen auf den Bildschirm passt. Er spielt dafür ein kleines Test-Quiz " +
+                        "(die Punkte stehen danach auf 0); der Bericht landet im Diagnose-Repository.",
+                )
+            },
+            confirmButton = { TextButton(onClick = { vm.runDisplayTest() }) { Text("Test starten") } },
+            dismissButton = { TextButton(onClick = { vm.dismissDeviceHint() }) { Text("Später") } },
+        )
+    }
+
     // Anfragen erst in der Pause zeigen – während der Runde nur ein Hinweis in der Kopfzeile.
     vm.joinRequests.firstOrNull()?.takeIf { vm.masterIdle }?.let { request ->
         val peer = request.peer
@@ -1096,6 +1120,7 @@ fun MasterScreen(vm: BuzzerViewModel) {
             playerCount = vm.handOverCandidates.size,
             intensiveMinutes = vm.intensiveTestMinutes(),
             onStart = { live, intensive -> askSelfTest = false; vm.runSelfTest(live, intensive) },
+            onDisplayTest = { askSelfTest = false; vm.runDisplayTest() },
             onDismiss = { askSelfTest = false },
         )
     }
