@@ -43,6 +43,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -420,8 +421,20 @@ fun QuizMasterRunning(
     val theme = LocalBuzzerTheme.current
     val local = vm.playerView?.quiz?.takeIf { snapshot.settings.masterPlays && it.number == quiz.number }
     // Wie bei den Spielern: Kopfzeile, große Frage mit den vier Antwortfeldern. Darunter nur, was der Spielleiter zusätzlich braucht.
+    // Im Antwort-Fokus bleibt die Kopfzeile (Kategorie · Stufe) im Bild: gescrollt wird zu ihr, die Karte bekommt den Rest.
+    var headerTop by remember(quiz.number) { mutableStateOf(-1f) }
+    var headerHeight by remember { mutableStateOf(0) }
     Column(modifier.padding(horizontal = 16.dp)) {
-        QuizHeader(quiz.number, quiz.total, quiz.question.category, quiz.question.level.label, Modifier.fillMaxWidth().padding(top = 4.dp))
+        QuizHeader(
+            quiz.number, quiz.total, quiz.question.category, quiz.question.level.label,
+            Modifier
+                .fillMaxWidth()
+                .onGloballyPositioned {
+                    headerHeight = it.size.height
+                    if (focus != null) headerTop = it.positionInRoot().y - focus.viewportTop + focus.scroll.value
+                }
+                .padding(top = 4.dp),
+        )
         if (snapshot.questionPaused) {
             // Pause mitten in der Frage: die Zeit steht, Frage und Antworten bleiben auch hier verdeckt.
             Column(
@@ -445,19 +458,18 @@ fun QuizMasterRunning(
             return@Column
         }
         if (local != null && focus != null) {
-            // Volle Höhe für Frage und Antworten; einmal je Frage an die Karte scrollen.
-            var cardTop by remember(quiz.number) { mutableStateOf(-1f) }
+            // Kopfzeile und Karte füllen zusammen den Bildschirm; einmal je Frage an die Kopfzeile scrollen.
+            val headerDp = with(LocalDensity.current) { headerHeight.toDp() }
             QuizCard(
                 quiz = local,
                 onTap = { pos, time -> vm.tapAnswer(pos, time) },
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(focus.height)
-                    .padding(vertical = 6.dp)
-                    .onGloballyPositioned { cardTop = it.positionInRoot().y - focus.viewportTop + focus.scroll.value },
+                    .height((focus.height - headerDp).coerceAtLeast(320.dp))
+                    .padding(vertical = 6.dp),
             )
-            LaunchedEffect(quiz.number, cardTop >= 0f) {
-                if (cardTop >= 0f) focus.scroll.scrollTo(cardTop.toInt())
+            LaunchedEffect(quiz.number, headerTop >= 0f) {
+                if (headerTop >= 0f) focus.scroll.scrollTo(headerTop.toInt())
             }
         } else if (local != null) {
             QuizCard(

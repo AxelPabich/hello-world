@@ -439,7 +439,9 @@ Kategorien recherchieren.
     - Dynamische Lösung statt Einzelkorrekturen: Im Spiel wird die Systemschrift auf normal begrenzt (Wunsch „große
       Fonts verkleinern“), und Bildschirme unter 400 × 740 dp werden gleichmäßig verkleinert (höchstens auf 80 %), sodass
       jedes Gerät mindestens so viel Platz bietet wie das Referenzgerät. Der Antwort-Fokus des mitspielenden Spielleiters
-      (Scrollen) gilt nur noch unter 780 dp Höhe – auf großen Handys und Tablets passt alles auf einen Bildschirm.
+      (Scrollen) gilt nur noch unter 780 dp Höhe – auf großen Handys und Tablets passt alles auf einen Bildschirm. Im Fokus
+      bleibt die Kopfzeile mit Kategorie und Stufe jetzt im Bild (Rückmeldung Axel: auf dem Tablet erst nach Scrollen
+      sichtbar; Ursache: der Fokus scrollte bis zur Karte und schob die Kopfzeile nach oben weg).
     - Spieler melden Modell, Bildschirm (dp) und Systemschrift (`DEVICE`). Ein Spielleiter mit GitHub-Zugang wird bei
       noch nicht geprüften Modellen an einen kurzen **Darstellungstest** erinnert (Verbindung + längste Fragen/Antworten,
       1–2 Minuten, auch von Hand im Selbsttest-Dialog). Geprüfte Modelle merkt sich die App (auch nach einem

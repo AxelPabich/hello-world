@@ -1024,7 +1024,8 @@ Trommelwirbel; der Master kann ein neues Quiz einrichten.
   Frage und Antworten wie bisher ihre Schrift selbst an (OFFENE_PUNKTE Punkt 111).
 - **Antwort-Fokus nur bei Bedarf:** Der Fokus des mitspielenden Spielleiters (Abschnitt 66) gilt nur noch, wenn der
   Bildschirm im Spiel niedriger als 780 dp ist; sonst stehen Frage, Antworten, „wer hat geantwortet“ und die Knöpfe
-  ohne Scrollen auf einem Bildschirm.
+  ohne Scrollen auf einem Bildschirm. Im Fokus bleibt die Kopfzeile „FRAGE n / m · Kategorie · Stufe“ sichtbar (gescrollt
+  wird zu ihr, die Karte bekommt den Rest der Höhe) – vorher sah man sie erst nach Scrollen (Rückmeldung vom 28.12.).
 - **Gerätemeldung:** Nach dem Beitritt schickt jede App (ab diesem Build) `DEVICE|m=<Modell>&w=<dp>&h=<dp>&fs=<Schrift>`
   an den Spielleiter. Ältere Apps ignorieren die Nachricht.
 - **Erinnerung an den Darstellungstest:** Ein Spielleiter mit GitHub-Zugang merkt sich, welche Gerätemodelle schon
