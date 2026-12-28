@@ -259,6 +259,7 @@ private fun AnswerGrid(quiz: PlayerEngine.QuizView, onTap: (Int, Long) -> Unit, 
                     tight = fit.tight,
                     fontSize = fit.fontSize,
                     onTap = { time -> onTap(pos, time) },
+                    onOverflow = { QuizFitMonitor.reportAnswerOverflow(quiz.answers, pos, it) },
                     modifier = Modifier.fillMaxWidth().height(fit.rowHeight),
                 )
             }
@@ -352,6 +353,7 @@ private fun AnswerField(
     tight: Boolean,
     fontSize: TextUnit,
     onTap: (Long) -> Unit,
+    onOverflow: (Boolean) -> Unit,
     modifier: Modifier,
 ) {
     val theme = LocalBuzzerTheme.current
@@ -440,6 +442,7 @@ private fun AnswerField(
                 fontWeight = if (state == FieldState.OPEN || state == FieldState.DIMMED) FontWeight.SemiBold else FontWeight.Bold,
                 lineHeight = answerLineHeight(fontSize),
                 textDecoration = if (state == FieldState.WRONG) TextDecoration.LineThrough else null,
+                onTextLayout = { onOverflow(it.didOverflowHeight) },
             )
             if (chosenInfo != null && !compact) {
                 Text(

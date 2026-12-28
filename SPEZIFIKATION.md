@@ -1036,3 +1036,11 @@ Trommelwirbel; der Master kann ein neues Quiz einrichten.
   prüfen“): Verbindung, Gerät und Bildschirm jedes Spielers (Modell, dp, Systemschrift, Schrift und Verkleinerung im
   Spiel) und die drei längsten Fragen/Antworten mit der Rückmeldung, ob alles ohne Scrollen passt. Der Bericht geht als
   „Selbsttest-…“ ins Diagnose-Repository; danach gelten die Modelle als geprüft. Die Punkte stehen danach auf 0.
+- **Bildschirmfotos im Build (Screenshot-Tests, 28.12.2026):** `app/src/test/.../QuizScreenshotTest.kt` zeichnet mit
+  Paparazzi (ohne Emulator) die Spieleransicht für sechs Geräte (Handy 360 × 740 dp mit 100 % und 130 % Schrift,
+  393 × 851, 412 × 915 mit 115 %, Tablet hoch und quer) in den schwierigsten Fällen der Fragendatenbank: längste
+  Frage, längste Antworten, längste Einzelantwort und eine Auflösung – immer mit der längsten Kategorie und Stufe.
+  Geprüft wird die Vorausberechnung und ob ein gezeichneter Antworttext wirklich über sein Feld ragt. Der Build führt
+  den Test nach „App bauen“ aus; schlägt er fehl, wird die APK trotzdem veröffentlicht. Die Bilder hängen als Artefakt
+  `darstellung-build-<Nr>` am Lauf, die Übersicht steht in seiner Zusammenfassung. Lokal:
+  `ANDROID_HOME=<SDK> gradle :app:testDebugUnitTest --tests 'de.pabich.buzzer.ui.QuizScreenshotTest'`.

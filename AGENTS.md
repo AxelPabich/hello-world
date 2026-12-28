@@ -33,7 +33,10 @@ von älteren Apps ignoriert. Neue Funktionen müssen mit älteren Builds der Mit
   Antwortet Maven Central mit Fehler 429, kurz warten (20–30 s) und wiederholen statt in einer Schleife sofort
   erneut anzustoßen.
 - Die App selbst wird über GitHub Actions gebaut (lokal: Android Studio, JDK 17). Kompilierfehler in `app/`
-  zeigen sich erst im Build – Änderungen dort besonders sorgfältig lesen.
+  zeigen sich erst im Build – Änderungen dort besonders sorgfältig lesen. Mit einem Android-SDK (in Claude-Sitzungen:
+  Kommandozeilenwerkzeuge von `dl.google.com`, Plattform 35, `ANDROID_HOME` setzen) geht lokal
+  `gradle :app:compileDebugKotlin` und der Screenshot-Test `gradle :app:testDebugUnitTest --tests 'de.pabich.buzzer.ui.QuizScreenshotTest'`
+  (Bilder unter `app/build/reports/paparazzi`).
 - Signatur: `app/buzzer-debug.keystore` liegt bewusst im Repo, damit jeder Build die installierten Apps
   ohne Datenverlust aktualisieren kann. Nicht ersetzen.
 - Öffentliches Repository: keine Tokens oder Geheimnisse einchecken. Der Diagnose-Token lebt nur

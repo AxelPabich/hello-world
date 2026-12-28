@@ -446,8 +446,13 @@ Kategorien recherchieren.
       noch nicht geprüften Modellen an einen kurzen **Darstellungstest** erinnert (Verbindung + längste Fragen/Antworten,
       1–2 Minuten, auch von Hand im Selbsttest-Dialog). Geprüfte Modelle merkt sich die App (auch nach einem
       Intensivtest).
-    - Weitere Möglichkeit (noch nicht umgesetzt): automatische Bildschirmfotos der Quiz-Ansichten für eine Reihe von
-      Gerätegrößen und Schriftgrößen im Build (Screenshot-Tests), damit solche Fehler auffallen, bevor jemand spielt.
+    - **Screenshot-Tests im Build** (Anweisung Axel 28.12., umgesetzt): Paparazzi zeichnet die Spieleransicht für sechs
+      Gerätegrößen/Schriftgrößen in den vier schwierigsten Fällen, prüft, ob alles ohne Scrollen passt, und hängt die
+      Bilder als Artefakt `darstellung-build-<Nr>` an jeden Build (blockiert die Veröffentlichung nicht). Lokal mit
+      Android-SDK: alle 24 Fälle passen. Dabei auch die Fit-Prüfung verbessert: Sie meldet jetzt auch einen tatsächlich
+      über das Feld ragenden Antworttext (z. B. durch Herstellerschriften) – das wirkt auch im Darstellungstest auf den
+      echten Handys. Noch nicht abgedeckt: die Ansicht des mitspielenden Spielleiters (braucht das ViewModel).
+      - [ ] Nach dem nächsten Build: Artefakt `darstellung-build-<Nr>` und Zusammenfassung des Laufs ansehen.
     - [ ] Test: Quiz auf dem OPPO und dem Galaxy A55 mit großer Systemschrift – alles ohne Scrollen sichtbar.
     - [ ] Test: Spielleiter spielt auf dem großen Handy/Tablet mit – kein Scrollen mehr nötig.
     - [ ] Test: neues Gerät tritt bei → Erinnerung erscheint, Darstellungstest läuft durch, Bericht im Repository.

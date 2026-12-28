@@ -77,6 +77,32 @@ jobs:
       - name: App bauen (Debug-APK)
         run: ./gradlew :app:assembleDebug
 
+      # Bildschirmfotos der Quiz-Ansicht für viele Gerätegrößen (Paparazzi, ohne Emulator). Passt etwas nicht ohne
+      # Scrollen, schlägt nur dieser Schritt fehl – die APK wird trotzdem veröffentlicht, die Übersicht steht im Lauf.
+      - name: Darstellung prüfen (Bildschirmfotos)
+        id: darstellung
+        continue-on-error: true
+        run: ./gradlew :app:testDebugUnitTest --tests 'de.pabich.buzzer.ui.QuizScreenshotTest'
+
+      - name: Bildschirmfotos speichern
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: darstellung-build-${{ env.BUILD_NUMBER }}
+          path: |
+            app/build/reports/paparazzi
+            app/build/reports/darstellung
+          if-no-files-found: ignore
+
+      - name: Darstellung in die Zusammenfassung
+        if: always()
+        run: |
+          if [ -f app/build/reports/darstellung/ergebnis.md ]; then cat app/build/reports/darstellung/ergebnis.md >> "$GITHUB_STEP_SUMMARY"; fi
+          if [ "${{ steps.darstellung.outcome }}" = "failure" ]; then
+            echo "" >> "$GITHUB_STEP_SUMMARY"
+            echo "**Achtung:** Nicht alles passt ohne Scrollen – Bildschirmfotos im Artefakt „darstellung-build-${BUILD_NUMBER}“." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: APK mit Build-Nummer benennen
         run: cp app/build/outputs/apk/debug/app-debug.apk "buzzer-build-${BUILD_NUMBER}.apk"
 
